@@ -1,0 +1,76 @@
+{
+  "case_id": "202503_tainan_mitsui",
+  "event_name": "IAM 我適文創 台南三井outlet",
+  "venue_name": "台南三井outlet",
+  "date_range": "2025-03 ~ 2025-04",
+  "mode": "pop_up",
+  "design_days": null,
+  "exhibition_days": null,
+
+  "space": {
+    "area_ping": 35,
+    "area_m2": 116,
+    "shape": "rectangular",
+    "opening": "single_side",
+    "opening_notes": "right side, stairs",
+    "width_cm": 1260,
+    "depth_cm": 1020,
+    "depth_notes": "includes stairs, usable ~900",
+    "has_pillars": false,
+    "pillar_notes": ""
+  },
+
+  "brands": ["miffy", "moomin"],
+  "brand_ratios": [0.50, 0.50],
+  "brand_zones": {
+    "miffy": "upper half (MIFFY DP點)",
+    "moomin": "lower half (MOOMIN DP點)"
+  },
+
+  "props_used": [
+    {"name": "大扭蛋(封頂)", "qty": 1, "category": "gacha", "position": "左下角", "notes": "L299.5xW201xH240cm, 封頂造型"},
+    {"name": "拍貼機", "qty": 2, "category": "experience", "position": "右側靠牆", "notes": "L186xW142xH200cm + L330xW276xH240cm(含隔間)"},
+    {"name": "FRP moomin角色群", "qty": 4, "category": "landmark", "position": "moomin zone", "notes": "moomin/moomin mamma/Thingumy and Bob"},
+    {"name": "矮木層架", "qty": 42, "category": "sales_shelf", "position": "沿牆+中央", "notes": "@L90xW30xH150cm (x8+x8+x6+x6+x8+x3+x3)"},
+    {"name": "巨城白鐵", "qty": 3, "category": "sales_shelf", "position": "右上方", "notes": "L200xW80xH130cm"},
+    {"name": "八格櫃", "qty": 1, "category": "checkout", "position": "左側中段", "notes": "結帳櫃檯後方"},
+    {"name": "結帳櫃檯", "qty": 1, "category": "checkout", "position": "左側", "notes": "85cm寬"},
+    {"name": "60cm木箱", "qty": 1, "category": "sales_shelf", "position": "上方", "notes": "小型展示"},
+    {"name": "ikea木桌", "qty": 2, "category": "utility", "position": "底部", "notes": "L140xW60xH90cm"},
+    {"name": "鏡子", "qty": 2, "category": "utility", "position": "中段+底部", "notes": "穿衣鏡"},
+    {"name": "DP點", "qty": 3, "category": "display", "position": "miffy上方+moomin下方", "notes": "品牌展示點"}
+  ],
+
+  "layout": {
+    "mode_used": "serpentine",
+    "aisle_width_cm": 130,
+    "aisle_width_range": "120-160",
+    "checkout_position": "center_left",
+    "experience_position": "far_right",
+    "gacha_position": "far_end",
+    "gacha_notes": "左下角封頂",
+    "shelf_layout": "along_wall_and_center",
+    "flow_direction": "right_entrance(stairs) -> miffy zone(upper) -> 白鐵架 -> 矮木層架走廊 -> 大扭蛋(left_bottom) -> moomin zone(lower) -> 拍貼機(right) -> exit"
+  },
+
+  "results": {
+    "total_revenue": null,
+    "revenue_per_ping": null,
+    "daily_foot_traffic": null,
+    "event_days": null,
+    "rating": null
+  },
+
+  "lessons_learned": [
+    "台南三井為矩形場地1260x1020cm，右側有樓梯進出",
+    "矮木層架42架為歷來最多，密集排列形成商品走廊(130cm間距)",
+    "大扭蛋封頂造型(299.5x201x240cm)比一般大扭蛋更佔空間",
+    "拍貼機x2在右側靠牆，一台含獨立隔間(330x276cm)",
+    "miffy/moomin雙品牌上下分區，各有獨立DP點",
+    "巨城白鐵x3集中在右上角，形成高密度商品展示牆"
+  ],
+
+  "photos": {
+    "floor_plan": "快閃店/202503-台南三井outlet-iam.jpg"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "_description": "新光三越 台南西門新天地 5F Moomin 80 × Miffy 70 精準佈局座標",
+  "_case_id": "202504_tainan_shinkong",
+  "_venue": "2400cm x 700cm, 底部入口(拱門+主視覺), serpentine動線",
+  "_zones": {
+    "moomin": {"x": 0, "y": 0, "w": 1080, "h": 700, "color": "green"},
+    "miffy": {"x": 1080, "y": 0, "w": 1320, "h": 700, "color": "pink"}
+  },
+
+  "placed_props": [
+    {"name": "主視覺+拱門", "x_cm": 1100, "y_cm": 660, "rotated": false, "zone": "miffy", "notes": "底部入口主視覺"},
+
+    {"name": "moomin FRP群", "x_cm": 150, "y_cm": 200, "rotated": false, "zone": "moomin", "notes": "moomin"},
+    {"name": "moomin FRP群", "x_cm": 250, "y_cm": 250, "rotated": false, "zone": "moomin", "notes": "Thingumy and Bob"},
+    {"name": "moomin FRP群", "x_cm": 150, "y_cm": 350, "rotated": false, "zone": "moomin", "notes": "moomin pappa"},
+    {"name": "moomin FRP群", "x_cm": 250, "y_cm": 400, "rotated": false, "zone": "moomin", "notes": "Snufkin"},
+    {"name": "moomin FRP群", "x_cm": 350, "y_cm": 300, "rotated": false, "zone": "moomin", "notes": "little MY"},
+    {"name": "moomin FRP群", "x_cm": 350, "y_cm": 180, "rotated": false, "zone": "moomin", "notes": "moomin mamma"},
+
+    {"name": "stinky FRP", "x_cm": 800, "y_cm": 100, "rotated": false, "zone": "moomin", "notes": "中上方DP點"},
+
+    {"name": "3M充氣miffy", "x_cm": 1100, "y_cm": 200, "rotated": false, "zone": "miffy", "notes": "L164xW146x300cm, 中上方雙品牌交界焦點"},
+
+    {"name": "miffy夜燈", "x_cm": 1800, "y_cm": 80, "rotated": false, "zone": "miffy", "notes": "miffy zone右上"},
+    {"name": "miffy小橘衣", "x_cm": 1600, "y_cm": 80, "rotated": false, "zone": "miffy", "notes": "DP點"},
+    {"name": "miffy燈殼字", "x_cm": 1700, "y_cm": 50, "rotated": false, "zone": "miffy", "notes": "品牌字燈"},
+    {"name": "充氣氣球", "x_cm": 1900, "y_cm": 100, "rotated": false, "zone": "miffy", "notes": "110v 275w"},
+
+    {"name": "大格衣miffy", "x_cm": 100, "y_cm": 550, "rotated": false, "zone": "moomin", "notes": "L100xW100x200cm, 左下角"},
+
+    {"name": "壁櫃", "x_cm": 600, "y_cm": 30, "rotated": false, "zone": "moomin", "notes": "H240cm, 上方沿牆"},
+    {"name": "壁櫃", "x_cm": 750, "y_cm": 30, "rotated": false, "zone": "moomin", "notes": "H240cm, 上方沿牆"},
+
+    {"name": "高木層架", "x_cm": 200, "y_cm": 600, "rotated": false, "zone": "moomin", "notes": "底部沿牆 group 1"},
+    {"name": "高木層架", "x_cm": 304, "y_cm": 600, "rotated": false, "zone": "moomin"},
+    {"name": "高木層架", "x_cm": 408, "y_cm": 600, "rotated": false, "zone": "moomin"},
+    {"name": "高木層架", "x_cm": 512, "y_cm": 600, "rotated": false, "zone": "moomin"},
+    {"name": "高木層架", "x_cm": 800, "y_cm": 600, "rotated": false, "zone": "moomin", "notes": "底部沿牆 group 2"},
+    {"name": "高木層架", "x_cm": 904, "y_cm": 600, "rotated": false, "zone": "moomin"},
+    {"name": "高木層架", "x_cm": 1008, "y_cm": 600, "rotated": false, "zone": "moomin"},
+    {"name": "高木層架", "x_cm": 1112, "y_cm": 600, "rotated": false, "zone": "miffy"},
+    {"name": "高木層架", "x_cm": 1400, "y_cm": 600, "rotated": false, "zone": "miffy", "notes": "底部沿牆 group 3"},
+    {"name": "高木層架", "x_cm": 1504, "y_cm": 600, "rotated": false, "zone": "miffy"},
+    {"name": "高木層架", "x_cm": 1608, "y_cm": 600, "rotated": false, "zone": "miffy"},
+
+    {"name": "矮木層架", "x_cm": 600, "y_cm": 350, "rotated": false, "zone": "moomin"},
+    {"name": "矮木層架", "x_cm": 704, "y_cm": 350, "rotated": false, "zone": "moomin"},
+    {"name": "矮木層架", "x_cm": 1300, "y_cm": 350, "rotated": false, "zone": "miffy"},
+    {"name": "矮木層架", "x_cm": 1404, "y_cm": 350, "rotated": false, "zone": "miffy"},
+    {"name": "矮木層架", "x_cm": 1508, "y_cm": 350, "rotated": false, "zone": "miffy"},
+    {"name": "矮木層架", "x_cm": 1612, "y_cm": 350, "rotated": false, "zone": "miffy"},
+
+    {"name": "流水台", "x_cm": 900, "y_cm": 300, "rotated": false, "zone": "moomin"},
+    {"name": "流水台", "x_cm": 1100, "y_cm": 300, "rotated": false, "zone": "miffy"},
+
+    {"name": "新網格台", "x_cm": 1500, "y_cm": 250, "rotated": false, "zone": "miffy", "notes": "L250xW65xH130cm"},
+
+    {"name": "大扭蛋(封頂)", "x_cm": 200, "y_cm": 300, "rotated": false, "zone": "moomin", "notes": "封頂造型, moomin zone左側"},
+
+    {"name": "拍貼機(moomin)", "x_cm": 500, "y_cm": 50, "rotated": false, "zone": "moomin", "notes": "上方靠牆"},
+
+    {"name": "結帳櫃檯", "x_cm": 700, "y_cm": 400, "rotated": false, "zone": "moomin", "notes": "左中段"},
+
+    {"name": "70週年專區", "x_cm": 2000, "y_cm": 100, "rotated": false, "zone": "miffy", "notes": "右上角miffy 70週年特別展示"},
+
+    {"name": "翻翻板遊戲", "x_cm": 1200, "y_cm": 500, "rotated": false, "zone": "miffy", "notes": "底部中段互動體驗"},
+
+    {"name": "淘淘缸", "x_cm": 300, "y_cm": 450, "rotated": false, "zone": "moomin"},
+    {"name": "淘淘缸", "x_cm": 450, "y_cm": 450, "rotated": false, "zone": "moomin"},
+
+    {"name": "木橋", "x_cm": 400, "y_cm": 250, "rotated": false, "zone": "moomin", "notes": "場景裝飾"},
+
+    {"name": "置物區", "x_cm": 2270, "y_cm": 100, "rotated": false, "zone": "miffy", "notes": "H240cm 右側客人寄物"},
+
+    {"name": "冰櫃", "x_cm": 950, "y_cm": 50, "rotated": false, "zone": "moomin", "notes": "110v 145w"},
+
+    {"name": "配電盤+保全系統", "x_cm": 50, "y_cm": 50, "rotated": false, "zone": "moomin", "notes": "左上角場地設備"},
+
+    {"name": "燈具", "x_cm": 0, "y_cm": 0, "rotated": false, "zone": "moomin", "notes": "天花板30盞, 110v 15w each"}
+  ]
+}

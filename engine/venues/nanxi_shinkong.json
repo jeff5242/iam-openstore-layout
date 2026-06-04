@@ -1,0 +1,96 @@
+{
+  "venue_id": "nanxi_shinkong",
+  "name": "新光三越南西店",
+  "location": "台北南西",
+  "dimensions": {
+    "width_cm": 1800,
+    "depth_cm": 1500,
+    "height_cm": 235,
+    "area_m2": 270,
+    "_note": "從 202604 三品牌平配圖提取"
+  },
+  "entrances": [
+    {
+      "id": "miffy_entrance",
+      "wall": "south",
+      "offset_cm": 210,
+      "width_cm": 250,
+      "type": "themed",
+      "label": "miffy 主視覺入口"
+    },
+    {
+      "id": "moomin_entrance",
+      "wall": "south",
+      "offset_cm": 750,
+      "width_cm": 250,
+      "type": "themed",
+      "label": "moomin 主視覺入口"
+    },
+    {
+      "id": "bb_entrance",
+      "wall": "south",
+      "offset_cm": 1300,
+      "width_cm": 250,
+      "type": "themed",
+      "label": "BB 主視覺入口"
+    }
+  ],
+  "walls": [
+    {
+      "wall": "north",
+      "type": "partition",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 450, "note": "miffy zone 上方隔板牆"},
+        {"start_cm": 450, "end_cm": 980, "note": "moomin zone 上方隔板牆"},
+        {"start_cm": 980, "end_cm": 1800, "note": "BB zone 上方"}
+      ],
+      "neighbor": "other_store"
+    },
+    {
+      "wall": "south",
+      "type": "mall_aisle",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 210, "note": "miffy 入口左側"},
+        {"start_cm": 460, "end_cm": 750, "note": "miffy-moomin 間"},
+        {"start_cm": 1000, "end_cm": 1300, "note": "moomin-BB 間"},
+        {"start_cm": 1550, "end_cm": 1800, "note": "BB 入口右側"}
+      ],
+      "neighbor": "mall_walkway",
+      "blocked_by": ["3 themed entrances 250cm each"]
+    },
+    {
+      "wall": "west",
+      "type": "adjacent",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 1500, "note": "電器室旁 全段可用"}
+      ],
+      "neighbor": "utility_room"
+    },
+    {
+      "wall": "east",
+      "type": "adjacent",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 355, "note": "上段 diy壁櫃+拍貼機"},
+        {"start_cm": 355, "end_cm": 1500, "note": "下段 木層架+白鐵+角色方塊"}
+      ],
+      "neighbor": "office"
+    }
+  ],
+  "obstacles": [
+    {"type": "column", "x_cm": 0, "y_cm": 0, "width_cm": 50, "depth_cm": 50, "note": "左上角柱"},
+    {"type": "column", "x_cm": 0, "y_cm": 1450, "width_cm": 50, "depth_cm": 50, "note": "左下角柱"},
+    {"type": "column", "x_cm": 1750, "y_cm": 0, "width_cm": 50, "depth_cm": 50, "note": "右上角柱"},
+    {"type": "column", "x_cm": 1750, "y_cm": 1450, "width_cm": 50, "depth_cm": 50, "note": "右下角柱"}
+  ],
+  "electrical": {
+    "voltage": 110,
+    "circuits": null,
+    "outlets": []
+  },
+  "ip_zones": [
+    {"ip": "miffy", "color": "#FFD1DC", "area_ratio": 0.35, "position_hint": "left"},
+    {"ip": "moomin", "color": "#FFFDE0", "area_ratio": 0.35, "position_hint": "center"},
+    {"ip": "brunch_brother", "color": "#BBDEFB", "area_ratio": 0.30, "position_hint": "right"}
+  ],
+  "notes": "百貨櫃位 270m2。南牆面向百貨走道有 3 個品牌入口。西牆鄰電器室。東牆鄰法雅客辦公室。北牆為隔板牆。"
+}

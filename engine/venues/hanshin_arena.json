@@ -1,0 +1,65 @@
+{
+  "venue_id": "hanshin_arena",
+  "name": "高雄漢神巨蛋",
+  "location": "高雄左營",
+  "dimensions": {
+    "width_cm": 900,
+    "depth_cm": 408,
+    "area_m2": 37
+  },
+  "entrances": [
+    {
+      "id": "main",
+      "wall": "south",
+      "offset_cm": 350,
+      "width_cm": 200,
+      "type": "main"
+    }
+  ],
+  "walls": [
+    {
+      "wall": "north",
+      "type": "wall",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 900, "note": "全段：60cm木箱+矮木層架x8+新網格台x2"}
+      ],
+      "neighbor": "wall"
+    },
+    {
+      "wall": "south",
+      "type": "mall_aisle",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 350, "note": "入口左側：拍貼機x2+包柱+洞洞板"},
+        {"start_cm": 550, "end_cm": 900, "note": "入口右側：ikea白桌+木椿小美+姆明燈殼字"}
+      ],
+      "neighbor": "mall_walkway"
+    },
+    {
+      "wall": "west",
+      "type": "adjacent",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 408, "note": "拍貼機x2靠牆 240cm span"}
+      ],
+      "neighbor": "adjacent_store"
+    },
+    {
+      "wall": "east",
+      "type": "adjacent",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 130, "note": "花衣米飛FRP 上段"},
+        {"start_cm": 130, "end_cm": 408, "note": "洞洞板+大扭蛋+易拉展 下段"}
+      ],
+      "neighbor": "adjacent_store"
+    }
+  ],
+  "obstacles": [
+    {"type": "column", "x_cm": 240, "y_cm": 240, "width_cm": 40, "depth_cm": 40, "note": "包柱（用洞洞板裝飾）"}
+  ],
+  "ip_zones": [
+    {"ip": "miffy", "area_ratio": 0.30, "position_hint": "left"},
+    {"ip": "moomin", "area_ratio": 0.30, "position_hint": "center"},
+    {"ip": "sanrio", "area_ratio": 0.20, "position_hint": "right_upper"},
+    {"ip": "disney", "area_ratio": 0.20, "position_hint": "right_lower"}
+  ],
+  "notes": "微型百貨櫃位 37m2。4品牌擠在5.5坪。走道108-135cm。拍貼機x2靠西牆。大扭蛋靠東牆。密度0.86佔地率最高。"
+}

@@ -1,0 +1,89 @@
+{
+  "case_id": "202501_nanxi_miffy_moomin",
+  "event_name": "Miffy × Moomin 新光三越南西店",
+  "venue_name": "新光三越南西店",
+  "date_range": "2025-01 ~ 2025-03",
+  "mode": "pop_up",
+  "design_days": null,
+  "exhibition_days": null,
+
+  "space": {
+    "area_ping": 82,
+    "area_m2": 271,
+    "shape": "rectangular",
+    "opening": "double_side",
+    "width_cm": 2100,
+    "depth_cm": 1400,
+    "ceiling_cm": null,
+    "has_pillars": false,
+    "pillar_notes": ""
+  },
+
+  "brands": ["miffy", "moomin"],
+  "brand_ratios": [0.55, 0.45],
+  "brand_zones": {
+    "miffy": "left half (A sections, pink zone)",
+    "moomin": "right half (B sections, blue zone)"
+  },
+
+  "props_used": [
+    {"name": "3M充氣miffy", "qty": 1, "category": "landmark", "position": "左上角", "notes": "大型充氣米飛 入口視覺焦點"},
+    {"name": "週年專區", "qty": 1, "category": "landmark", "position": "A-5 左上", "notes": "miffy 週年展示區 L300xW120xH200cm"},
+    {"name": "草地米飛", "qty": 1, "category": "landmark", "position": "A-4 上方", "notes": "草地場景"},
+    {"name": "FRP moomin角色群", "qty": 8, "category": "landmark", "position": "B-3 右上區", "notes": "姆明房子/美寶/小美/史力奇/史丁奇/阿金帽區 etc"},
+    {"name": "水上小屋", "qty": 1, "category": "landmark", "position": "B-2 上方", "notes": "moomin 場景"},
+    {"name": "藍旗媽媽", "qty": 1, "category": "landmark", "position": "B-2 上方右", "notes": "角色FRP"},
+    {"name": "大絨毛區", "qty": 1, "category": "display", "position": "B-3 右側", "notes": "104cm 大絨毛展示"},
+    {"name": "大扭蛋", "qty": 2, "category": "gacha", "position": "A-3(左)+A-1(底)", "notes": "L200xW200xH240cm"},
+    {"name": "拍貼機", "qty": 2, "category": "experience", "position": "A-7(上方中段)", "notes": "兩台並列 靠牆"},
+    {"name": "新網格台", "qty": 7, "category": "sales_shelf", "position": "各zone", "notes": "L250xW65xH130cm 主力商品陳列"},
+    {"name": "巨城白鐵", "qty": 2, "category": "sales_shelf", "position": "A-3左側", "notes": "大型白鐵展架"},
+    {"name": "結帳櫃檯(miffy)", "qty": 1, "category": "checkout", "position": "C-2", "notes": "130cm 兩站x2 八格櫃"},
+    {"name": "結帳櫃檯(moomin)", "qty": 1, "category": "checkout", "position": "C-1", "notes": "1站 八格櫃"},
+    {"name": "打卡區(miffy)", "qty": 1, "category": "photo_spot", "position": "A-2左下", "notes": "426cm高 打卡框"},
+    {"name": "打卡區(moomin)", "qty": 1, "category": "photo_spot", "position": "B-1右下", "notes": "抱樹姆明 L180xW70xH160cm + 燈殼字 W200xH60xD12cm"},
+    {"name": "ikea桌", "qty": 2, "category": "utility", "position": "B-5中段", "notes": "L200xW80xH100cm"},
+    {"name": "主視覺(miffy)", "qty": 1, "category": "display", "position": "D-1 米飛入口", "notes": "250cm 入口主視覺牆"},
+    {"name": "主視覺(moomin)", "qty": 1, "category": "display", "position": "A-1 姆明入口", "notes": "300cm 入口主視覺牆"},
+    {"name": "電視牆", "qty": 1, "category": "display", "position": "A-1底部", "notes": "數位看板"},
+    {"name": "溜溜", "qty": 1, "category": "experience", "position": "B-1右下", "notes": "溜溜角色互動區 149cm+250cm"}
+  ],
+
+  "layout": {
+    "mode_used": "serpentine",
+    "aisle_width_cm": 130,
+    "checkout_position": "boundary",
+    "checkout_notes": "雙結帳區(C-1+C-2)設在兩品牌交界處，分散收銀人流",
+    "experience_position": "far_end",
+    "experience_notes": "拍貼機2台在上方中段(A-7區)靠牆並排",
+    "landmark_position": "near_entrance",
+    "landmark_notes": "各品牌入口端設FRP打卡區+主視覺牆，形成第一印象",
+    "gacha_position": "midway",
+    "gacha_notes": "大扭蛋2台分別在miffy左側(A-3)和底部(A-1)，動線中段",
+    "shelf_layout": "along_wall_and_center",
+    "shelf_notes": "新網格台x7為主力商品架，分散於兩zone",
+    "flow_direction": "米飛入口(left_bottom) -> A-2打卡 -> A-3白鐵架 -> A-5週年專區 -> A-7拍貼 -> B-4商品 -> B-3大絨毛 -> B-2水上小屋 -> B-1打卡區 -> 姆明入口(right_bottom) 雙向動線"
+  },
+
+  "results": {
+    "total_revenue": null,
+    "revenue_per_ping": null,
+    "daily_foot_traffic": null,
+    "event_days": null,
+    "rating": null
+  },
+
+  "lessons_learned": [
+    "82坪空間雙品牌分區，左miffy右moomin各有獨立入口和主視覺",
+    "雙結帳區(C-1+C-2)設在品牌交界處，分散收銀人流",
+    "拍貼機2台在上方中段(A-7區)靠牆並排",
+    "各品牌入口端設FRP打卡區+主視覺牆，形成第一印象",
+    "大扭蛋2台分別在miffy左側(A-3)和底部(A-1)，動線中段",
+    "新網格台x7為主力商品架，分散於兩zone",
+    "結帳出口538cm寬設在底部中央"
+  ],
+
+  "photos": {
+    "floor_plan": "快閃店/202501-新光南西-moomin 80 & miffy/02-平配圖/南西平配(尺寸).png"
+  }
+}

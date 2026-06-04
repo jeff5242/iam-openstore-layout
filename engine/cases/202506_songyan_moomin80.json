@@ -1,0 +1,127 @@
+{
+  "case_id": "202506_songyan_moomin80",
+  "event_name": "Moomin 80週年 松菸藝異空間",
+  "venue_name": "松山文創園區 藝異空間",
+  "date_range": "2025-06 ~ 2025-08",
+  "mode": "pop_up",
+  "design_days": null,
+  "exhibition_days": null,
+
+  "space": {
+    "area_ping": null,
+    "area_m2": null,
+    "shape": "square",
+    "opening": "single_side",
+    "width_cm": 830,
+    "depth_cm": 700,
+    "ceiling_cm": null,
+    "has_pillars": false,
+    "pillar_notes": "無內柱，左側入口有門框結構 H:2100mm，底部牆面標記（不開放）"
+  },
+
+  "brands": ["moomin"],
+  "brand_ratios": [1.0],
+
+  "props_used": [
+    {"name": "主視覺拱門", "qty": 1, "category": "landmark", "position": "入口", "notes": "A-1 Moomin 80 主題拱門，紅色屋頂造型"},
+    {"name": "FRP 小美", "qty": 1, "category": "landmark", "position": "左下角", "notes": "L42xW36xH80cm, A-4"},
+    {"name": "FRP 史力奇", "qty": 1, "category": "landmark", "position": "左下角", "notes": "L68xW85xH140cm, 與小美形成拍照區"},
+    {"name": "大扭蛋機", "qty": 2, "category": "gacha", "position": "左側中段", "notes": "L200xW200xH240cm, 110V/400W/3.64A"},
+    {"name": "小扭蛋機", "qty": 3, "category": "gacha", "position": "右側上方", "notes": "靠近兌幣機"},
+    {"name": "兌幣機", "qty": 1, "category": "utility", "position": "右側上方", "notes": "110V/65W/0.6A, 靠近扭蛋機區"},
+    {"name": "拍貼機", "qty": 1, "category": "experience", "position": "右下角", "notes": "110V/400W/3.64A, 放最深處引流"},
+    {"name": "俯拍機", "qty": 1, "category": "experience", "position": "右側中段", "notes": "110V/400W/3.6A"},
+    {"name": "貓格圓高台", "qty": 1, "category": "display", "position": "左上區域", "notes": "125xW65xH130cm, Moomin 角色圓形展台"},
+    {"name": "網格層板台", "qty": 1, "category": "sales_shelf", "position": "中央", "notes": "主力商品陳列"},
+    {"name": "高-木層架", "qty": 14, "category": "sales_shelf", "position": "右側x4 + 底部x7 + 右上x3", "notes": "沿牆緊密排列，@L89xW30xH180cm"},
+    {"name": "櫃檯", "qty": 1, "category": "checkout", "position": "上方中段", "notes": "收銀台"},
+    {"name": "洞洞板", "qty": 2, "category": "utility", "position": "上方牆面", "notes": "掛式商品展示"},
+    {"name": "松菸櫃", "qty": 8, "category": "sales_shelf", "position": "底部沿牆", "notes": "場地提供的展示櫃，沿底牆整排排列"},
+    {"name": "木棧板", "qty": 1, "category": "display", "position": "中央偏右", "notes": "展示平台"},
+    {"name": "ikea桌", "qty": 1, "category": "utility", "position": "中央偏右", "notes": "120x60, 操作用"},
+    {"name": "鏡面牆", "qty": 1, "category": "display", "position": "左側下方", "notes": "A-4 視覺延伸效果"},
+    {"name": "吊旗", "qty": 1, "category": "display", "position": "正中央天花", "notes": "Moomin 80 主題吊旗，視覺焦點"},
+    {"name": "操作台", "qty": 1, "category": "utility", "position": "右側", "notes": "工作人員操作區"},
+    {"name": "鏡子", "qty": 1, "category": "utility", "position": "右側", "notes": "穿衣鏡"},
+    {"name": "儲藏室", "qty": 1, "category": "utility", "position": "左側中段", "notes": "後勤儲藏"},
+    {"name": "溜溜休憩區", "qty": 1, "category": "experience", "position": "左上角", "notes": "A-5 兒童互動/休憩區，溜溜角色主題"},
+    {"name": "保全系統", "qty": 1, "category": "utility", "position": "左側入口旁", "notes": "L137xW125xH125cm"},
+    {"name": "門口立牌", "qty": 1, "category": "display", "position": "右側出口", "notes": "高門立牌"},
+    {"name": "燈具", "qty": 40, "category": "utility", "position": "天花板", "notes": "110V/15W/0.14A each, 場地提供軌道燈"}
+  ],
+
+  "layout": {
+    "mode_used": "loop",
+    "aisle_width_cm": 150,
+    "checkout_position": "center_rear",
+    "checkout_notes": "櫃檯位於上方中段，動線中後段結帳",
+    "experience_position": "far_end",
+    "experience_notes": "拍貼機放右下角最深處，俯拍機在右側中段，體驗區集中在深處引導穿越商品區",
+    "landmark_position": "near_entrance",
+    "landmark_notes": "主視覺拱門在入口，FRP角色在左下角形成第一拍照點，溜溜休憩區在左上角",
+    "gacha_position": "midway",
+    "gacha_notes": "大扭蛋在左側中段動線必經處，小扭蛋+兌幣機在右側靠牆",
+    "shelf_layout": "along_wall",
+    "shelf_notes": "高木層架沿右牆+底牆排列，松菸櫃沿底牆，網格層板台在中央",
+    "wall_treatment": "A-2 Moomin主題牆面輸出, B-1/B-2 大圖輸出（角色木作背景、Moomin房子場景）, C-1/C-2 粉色 Moomin 80 主題, D-1/D-2 場景裝飾",
+    "flow_direction": "left_entrance -> 拱門 -> FRP拍照(左下) -> 大扭蛋(左中) -> 中央商品區 -> 右側木層架 -> 拍貼機(右下) -> 底部松菸櫃 -> exit"
+  },
+
+  "electrical": {
+    "circuits": 5,
+    "voltage": "110V",
+    "total_wattage": 1695,
+    "total_ampere": 17.2,
+    "breakdown": [
+      {"item": "照明", "voltage": "110V", "wattage": 15, "qty": 42, "total_w": 630, "total_a": 5.88},
+      {"item": "大扭蛋機", "voltage": "110V", "wattage": 400, "qty": 1, "total_w": 400, "total_a": 3.6},
+      {"item": "俯拍機", "voltage": "110V", "wattage": 400, "qty": 1, "total_w": 400, "total_a": 3.6},
+      {"item": "拍貼機", "voltage": "110V", "wattage": 400, "qty": 1, "total_w": 400, "total_a": 3.64},
+      {"item": "兌幣機", "voltage": "110V", "wattage": 65, "qty": 1, "total_w": 65, "total_a": 0.6}
+    ]
+  },
+
+  "venue_provided_equipment": [
+    {"name": "懸吊設備", "notes": "輕型懸吊, 每公尺承重4公斤, 供電220V或全電壓軌道燈"},
+    {"name": "LED投射燈 PL1 黃光", "qty": 100, "notes": "75x200mm, 12W, 2800-3200K, 付費租借"},
+    {"name": "Kuan85 調焦軌道燈 自然光", "qty": 20, "notes": "59x129mm, 16W, 4000K, 付費租借"},
+    {"name": "投影機 EPSON EB-2065", "qty": 1, "notes": "5500流明, XGA 1024x768"},
+    {"name": "乾粉滅火器", "qty": 4, "notes": "場地常設, 不得遮蔽"},
+    {"name": "萬向伸縮紅絨", "qty": 2, "notes": "高100cm 帶長200cm, 場地常設"},
+    {"name": "白色摺疊桌", "qty": 1, "notes": "W180xD60xH75cm"},
+    {"name": "黑色橋牌椅", "qty": 2, "notes": "W47xD49xH74"},
+    {"name": "室內矮型指標", "qty": 2, "notes": "43x103cm, PVC合成板, 不可加租"}
+  ],
+
+  "results": {
+    "total_revenue": null,
+    "revenue_per_ping": null,
+    "daily_foot_traffic": null,
+    "event_days": null,
+    "rating": null
+  },
+
+  "lessons_learned": [
+    "松菸藝異空間為方形場地約830x700cm，適合單品牌回型動線",
+    "場地底部牆面（不開放）可充分利用貼松菸櫃+木層架做商品牆",
+    "入口僅左側單面，拱門造型（A-1）是必要的吸引元素",
+    "大扭蛋機(200x200cm)放2台在左側中段，佔地大但動線必經衝動消費效果好",
+    "FRP角色(小美+史力奇)放入口附近左下角，形成第一拍照點引導入場",
+    "溜溜休憩區放左上角死角處，善用角落空間做互動體驗",
+    "拍貼機放右下角最深處（一致性教訓），客人必須穿過所有商品區",
+    "場地提供懸吊設備和軌道燈(100盞LED)，可減少自帶燈具成本",
+    "場地有4支乾粉滅火器為常設設備，佈局時需預留不遮蔽位置",
+    "松菸場地僅5迴路110V(17.2A)，大功率機台(扭蛋400W/拍貼400W)需分配迴路避免跳電",
+    "牆面大圖輸出分區（A/B/C/D）可營造不同場景氛圍，增加拍照多樣性",
+    "中央吊旗是空間視覺焦點，適合高天花場地使用"
+  ],
+
+  "photos": {
+    "floor_plan": "快閃店/202506松菸moomin80/平配圖/松山文創園區 藝異空間平配.jpg",
+    "floor_plan_overview": "快閃店/202506松菸moomin80/平配圖/示意圖.jpg",
+    "electrical_plan": "快閃店/202506松菸moomin80/平配圖/配電圖.jpg",
+    "floor_plan_ai": "快閃店/202506松菸moomin80/平配圖/松山文創園區 示意圖＋平配.ai",
+    "venue_spec": "快閃店/202506松菸moomin80/平配圖/松山文創園區【藝異空間設備器材技術資料】.pdf",
+    "venue_cad": "快閃店/202506松菸moomin80/平配圖/松山文創園區【藝異空間(dwg)】.dwg"
+  }
+}

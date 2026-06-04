@@ -1,0 +1,113 @@
+{
+  "case_id": "202508_dream_mall_miffy70_moomin80",
+  "event_name": "Miffy 70週年 × Moomin 80週年 夢時代聯展",
+  "venue_name": "高雄夢時代",
+  "date_range": "2025-08 ~ 2025-10",
+  "mode": "long_term",
+  "design_days": null,
+  "exhibition_days": null,
+
+  "space": {
+    "area_ping": 98.1,
+    "area_m2": 324.4,
+    "shape": "rectangular",
+    "opening": "double_side",
+    "width_cm": 2000,
+    "depth_cm": 1718,
+    "ceiling_cm": null,
+    "has_pillars": false,
+    "pillar_notes": "大型開放空間，無內柱。天花為黑色格柵+軌道燈。牆面用隔板(122cm單元)搭建"
+  },
+
+  "brands": ["miffy", "moomin"],
+  "brand_ratios": [0.55, 0.45],
+  "brand_zones": {
+    "miffy": "upper half (orange/yellow zone, ~55%)",
+    "moomin": "lower half (green/brown zone, ~45%)"
+  },
+
+  "props_used": [
+    {"name": "3M充氣miffy", "qty": 1, "category": "landmark", "position": "miffy zone 左上角", "notes": "3米高充氣米飛，入口視覺焦點"},
+    {"name": "miffy夜燈", "qty": 1, "category": "landmark", "position": "miffy zone 上方中段", "notes": "250cm高，搭配LED燈殼字"},
+    {"name": "LED燈殼字", "qty": 1, "category": "display", "position": "miffy zone 上方", "notes": "miffy品牌字燈"},
+    {"name": "作者原圖", "qty": 1, "category": "display", "position": "miffy zone 右上", "notes": "Dick Bruna 原畫展示"},
+    {"name": "投影區", "qty": 1, "category": "experience", "position": "右上角", "notes": "互動投影體驗"},
+    {"name": "∞×溜溜冰漿", "qty": 1, "category": "experience", "position": "miffy zone 中段", "notes": "互動體驗區"},
+    {"name": "繪畫區", "qty": 1, "category": "experience", "position": "右側中段", "notes": "DIY 繪畫體驗"},
+    {"name": "結帳區", "qty": 1, "category": "checkout", "position": "中央偏右", "notes": "結帳櫃台+ikea 80cm圓桌"},
+    {"name": "大扭蛋機", "qty": 2, "category": "gacha", "position": "miffy上方+moomin下方", "notes": "各zone至少1台，200cm間距"},
+    {"name": "舊-小扭蛋機", "qty": 5, "category": "gacha", "position": "右下角", "notes": "集中在出口前"},
+    {"name": "易拉展", "qty": 3, "category": "display", "position": "各zone", "notes": "品牌形象拉展"},
+    {"name": "流水台", "qty": 1, "category": "sales_shelf", "position": "miffy zone 左側", "notes": "商品展示台"},
+    {"name": "新-網格層板", "qty": 3, "category": "sales_shelf", "position": "miffy zone 中段 + moomin zone", "notes": "主力商品陳列架"},
+    {"name": "白鐵架", "qty": 1, "category": "sales_shelf", "position": "moomin zone 中段", "notes": "商品陳列"},
+    {"name": "高木層架", "qty": 14, "category": "sales_shelf", "position": "左側x6 + 底部x8", "notes": "沿牆排列，@L89xW30xH180cm"},
+    {"name": "展長如", "qty": 3, "category": "sales_shelf", "position": "moomin zone", "notes": "長型展示架"},
+    {"name": "拍貼機", "qty": 2, "category": "experience", "position": "右側深處", "notes": "兩台分開放，引流至深處"},
+    {"name": "鏡子", "qty": 1, "category": "utility", "position": "右側拍貼機旁", "notes": "穿衣鏡"},
+    {"name": "FRP moomin角色", "qty": 2, "category": "landmark", "position": "moomin zone 左下角", "notes": "L137xW125xH125cm + L68xW85xH140cm + L42xW36xH80cm，600cm展示區域"},
+    {"name": "主視覺", "qty": 2, "category": "display", "position": "左側入口 300cm + 200cm", "notes": "miffy入口+moomin入口各一面主視覺"},
+    {"name": "貓格圓高台", "qty": 1, "category": "display", "position": "miffy/moomin zone 交界", "notes": "Moomin 角色圓形展台"},
+    {"name": "ikea 80cm圓桌", "qty": 1, "category": "utility", "position": "結帳區", "notes": "收銀輔助桌"},
+    {"name": "置物區", "qty": 1, "category": "utility", "position": "底部", "notes": "930cm寬，客人寄物+後勤"},
+    {"name": "S'S消防灑水頭", "qty": 8, "category": "utility", "position": "天花板各處", "notes": "既有消防設備，佈局不可遮蔽"}
+  ],
+
+  "wall_partition": {
+    "panel_unit_cm": 122,
+    "total_width_m": 17.18,
+    "total_depth_m": 17.2,
+    "upper_section_width_m": 14,
+    "notes": "用122cm隔板單元搭建隔間牆，雙面板可做展示面。主走道 308cm 寬"
+  },
+
+  "layout": {
+    "mode_used": "serpentine",
+    "aisle_width_cm": 130,
+    "checkout_position": "boundary",
+    "checkout_notes": "結帳區在 miffy/moomin zone 交界處中央偏右，兩品牌共用",
+    "experience_position": "far_end",
+    "experience_notes": "拍貼機x2放右側深處（上下各一），投影區在右上角，繪畫區在右側中段",
+    "landmark_position": "near_entrance",
+    "landmark_notes": "3M充氣miffy在左上入口，FRP moomin角色在左下入口，各入口有主視覺",
+    "gacha_position": "midway",
+    "gacha_notes": "大扭蛋各zone一台在動線中段，舊小扭蛋x5集中在右下角出口前",
+    "shelf_layout": "along_wall_and_center",
+    "shelf_notes": "高木層架沿左牆+底牆排列(14架)，網格層板在中央區域，白鐵架在moomin zone",
+    "wall_treatment": "隔板(122cm單元)搭建隔間+展示面，各品牌zone有獨立主題輸出",
+    "flow_direction": "miffy入口(left_upper) -> 3M充氣 -> miffy商品區 -> 結帳 -> moomin商品區 -> FRP拍照 -> moomin入口(left_lower) 雙向動線",
+    "special_notes": "98坪超大空間，雙入口設計（米飛入口225cm+姆明入口225cm），可雙向進出。走道以130cm為主，局部加寬至150-200cm"
+  },
+
+  "results": {
+    "total_revenue": null,
+    "revenue_per_ping": null,
+    "daily_foot_traffic": null,
+    "event_days": null,
+    "rating": null
+  },
+
+  "lessons_learned": [
+    "98坪超大空間(324m²)適合雙品牌分區，各品牌有獨立入口(225cm寬)和主視覺",
+    "用122cm隔板單元搭建隔間牆，可靈活調整空間分區，雙面板可做展示面",
+    "主走道308cm寬，比一般快閃店(130-150cm)更寬，適合大人流量",
+    "3M充氣miffy作為入口地標效果極好，從遠處即可辨識",
+    "雙品牌共用結帳區設在zone交界處，減少收銀人力+設備",
+    "走道寬度以130cm為主，核心走道加寬至150-160cm，局部達200cm",
+    "右側深處集中放體驗設施（拍貼機x2+投影+繪畫），形成體驗區群",
+    "高木層架14架沿兩面牆排列(6+8)，形成商品走廊效果",
+    "底部930cm寬置物區可同時作為後勤動線和客人寄物處",
+    "夢時代場地為大型開放空間（黑色格柵天花+軌道燈），軌道燈可直接使用",
+    "場地既有S'S消防灑水頭位置需在佈局時預先標記，不可被道具遮蔽",
+    "隔板搭建牆面時需預留輸出多30公分（上下左右），確保視覺完整"
+  ],
+
+  "photos": {
+    "floor_plan": "快閃店/202508夢時代miffyj 70+moomin80/平配/夢時代miffy70+moomin80平面圖.png",
+    "floor_plan_classified": "快閃店/202508夢時代miffyj 70+moomin80/平配/分類.png",
+    "floor_plan_ip_zones": "快閃店/202508夢時代miffyj 70+moomin80/平配/IP.png",
+    "venue_partition_layout": "快閃店/202508夢時代miffyj 70+moomin80/平配/refs/messageImage_1749786769133.jpg",
+    "venue_photo_setup": "快閃店/202508夢時代miffyj 70+moomin80/平配/refs/S__96845833.jpg",
+    "venue_photo_empty": "快閃店/202508夢時代miffyj 70+moomin80/平配/refs/IMG_9546_0.jpg"
+  }
+}

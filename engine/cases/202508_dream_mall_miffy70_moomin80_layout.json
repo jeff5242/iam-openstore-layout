@@ -1,0 +1,137 @@
+{
+  "_description": "高雄夢時代 Miffy 70 x Moomin 80 精準佈局座標（從原始平配圖逐項校正）",
+  "_case_id": "202508_dream_mall_miffy70_moomin80",
+  "_venue": "2000cm x 1718cm, 西牆雙入口(miffy 225cm + moomin 225cm), serpentine",
+  "_coordinate_system": "origin=top-left(NW corner), X=right, Y=down",
+  "_zones": {
+    "miffy": {"x": 0, "y": 0, "w": 2000, "h": 945, "color": "orange"},
+    "moomin": {"x": 0, "y": 945, "w": 2000, "h": 773, "color": "green"}
+  },
+
+  "placed_props": [
+    {"name": "主視覺", "x_cm": 30, "y_cm": 550, "w_cm": 30, "d_cm": 300, "rotated": true, "zone": "miffy",
+     "notes": "米飛入口上方主視覺 300cm高"},
+    {"name": "主視覺", "x_cm": 30, "y_cm": 1100, "w_cm": 30, "d_cm": 200, "rotated": true, "zone": "moomin",
+     "notes": "姆明入口上方主視覺 200cm高"},
+
+    {"name": "3M充氣miffy", "x_cm": 250, "y_cm": 120, "w_cm": 164, "d_cm": 146, "rotated": false, "zone": "miffy",
+     "notes": "394cm from 西牆, 250cm高, 入口視覺焦點"},
+
+    {"name": "大扭蛋機", "x_cm": 572, "y_cm": 250, "w_cm": 200, "d_cm": 200, "rotated": false, "zone": "miffy",
+     "notes": "北牆第2段後 122+450=572"},
+
+    {"name": "易拉展", "x_cm": 680, "y_cm": 280, "w_cm": 80, "d_cm": 30, "rotated": false, "zone": "miffy",
+     "notes": "大扭蛋右側"},
+
+    {"name": "LED燈殼字", "x_cm": 900, "y_cm": 280, "w_cm": 100, "d_cm": 30, "rotated": false, "zone": "miffy",
+     "notes": "北牆中段"},
+
+    {"name": "miffy夜燈", "x_cm": 1050, "y_cm": 200, "w_cm": 100, "d_cm": 100, "rotated": false, "zone": "miffy",
+     "notes": "250cm高 北牆中段偏右"},
+
+    {"name": "作者原圖", "x_cm": 1400, "y_cm": 80, "w_cm": 200, "d_cm": 100, "rotated": false, "zone": "miffy",
+     "notes": "北牆右段"},
+
+    {"name": "投影區", "x_cm": 1750, "y_cm": 80, "w_cm": 250, "d_cm": 288, "rotated": false, "zone": "miffy",
+     "notes": "右上角 250x288cm"},
+
+    {"name": "高木層架", "x_cm": 60, "y_cm": 690, "w_cm": 30, "d_cm": 89, "rotated": true, "zone": "miffy",
+     "notes": "沿西牆垂直 #1 (高木層架x6)"},
+    {"name": "高木層架", "x_cm": 60, "y_cm": 779, "w_cm": 30, "d_cm": 89, "rotated": true, "zone": "miffy"},
+    {"name": "高木層架", "x_cm": 60, "y_cm": 868, "w_cm": 30, "d_cm": 89, "rotated": true, "zone": "miffy"},
+    {"name": "高木層架", "x_cm": 60, "y_cm": 957, "w_cm": 30, "d_cm": 89, "rotated": true, "zone": "moomin"},
+    {"name": "高木層架", "x_cm": 60, "y_cm": 1046, "w_cm": 30, "d_cm": 89, "rotated": true, "zone": "moomin"},
+    {"name": "高木層架", "x_cm": 60, "y_cm": 1135, "w_cm": 30, "d_cm": 89, "rotated": true, "zone": "moomin"},
+
+    {"name": "流水台", "x_cm": 280, "y_cm": 530, "w_cm": 200, "d_cm": 100, "rotated": false, "zone": "miffy",
+     "notes": "160cm from西牆 130cm走道"},
+
+    {"name": "展長如", "x_cm": 530, "y_cm": 530, "w_cm": 180, "d_cm": 60, "rotated": false, "zone": "miffy",
+     "notes": "流水台右側 130cm走道"},
+
+    {"name": "∞×溜溜冰漿", "x_cm": 1100, "y_cm": 450, "w_cm": 200, "d_cm": 100, "rotated": false, "zone": "miffy",
+     "notes": "160cm走道"},
+
+    {"name": "貓格圓高台", "x_cm": 1300, "y_cm": 470, "w_cm": 130, "d_cm": 130, "rotated": false, "zone": "miffy",
+     "notes": "常溫圓高台"},
+
+    {"name": "新-網格層板", "x_cm": 550, "y_cm": 700, "w_cm": 250, "d_cm": 65, "rotated": false, "zone": "miffy",
+     "notes": "中央偏左 130cm走道"},
+
+    {"name": "結帳區", "x_cm": 900, "y_cm": 700, "w_cm": 200, "d_cm": 100, "rotated": false, "zone": "miffy",
+     "notes": "品牌交界 中央"},
+
+    {"name": "ikea 80cm圓桌", "x_cm": 1150, "y_cm": 650, "w_cm": 80, "d_cm": 80, "rotated": false, "zone": "miffy",
+     "notes": "結帳輔助桌 130cm走道"},
+
+    {"name": "繪畫區", "x_cm": 1750, "y_cm": 530, "w_cm": 200, "d_cm": 150, "rotated": false, "zone": "miffy",
+     "notes": "右側中段"},
+
+    {"name": "拍貼機", "x_cm": 1870, "y_cm": 850, "w_cm": 120, "d_cm": 140, "rotated": false, "zone": "miffy",
+     "notes": "右側靠東牆 #1"},
+
+    {"name": "鏡子", "x_cm": 1870, "y_cm": 770, "w_cm": 40, "d_cm": 30, "rotated": false, "zone": "miffy",
+     "notes": "拍貼機旁穿衣鏡"},
+
+    {"name": "新-網格層板", "x_cm": 300, "y_cm": 1020, "w_cm": 250, "d_cm": 65, "rotated": false, "zone": "moomin",
+     "notes": "150cm走道"},
+
+    {"name": "白鐵架", "x_cm": 650, "y_cm": 960, "w_cm": 200, "d_cm": 80, "rotated": false, "zone": "moomin",
+     "notes": "130cm走道"},
+
+    {"name": "展長如", "x_cm": 900, "y_cm": 1100, "w_cm": 180, "d_cm": 60, "rotated": false, "zone": "moomin"},
+    {"name": "展長如", "x_cm": 1150, "y_cm": 1100, "w_cm": 180, "d_cm": 60, "rotated": false, "zone": "moomin",
+     "notes": "130cm走道"},
+
+    {"name": "新-網格層板", "x_cm": 1400, "y_cm": 960, "w_cm": 250, "d_cm": 65, "rotated": false, "zone": "moomin",
+     "notes": "150cm+150cm走道"},
+
+    {"name": "常溫玻璃圓高台", "x_cm": 1650, "y_cm": 960, "w_cm": 80, "d_cm": 80, "rotated": false, "zone": "moomin",
+     "notes": "130cm走道"},
+
+    {"name": "拍貼機", "x_cm": 1870, "y_cm": 1200, "w_cm": 120, "d_cm": 140, "rotated": false, "zone": "moomin",
+     "notes": "右側靠東牆 #2 200cm走道"},
+
+    {"name": "FRP moomin角色", "x_cm": 180, "y_cm": 1250, "w_cm": 137, "d_cm": 125, "rotated": false, "zone": "moomin",
+     "notes": "L137xW125xH125cm 大型"},
+    {"name": "FRP moomin角色", "x_cm": 380, "y_cm": 1280, "w_cm": 68, "d_cm": 85, "rotated": false, "zone": "moomin",
+     "notes": "L68xW85xH140cm"},
+    {"name": "FRP moomin角色", "x_cm": 480, "y_cm": 1300, "w_cm": 42, "d_cm": 36, "rotated": false, "zone": "moomin",
+     "notes": "L42xW36xH80cm 小美 600cm展區"},
+
+    {"name": "易拉展", "x_cm": 500, "y_cm": 1300, "w_cm": 80, "d_cm": 30, "rotated": false, "zone": "moomin"},
+
+    {"name": "大扭蛋機", "x_cm": 550, "y_cm": 1350, "w_cm": 200, "d_cm": 200, "rotated": false, "zone": "moomin",
+     "notes": "300cm+200cm+150cm間距"},
+
+    {"name": "高木層架", "x_cm": 780, "y_cm": 1558, "w_cm": 89, "d_cm": 30, "rotated": false, "zone": "moomin",
+     "notes": "南牆高木層架x8 930cm span #1"},
+    {"name": "高木層架", "x_cm": 884, "y_cm": 1558, "w_cm": 89, "d_cm": 30, "rotated": false, "zone": "moomin"},
+    {"name": "高木層架", "x_cm": 988, "y_cm": 1558, "w_cm": 89, "d_cm": 30, "rotated": false, "zone": "moomin"},
+    {"name": "高木層架", "x_cm": 1092, "y_cm": 1558, "w_cm": 89, "d_cm": 30, "rotated": false, "zone": "moomin"},
+    {"name": "高木層架", "x_cm": 1196, "y_cm": 1558, "w_cm": 89, "d_cm": 30, "rotated": false, "zone": "moomin"},
+    {"name": "高木層架", "x_cm": 1300, "y_cm": 1558, "w_cm": 89, "d_cm": 30, "rotated": false, "zone": "moomin"},
+    {"name": "高木層架", "x_cm": 1404, "y_cm": 1558, "w_cm": 89, "d_cm": 30, "rotated": false, "zone": "moomin"},
+    {"name": "高木層架", "x_cm": 1508, "y_cm": 1558, "w_cm": 89, "d_cm": 30, "rotated": false, "zone": "moomin",
+     "notes": "930cm span #8"},
+
+    {"name": "舊-小扭蛋機", "x_cm": 1750, "y_cm": 1550, "w_cm": 40, "d_cm": 30, "rotated": false, "zone": "moomin"},
+    {"name": "舊-小扭蛋機", "x_cm": 1800, "y_cm": 1550, "w_cm": 40, "d_cm": 30, "rotated": false, "zone": "moomin"},
+    {"name": "舊-小扭蛋機", "x_cm": 1850, "y_cm": 1550, "w_cm": 40, "d_cm": 30, "rotated": false, "zone": "moomin"},
+    {"name": "舊-小扭蛋機", "x_cm": 1900, "y_cm": 1550, "w_cm": 40, "d_cm": 30, "rotated": false, "zone": "moomin"},
+    {"name": "舊-小扭蛋機", "x_cm": 1950, "y_cm": 1550, "w_cm": 40, "d_cm": 30, "rotated": false, "zone": "moomin",
+     "notes": "右下角x5"},
+
+    {"name": "置物區", "x_cm": 100, "y_cm": 1650, "w_cm": 930, "d_cm": 68, "rotated": false, "zone": "moomin",
+     "notes": "底部930cm寬"},
+
+    {"name": "S'S消防灑水頭", "x_cm": 60, "y_cm": 690, "rotated": false, "zone": "miffy"},
+    {"name": "S'S消防灑水頭", "x_cm": 60, "y_cm": 1135, "rotated": false, "zone": "moomin"},
+    {"name": "S'S消防灑水頭", "x_cm": 500, "y_cm": 30, "rotated": false, "zone": "miffy"},
+    {"name": "S'S消防灑水頭", "x_cm": 1000, "y_cm": 30, "rotated": false, "zone": "miffy"},
+    {"name": "S'S消防灑水頭", "x_cm": 1500, "y_cm": 30, "rotated": false, "zone": "miffy"},
+    {"name": "S'S消防灑水頭", "x_cm": 1900, "y_cm": 700, "rotated": false, "zone": "miffy"},
+    {"name": "S'S消防灑水頭", "x_cm": 1900, "y_cm": 1100, "rotated": false, "zone": "moomin"},
+    {"name": "S'S消防灑水頭", "x_cm": 500, "y_cm": 1500, "rotated": false, "zone": "moomin"}
+  ]
+}

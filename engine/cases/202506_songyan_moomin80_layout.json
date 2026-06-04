@@ -1,0 +1,79 @@
+{
+  "_description": "松山文創園區 藝異空間 Moomin 80週年 精準佈局座標",
+  "_case_id": "202506_songyan_moomin80",
+  "_venue": "830cm x 700cm, 左側單入口, loop動線",
+  "_zones": {
+    "moomin": {"x": 0, "y": 0, "w": 830, "h": 700, "color": "brown"}
+  },
+
+  "placed_props": [
+    {"name": "主視覺拱門", "x_cm": 30, "y_cm": 300, "rotated": true, "zone": "moomin", "notes": "A-1 Moomin 80 主題拱門, 左側入口"},
+
+    {"name": "FRP 小美", "x_cm": 100, "y_cm": 520, "rotated": false, "zone": "moomin", "notes": "L42xW36xH80cm, 左下角拍照區"},
+    {"name": "FRP 史力奇", "x_cm": 180, "y_cm": 500, "rotated": false, "zone": "moomin", "notes": "L68xW85xH140cm, 與小美形成拍照區"},
+    {"name": "鏡面牆", "x_cm": 30, "y_cm": 550, "rotated": true, "zone": "moomin", "notes": "A-4 視覺延伸效果"},
+
+    {"name": "溜溜休憩區", "x_cm": 100, "y_cm": 80, "rotated": false, "zone": "moomin", "notes": "A-5 左上角兒童互動/休憩區"},
+    {"name": "保全系統", "x_cm": 30, "y_cm": 250, "rotated": true, "zone": "moomin", "notes": "左側入口旁"},
+
+    {"name": "貓格圓高台", "x_cm": 200, "y_cm": 150, "rotated": false, "zone": "moomin", "notes": "125xW65xH130cm, 左上區域"},
+
+    {"name": "大扭蛋機", "x_cm": 100, "y_cm": 350, "rotated": false, "zone": "moomin", "notes": "L200xW200xH240cm, 左側中段"},
+    {"name": "大扭蛋機", "x_cm": 100, "y_cm": 180, "rotated": false, "zone": "moomin", "notes": "左側中段, 第2台"},
+
+    {"name": "儲藏室", "x_cm": 30, "y_cm": 400, "rotated": true, "zone": "moomin", "notes": "左側中段後勤儲藏"},
+
+    {"name": "網格層板台", "x_cm": 380, "y_cm": 350, "rotated": false, "zone": "moomin", "notes": "中央主力商品陳列"},
+
+    {"name": "木棧板", "x_cm": 500, "y_cm": 350, "rotated": false, "zone": "moomin", "notes": "中央偏右展示平台"},
+    {"name": "ikea桌", "x_cm": 550, "y_cm": 300, "rotated": false, "zone": "moomin", "notes": "120x60操作用"},
+
+    {"name": "高-木層架", "x_cm": 700, "y_cm": 100, "rotated": true, "zone": "moomin", "notes": "右側沿牆 group 1"},
+    {"name": "高-木層架", "x_cm": 700, "y_cm": 204, "rotated": true, "zone": "moomin"},
+    {"name": "高-木層架", "x_cm": 700, "y_cm": 308, "rotated": true, "zone": "moomin"},
+    {"name": "高-木層架", "x_cm": 700, "y_cm": 412, "rotated": true, "zone": "moomin"},
+
+    {"name": "高-木層架", "x_cm": 100, "y_cm": 600, "rotated": false, "zone": "moomin", "notes": "底部沿牆 group 2"},
+    {"name": "高-木層架", "x_cm": 204, "y_cm": 600, "rotated": false, "zone": "moomin"},
+    {"name": "高-木層架", "x_cm": 308, "y_cm": 600, "rotated": false, "zone": "moomin"},
+    {"name": "高-木層架", "x_cm": 412, "y_cm": 600, "rotated": false, "zone": "moomin"},
+    {"name": "高-木層架", "x_cm": 516, "y_cm": 600, "rotated": false, "zone": "moomin"},
+    {"name": "高-木層架", "x_cm": 620, "y_cm": 600, "rotated": false, "zone": "moomin"},
+    {"name": "高-木層架", "x_cm": 724, "y_cm": 600, "rotated": false, "zone": "moomin"},
+
+    {"name": "高-木層架", "x_cm": 700, "y_cm": 516, "rotated": true, "zone": "moomin", "notes": "右上 group 3"},
+    {"name": "高-木層架", "x_cm": 700, "y_cm": 50, "rotated": true, "zone": "moomin"},
+    {"name": "高-木層架", "x_cm": 600, "y_cm": 50, "rotated": true, "zone": "moomin"},
+
+    {"name": "松菸櫃", "x_cm": 100, "y_cm": 660, "rotated": false, "zone": "moomin", "notes": "底部沿牆整排 1"},
+    {"name": "松菸櫃", "x_cm": 200, "y_cm": 660, "rotated": false, "zone": "moomin"},
+    {"name": "松菸櫃", "x_cm": 300, "y_cm": 660, "rotated": false, "zone": "moomin"},
+    {"name": "松菸櫃", "x_cm": 400, "y_cm": 660, "rotated": false, "zone": "moomin"},
+    {"name": "松菸櫃", "x_cm": 500, "y_cm": 660, "rotated": false, "zone": "moomin"},
+    {"name": "松菸櫃", "x_cm": 600, "y_cm": 660, "rotated": false, "zone": "moomin"},
+    {"name": "松菸櫃", "x_cm": 700, "y_cm": 660, "rotated": false, "zone": "moomin"},
+    {"name": "松菸櫃", "x_cm": 780, "y_cm": 660, "rotated": false, "zone": "moomin"},
+
+    {"name": "小扭蛋機", "x_cm": 600, "y_cm": 100, "rotated": false, "zone": "moomin", "notes": "右側上方靠近兌幣機"},
+    {"name": "小扭蛋機", "x_cm": 655, "y_cm": 100, "rotated": false, "zone": "moomin"},
+    {"name": "小扭蛋機", "x_cm": 550, "y_cm": 100, "rotated": false, "zone": "moomin"},
+    {"name": "兌幣機", "x_cm": 710, "y_cm": 100, "rotated": false, "zone": "moomin", "notes": "右側上方靠近扭蛋"},
+
+    {"name": "拍貼機", "x_cm": 700, "y_cm": 550, "rotated": false, "zone": "moomin", "notes": "右下角最深處引流, 靠牆"},
+    {"name": "俯拍機", "x_cm": 600, "y_cm": 400, "rotated": false, "zone": "moomin", "notes": "右側中段"},
+
+    {"name": "櫃檯", "x_cm": 400, "y_cm": 100, "rotated": false, "zone": "moomin", "notes": "上方中段收銀台"},
+
+    {"name": "洞洞板", "x_cm": 350, "y_cm": 30, "rotated": false, "zone": "moomin", "notes": "上方牆面掛式商品展示"},
+    {"name": "洞洞板", "x_cm": 500, "y_cm": 30, "rotated": false, "zone": "moomin"},
+
+    {"name": "操作台", "x_cm": 650, "y_cm": 450, "rotated": false, "zone": "moomin", "notes": "右側工作人員操作區"},
+    {"name": "鏡子", "x_cm": 700, "y_cm": 480, "rotated": true, "zone": "moomin", "notes": "右側穿衣鏡"},
+
+    {"name": "吊旗", "x_cm": 415, "y_cm": 350, "rotated": false, "zone": "moomin", "notes": "正中央天花Moomin 80主題吊旗"},
+
+    {"name": "門口立牌", "x_cm": 780, "y_cm": 600, "rotated": false, "zone": "moomin", "notes": "右側出口高門立牌"},
+
+    {"name": "燈具", "x_cm": 0, "y_cm": 0, "rotated": false, "zone": "moomin", "notes": "天花板40盞, 110V/15W/0.14A each"}
+  ]
+}

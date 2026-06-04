@@ -1,0 +1,75 @@
+{
+  "case_id": "202510_kaohsiung_shinkong2",
+  "event_name": "IAM 我適文創 高雄左營新光三越2館",
+  "venue_name": "高雄左營 新光三越2館 彩虹市集",
+  "date_range": "2025-10 ~ 2025-11",
+  "mode": "pop_up",
+  "design_days": null,
+  "exhibition_days": null,
+
+  "space": {
+    "area_ping": 6,
+    "area_m2": 20,
+    "shape": "rectangular",
+    "opening": "multi_side",
+    "opening_notes": "DN FROM 4F + DN TO 2F 兩側手扶梯",
+    "width_cm": 560,
+    "depth_cm": 350,
+    "has_pillars": false,
+    "pillar_notes": ""
+  },
+
+  "brands": ["miffy", "moomin"],
+  "brand_ratios": [0.50, 0.50],
+  "brand_zones": {
+    "moomin": "left/upper (red zone)",
+    "miffy": "right/lower (pink zone)"
+  },
+
+  "props_used": [
+    {"name": "木作拍貼機", "qty": 1, "category": "experience", "position": "右上方外側", "notes": "186cm, 放在主區外"},
+    {"name": "新小扭蛋", "qty": 1, "category": "gacha", "position": "右上方外側", "notes": "119cm, 放在拍貼機旁"},
+    {"name": "大扭蛋", "qty": 1, "category": "gacha", "position": "左下區", "notes": "L130xW200xH240cm"},
+    {"name": "150cm櫃檯", "qty": 2, "category": "checkout", "position": "左上", "notes": "L150xW40xH98.5cm, MOOMIN標示"},
+    {"name": "MOOMIN展架", "qty": 1, "category": "sales_shelf", "position": "中上", "notes": "120cm寬"},
+    {"name": "MIFFY展架", "qty": 1, "category": "sales_shelf", "position": "中右", "notes": "95cm寬"},
+    {"name": "流水台", "qty": 1, "category": "sales_shelf", "position": "右下", "notes": "MIFFY商品 200x60cm"},
+    {"name": "木層板", "qty": 3, "category": "display", "position": "底部", "notes": "150x40cm"},
+    {"name": "大橘衣miffy", "qty": 1, "category": "display", "position": "右中", "notes": "miffy商品展示"}
+  ],
+
+  "layout": {
+    "mode_used": "inline",
+    "aisle_width_cm": 108,
+    "aisle_width_notes": "108cm visible on plan",
+    "checkout_position": "left_upper",
+    "experience_position": "outside",
+    "experience_notes": "拍貼+扭蛋在主區外",
+    "gacha_position": "corner",
+    "shelf_layout": "along_wall",
+    "flow_direction": "escalator -> 大扭蛋(left) -> MOOMIN區 -> MIFFY區 -> 流水台 -> 拍貼+小扭蛋(outside)",
+    "special_notes": "高雄左營新光三越2館彩虹市集，極小空間約6坪(560x350cm)。拍貼機和新小扭蛋放在主區外側(紅色虛線框外)。兩側有手扶梯(DN FROM 4F + DN TO 2F)。服務台在下方。"
+  },
+
+  "results": {
+    "total_revenue": null,
+    "revenue_per_ping": null,
+    "daily_foot_traffic": null,
+    "event_days": null,
+    "rating": null
+  },
+
+  "lessons_learned": [
+    "6坪極小空間(560x350cm)只能容納最基本道具配置",
+    "拍貼機+新小扭蛋必須放在主區外側，主區放不下",
+    "大扭蛋(130x200x240cm)佔用約1/3主區面積",
+    "150cm櫃檯x2為收銀主力，小空間不需200cm大櫃",
+    "百貨彩虹市集位置兩側有手扶梯，自然人流量大",
+    "走道僅108cm，低於120cm法規建議但百貨內可接受",
+    "MOOMIN/MIFFY雙品牌在極小空間仍需分區(左/右)"
+  ],
+
+  "photos": {
+    "floor_plan": "快閃店/202510高雄新光三越2館彩虹市集.pdf"
+  }
+}

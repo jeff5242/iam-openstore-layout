@@ -1,0 +1,122 @@
+{
+  "case_id": "202604_nanxi_3brand",
+  "event_name": "Miffy × Moomin × Brunch Brother 新光三越南西店",
+  "venue_name": "新光三越南西店",
+  "date_range": "2026-04 ~ 2026-06",
+  "mode": "long_term",
+  "design_days": null,
+  "exhibition_days": null,
+
+  "space": {
+    "area_ping": 80,
+    "area_m2": 265,
+    "shape": "rectangular",
+    "opening": "multi_side",
+    "opening_notes": "3個主視覺入口 H235cm on bottom + 左側入口",
+    "width_cm": 1800,
+    "depth_cm": 1500,
+    "ceiling_cm": null,
+    "has_pillars": false,
+    "pillar_notes": ""
+  },
+
+  "brands": ["miffy", "moomin", "brunch_brother"],
+  "brand_ratios": [0.35, 0.35, 0.30],
+  "brand_zones": {
+    "miffy": "left (pink zone)",
+    "moomin": "center (yellow zone)",
+    "brunch_brother": "right (blue zone)"
+  },
+
+  "props_used": [
+    {"name": "miffy夜燈", "qty": 1, "category": "landmark", "position": "miffy zone左下", "notes": "LED燈殼字 110V 100w 1A"},
+    {"name": "打卡區(miffy)", "qty": 1, "category": "photo_spot", "position": "miffy zone左下", "notes": "打卡牆+草莓+水果裝飾"},
+    {"name": "吐司氣球", "qty": 1, "category": "landmark", "position": "BB zone右下", "notes": "充氣氣球 110V 375W 2.5A, 400cm高"},
+    {"name": "角色方塊", "qty": 1, "category": "display", "position": "BB zone右下", "notes": "300cm BB角色展示"},
+    {"name": "吐司鏡", "qty": 1, "category": "utility", "position": "BB zone右側", "notes": "BB主題穿衣鏡"},
+    {"name": "大扭蛋(MF)", "qty": 1, "category": "gacha", "position": "左上", "notes": "110v 400w 3.64A"},
+    {"name": "大扭蛋(AE)", "qty": 1, "category": "gacha", "position": "中下", "notes": "110v 400w 3.64A"},
+    {"name": "大扭蛋(BB)", "qty": 1, "category": "gacha", "position": "右上", "notes": "110v 400w 3.64A"},
+    {"name": "拍貼機", "qty": 4, "category": "experience", "position": "上方2台+右側2台", "notes": "110v 400w 3.64A each, 拍貼機靠牆"},
+    {"name": "俯拍機", "qty": 1, "category": "experience", "position": "右側", "notes": "110v 400w 3.64A"},
+    {"name": "diy手機殼機", "qty": 2, "category": "experience", "position": "BB zone右上", "notes": "diy中島+diy蓋+diy背板+diy壁櫃"},
+    {"name": "流水台", "qty": 6, "category": "sales_shelf", "position": "miffy zone各處", "notes": "多台散佈pink zone"},
+    {"name": "高木層架", "qty": 4, "category": "sales_shelf", "position": "中央偏下", "notes": "250cm x4 排列"},
+    {"name": "網格層板台", "qty": 3, "category": "sales_shelf", "position": "中央", "notes": "商品陳列"},
+    {"name": "木層架矮", "qty": 6, "category": "sales_shelf", "position": "BB zone", "notes": "@L90xW30xH150cm x6"},
+    {"name": "白鐵架", "qty": 2, "category": "sales_shelf", "position": "BB zone", "notes": "白鐵展架"},
+    {"name": "結帳區", "qty": 1, "category": "checkout", "position": "中央偏下", "notes": "結帳櫃+高木層架x4做結帳走道"},
+    {"name": "200cm櫃檯(BB)", "qty": 1, "category": "checkout", "position": "BB zone", "notes": "200cm收銀台"},
+    {"name": "LED燈殼字", "qty": 3, "category": "display", "position": "各zone", "notes": "110V 100w 1A each (miffy/moomin/BB)"},
+    {"name": "主視覺", "qty": 3, "category": "display", "position": "底部3個入口", "notes": "各H235cm x 250cm, 3品牌各1"},
+    {"name": "置物區", "qty": 2, "category": "utility", "position": "miffy zone下方+中央", "notes": "客人寄物+後勤"},
+    {"name": "夾燈", "qty": 84, "category": "utility", "position": "全場天花板", "notes": "110v 70w 0.1A, 84盞夾燈照明"},
+    {"name": "無框蓋", "qty": 1, "category": "display", "position": "miffy zone上方", "notes": "展示"},
+    {"name": "麵包包", "qty": 2, "category": "display", "position": "BB zone", "notes": "BB麵包主題展示"},
+    {"name": "一天一吐司", "qty": 1, "category": "display", "position": "BB zone右側", "notes": "BB主題展示"},
+    {"name": "ikea桌+椅", "qty": 8, "category": "utility", "position": "BB zone上方", "notes": "塑膠椅x8 ikea桌 為diy操作區"},
+    {"name": "電器室旁儲物", "qty": 1, "category": "utility", "position": "左下角", "notes": "電器室旁/易拉展旁"},
+    {"name": "高木層架(沿牆)", "qty": 5, "category": "sales_shelf", "position": "miffy zone左側沿牆", "notes": "1400cm沿牆"},
+    {"name": "小扭蛋", "qty": 1, "category": "gacha", "position": "未標明", "notes": "110V 13W 0.11A"}
+  ],
+
+  "electrical": {
+    "circuits": null,
+    "voltage": "110V",
+    "total_wattage": null,
+    "total_ampere": null,
+    "breakdown": [
+      {"item": "LED燈殼字", "voltage": "110V", "wattage": 100, "qty": 3, "total_w": 300, "total_a": 3.0},
+      {"item": "大扭蛋機", "voltage": "110V", "wattage": 400, "qty": 3, "total_w": 1200, "total_a": 10.92},
+      {"item": "拍貼機", "voltage": "110V", "wattage": 400, "qty": 4, "total_w": 1600, "total_a": 14.56},
+      {"item": "俯拍機", "voltage": "110V", "wattage": 400, "qty": 1, "total_w": 400, "total_a": 3.64},
+      {"item": "充氣氣球", "voltage": "110V", "wattage": 375, "qty": 1, "total_w": 375, "total_a": 2.5},
+      {"item": "夾燈", "voltage": "110V", "wattage": 70, "qty": 84, "total_w": 5880, "total_a": 8.4},
+      {"item": "小扭蛋", "voltage": "110V", "wattage": 13, "qty": 1, "total_w": 13, "total_a": 0.11}
+    ]
+  },
+
+  "layout": {
+    "mode_used": "serpentine",
+    "aisle_width_cm": 130,
+    "aisle_width_range": "110-150cm",
+    "checkout_position": "center",
+    "checkout_notes": "結帳區設在3zone交界中央，高木層架x4做結帳走道引導排隊",
+    "experience_position": "perimeter",
+    "experience_notes": "拍貼機沿上方+右側牆面, diy手機殼在右上BB zone",
+    "landmark_position": "near_entrance",
+    "landmark_notes": "各品牌入口有主視覺牆H235cm+LED燈殼字",
+    "gacha_position": "scattered",
+    "gacha_notes": "各zone各1台大扭蛋(MF左上/AE中下/BB右上)",
+    "shelf_layout": "along_wall_and_center",
+    "shelf_notes": "流水台x6在miffy zone, 木層架矮x6在BB zone, 高木層架x5沿miffy左牆, 網格層板台x3在中央",
+    "flow_direction": "3 entrances (bottom) -> miffy(left) -> moomin(center) -> BB(right), 3個獨立主視覺入口 H235cm"
+  },
+
+  "special_notes": "南西最大規模3品牌展，3入口各有H235cm主視覺牆。BB zone首次有完整diy手機殼體驗區。配電圖顯示全場1380W+夾燈84盞(70W)。法雅客辦公室在右上角外。",
+
+  "results": {
+    "total_revenue": null,
+    "revenue_per_ping": null,
+    "daily_foot_traffic": null,
+    "event_days": null,
+    "rating": null
+  },
+
+  "lessons_learned": [
+    "80坪3品牌展需要3個獨立主視覺入口(各H235cm x 250cm)",
+    "拍貼機x4為歷來最多，沿上方+右側牆面配置(靠牆原則)",
+    "大扭蛋x3各zone各1台，符合每IP配1台原則",
+    "BB zone首次有完整diy體驗區（diy中島+diy蓋+背板+壁櫃+塑膠椅x8+ikea桌）",
+    "夾燈84盞(110v 70w 0.1A)為主要照明，軌道式安裝",
+    "結帳區設在3zone交界中央，高木層架x4做結帳走道引導排隊",
+    "LED燈殼字3組(各110V 100w)作為各zone品牌標識",
+    "充氣吐司氣球(375W)體積極大(400cm)，放在BB zone入口作地標",
+    "配電重點：拍貼機x4(1600W)+大扭蛋x3(1200W)+充氣球(375W)=3175W需確認迴路容量"
+  ],
+
+  "photos": {
+    "floor_plan": "快閃店/202604新光三越南西(MM MF BB)/202604南西平配.png",
+    "electrical_plan": "快閃店/202604新光三越南西(MM MF BB)/0319配電圖.png"
+  }
+}

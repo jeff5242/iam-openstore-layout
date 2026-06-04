@@ -1,0 +1,86 @@
+{
+  "_description": "台南三井outlet IAM我適文創 精準佈局座標",
+  "_case_id": "202503_tainan_mitsui",
+  "_venue": "1260cm x 1020cm (可用深度~900cm), 右側單入口(樓梯), serpentine動線",
+  "_zones": {
+    "miffy": {"x": 0, "y": 0, "w": 1260, "h": 510, "color": "pink"},
+    "moomin": {"x": 0, "y": 510, "w": 1260, "h": 510, "color": "blue"}
+  },
+
+  "placed_props": [
+    {"name": "DP點", "x_cm": 500, "y_cm": 50, "rotated": false, "zone": "miffy", "notes": "miffy上方DP點1"},
+    {"name": "DP點", "x_cm": 800, "y_cm": 50, "rotated": false, "zone": "miffy", "notes": "miffy上方DP點2"},
+    {"name": "DP點", "x_cm": 500, "y_cm": 700, "rotated": false, "zone": "moomin", "notes": "moomin下方DP點"},
+
+    {"name": "巨城白鐵", "x_cm": 900, "y_cm": 100, "rotated": false, "zone": "miffy", "notes": "右上角白鐵架1 L200xW80xH130"},
+    {"name": "巨城白鐵", "x_cm": 900, "y_cm": 280, "rotated": false, "zone": "miffy", "notes": "右上角白鐵架2"},
+    {"name": "巨城白鐵", "x_cm": 1100, "y_cm": 100, "rotated": false, "zone": "miffy", "notes": "右上角白鐵架3"},
+
+    {"name": "矮木層架", "x_cm": 30, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上牆group1 架1"},
+    {"name": "矮木層架", "x_cm": 124, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上牆group1 架2"},
+    {"name": "矮木層架", "x_cm": 218, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上牆group1 架3"},
+    {"name": "矮木層架", "x_cm": 312, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上牆group1 架4"},
+    {"name": "矮木層架", "x_cm": 406, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上牆group1 架5"},
+    {"name": "矮木層架", "x_cm": 500, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上牆group1 架6"},
+    {"name": "矮木層架", "x_cm": 594, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上牆group1 架7"},
+    {"name": "矮木層架", "x_cm": 688, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上牆group1 架8"},
+
+    {"name": "矮木層架", "x_cm": 30, "y_cm": 250, "rotated": false, "zone": "miffy", "notes": "中段左group2 架1"},
+    {"name": "矮木層架", "x_cm": 124, "y_cm": 250, "rotated": false, "zone": "miffy", "notes": "中段左group2 架2"},
+    {"name": "矮木層架", "x_cm": 218, "y_cm": 250, "rotated": false, "zone": "miffy", "notes": "中段左group2 架3"},
+    {"name": "矮木層架", "x_cm": 312, "y_cm": 250, "rotated": false, "zone": "miffy", "notes": "中段左group2 架4"},
+    {"name": "矮木層架", "x_cm": 406, "y_cm": 250, "rotated": false, "zone": "miffy", "notes": "中段左group2 架5"},
+    {"name": "矮木層架", "x_cm": 500, "y_cm": 250, "rotated": false, "zone": "miffy", "notes": "中段左group2 架6"},
+    {"name": "矮木層架", "x_cm": 594, "y_cm": 250, "rotated": false, "zone": "miffy", "notes": "中段左group2 架7"},
+    {"name": "矮木層架", "x_cm": 688, "y_cm": 250, "rotated": false, "zone": "miffy", "notes": "中段左group2 架8"},
+
+    {"name": "矮木層架", "x_cm": 30, "y_cm": 470, "rotated": false, "zone": "miffy", "notes": "分界group3 架1"},
+    {"name": "矮木層架", "x_cm": 124, "y_cm": 470, "rotated": false, "zone": "miffy", "notes": "分界group3 架2"},
+    {"name": "矮木層架", "x_cm": 218, "y_cm": 470, "rotated": false, "zone": "miffy", "notes": "分界group3 架3"},
+    {"name": "矮木層架", "x_cm": 312, "y_cm": 470, "rotated": false, "zone": "miffy", "notes": "分界group3 架4"},
+    {"name": "矮木層架", "x_cm": 406, "y_cm": 470, "rotated": false, "zone": "miffy", "notes": "分界group3 架5"},
+    {"name": "矮木層架", "x_cm": 500, "y_cm": 470, "rotated": false, "zone": "miffy", "notes": "分界group3 架6"},
+
+    {"name": "矮木層架", "x_cm": 30, "y_cm": 620, "rotated": false, "zone": "moomin", "notes": "moomin上段group4 架1"},
+    {"name": "矮木層架", "x_cm": 124, "y_cm": 620, "rotated": false, "zone": "moomin", "notes": "moomin上段group4 架2"},
+    {"name": "矮木層架", "x_cm": 218, "y_cm": 620, "rotated": false, "zone": "moomin", "notes": "moomin上段group4 架3"},
+    {"name": "矮木層架", "x_cm": 312, "y_cm": 620, "rotated": false, "zone": "moomin", "notes": "moomin上段group4 架4"},
+    {"name": "矮木層架", "x_cm": 406, "y_cm": 620, "rotated": false, "zone": "moomin", "notes": "moomin上段group4 架5"},
+    {"name": "矮木層架", "x_cm": 500, "y_cm": 620, "rotated": false, "zone": "moomin", "notes": "moomin上段group4 架6"},
+    {"name": "矮木層架", "x_cm": 594, "y_cm": 620, "rotated": false, "zone": "moomin", "notes": "moomin上段group4 架7"},
+    {"name": "矮木層架", "x_cm": 688, "y_cm": 620, "rotated": false, "zone": "moomin", "notes": "moomin上段group4 架8"},
+
+    {"name": "矮木層架", "x_cm": 30, "y_cm": 870, "rotated": false, "zone": "moomin", "notes": "底部group5 架1"},
+    {"name": "矮木層架", "x_cm": 124, "y_cm": 870, "rotated": false, "zone": "moomin", "notes": "底部group5 架2"},
+    {"name": "矮木層架", "x_cm": 218, "y_cm": 870, "rotated": false, "zone": "moomin", "notes": "底部group5 架3"},
+
+    {"name": "矮木層架", "x_cm": 900, "y_cm": 470, "rotated": false, "zone": "miffy", "notes": "右中group6 架1"},
+    {"name": "矮木層架", "x_cm": 994, "y_cm": 470, "rotated": false, "zone": "miffy", "notes": "右中group6 架2"},
+    {"name": "矮木層架", "x_cm": 1088, "y_cm": 470, "rotated": false, "zone": "miffy", "notes": "右中group6 架3"},
+
+    {"name": "矮木層架", "x_cm": 900, "y_cm": 620, "rotated": false, "zone": "moomin", "notes": "右下group7 架1"},
+    {"name": "矮木層架", "x_cm": 994, "y_cm": 620, "rotated": false, "zone": "moomin", "notes": "右下group7 架2"},
+    {"name": "矮木層架", "x_cm": 1088, "y_cm": 620, "rotated": false, "zone": "moomin", "notes": "右下group7 架3"},
+
+    {"name": "FRP moomin角色群", "x_cm": 300, "y_cm": 750, "rotated": false, "zone": "moomin", "notes": "moomin角色1"},
+    {"name": "FRP moomin角色群", "x_cm": 450, "y_cm": 750, "rotated": false, "zone": "moomin", "notes": "moomin角色2"},
+    {"name": "FRP moomin角色群", "x_cm": 600, "y_cm": 750, "rotated": false, "zone": "moomin", "notes": "moomin角色3 Thingumy"},
+    {"name": "FRP moomin角色群", "x_cm": 750, "y_cm": 750, "rotated": false, "zone": "moomin", "notes": "moomin角色4 Bob"},
+
+    {"name": "拍貼機", "x_cm": 1130, "y_cm": 300, "rotated": true, "zone": "miffy", "notes": "右側靠牆 台1"},
+    {"name": "拍貼機", "x_cm": 1130, "y_cm": 600, "rotated": true, "zone": "moomin", "notes": "右側靠牆 台2(含隔間330x276cm)"},
+
+    {"name": "大扭蛋(封頂)", "x_cm": 30, "y_cm": 750, "rotated": false, "zone": "moomin", "notes": "左下角封頂造型 L299.5xW201xH240"},
+
+    {"name": "結帳櫃檯", "x_cm": 30, "y_cm": 520, "rotated": false, "zone": "moomin", "notes": "左側結帳 85cm寬"},
+    {"name": "八格櫃", "x_cm": 30, "y_cm": 580, "rotated": false, "zone": "moomin", "notes": "結帳後方八格櫃"},
+
+    {"name": "60cm木箱", "x_cm": 800, "y_cm": 50, "rotated": false, "zone": "miffy", "notes": "上方小型展示"},
+
+    {"name": "ikea木桌", "x_cm": 700, "y_cm": 870, "rotated": false, "zone": "moomin", "notes": "底部操作桌1 L140xW60xH90"},
+    {"name": "ikea木桌", "x_cm": 900, "y_cm": 870, "rotated": false, "zone": "moomin", "notes": "底部操作桌2"},
+
+    {"name": "鏡子", "x_cm": 800, "y_cm": 400, "rotated": false, "zone": "miffy", "notes": "中段穿衣鏡1"},
+    {"name": "鏡子", "x_cm": 800, "y_cm": 800, "rotated": false, "zone": "moomin", "notes": "底部穿衣鏡2"}
+  ]
+}

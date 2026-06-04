@@ -1,0 +1,66 @@
+{
+  "_comment": "歷史快閃店案例範本 — 複製此檔並改名為 {年月}_{地點}.json",
+
+  "case_id": "202501_sogo_zhongxiao",
+  "event_name": "Miffy 新春快閃",
+  "venue_name": "SOGO 忠孝館 B1",
+  "date_range": "2025-01 ~ 2025-02",
+  "mode": "pop_up",
+  "mode_options": ["pop_up", "long_term"],
+  "design_days": 3,
+  "exhibition_days": 30,
+
+  "space": {
+    "area_ping": 15,
+    "shape": "rectangular",
+    "shape_options": ["rectangular", "L_shape", "narrow", "square", "island", "irregular"],
+    "opening": "single_side",
+    "opening_options": ["single_side", "double_side", "three_side", "four_side"],
+    "width_cm": 900,
+    "depth_cm": 550,
+    "ceiling_cm": 280,
+    "has_pillars": false,
+    "pillar_notes": ""
+  },
+
+  "brands": ["miffy"],
+  "brand_ratios": [1.0],
+
+  "props_used": [
+    {"name": "大扭蛋機", "qty": 3, "category": "gacha"},
+    {"name": "3x3 拍照牆", "qty": 1, "category": "photo_spot"},
+    {"name": "雙面貨架", "qty": 4, "category": "sales_shelf"},
+    {"name": "L型收銀台", "qty": 1, "category": "checkout"},
+    {"name": "拍貼機", "qty": 2, "category": "experience"}
+  ],
+
+  "layout": {
+    "mode_used": "serpentine",
+    "aisle_width_cm": 135,
+    "checkout_position": "center_rear",
+    "checkout_position_options": ["entrance_left", "entrance_right", "center_rear", "far_end", "boundary"],
+    "experience_position": "far_end",
+    "landmark_position": "near_entrance"
+  },
+
+  "results": {
+    "total_revenue": null,
+    "revenue_per_ping": null,
+    "daily_foot_traffic": null,
+    "event_days": 30,
+    "rating": null,
+    "rating_scale": "1-5, 5=best"
+  },
+
+  "lessons_learned": [
+    "拍貼機放最深處成功引流穿過貨架區",
+    "收銀台放入口右側造成開幕日堵塞，建議退後 200cm",
+    "扭蛋機集中在動線中段，衝動消費效果好"
+  ],
+
+  "photos": {
+    "floor_plan": "",
+    "venue_photo": "",
+    "notes": "放 Google Drive 連結或本地路徑"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "_description": "台中新光三越中港店 IAM 我適文創 精準佈局座標",
+  "_case_id": "202512_taichung_zhonggang",
+  "_venue": "680cm x 1070cm, 左側單入口(中港隔板分隔), serpentine動線",
+  "_zones": {
+    "miffy": {"x": 0, "y": 0, "w": 680, "h": 1070, "color": "pink"}
+  },
+
+  "placed_props": [
+    {"name": "中港隔板", "x_cm": 30, "y_cm": 200, "rotated": true, "zone": "miffy", "notes": "左側空間分隔"},
+    {"name": "中港隔板", "x_cm": 200, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上方空間分隔"},
+
+    {"name": "流水台", "x_cm": 200, "y_cm": 250, "rotated": false, "zone": "miffy"},
+    {"name": "流水台", "x_cm": 350, "y_cm": 250, "rotated": false, "zone": "miffy"},
+    {"name": "流水台", "x_cm": 200, "y_cm": 700, "rotated": false, "zone": "miffy"},
+    {"name": "流水台", "x_cm": 350, "y_cm": 700, "rotated": false, "zone": "miffy"},
+
+    {"name": "新網格層板", "x_cm": 300, "y_cm": 450, "rotated": false, "zone": "miffy"},
+    {"name": "新網格層板", "x_cm": 300, "y_cm": 580, "rotated": false, "zone": "miffy"},
+
+    {"name": "矮木層架", "x_cm": 150, "y_cm": 500, "rotated": false, "zone": "miffy"},
+    {"name": "矮木層架", "x_cm": 150, "y_cm": 604, "rotated": false, "zone": "miffy"},
+    {"name": "矮木層架", "x_cm": 500, "y_cm": 500, "rotated": false, "zone": "miffy"},
+    {"name": "矮木層架", "x_cm": 500, "y_cm": 604, "rotated": false, "zone": "miffy"},
+
+    {"name": "高木層架", "x_cm": 550, "y_cm": 100, "rotated": true, "zone": "miffy", "notes": "右上沿牆 group 1"},
+    {"name": "高木層架", "x_cm": 550, "y_cm": 204, "rotated": true, "zone": "miffy"},
+    {"name": "高木層架", "x_cm": 550, "y_cm": 308, "rotated": true, "zone": "miffy"},
+    {"name": "高木層架", "x_cm": 550, "y_cm": 412, "rotated": true, "zone": "miffy"},
+    {"name": "高木層架", "x_cm": 550, "y_cm": 516, "rotated": true, "zone": "miffy"},
+
+    {"name": "高木層架", "x_cm": 30, "y_cm": 800, "rotated": true, "zone": "miffy", "notes": "左下沿牆 group 2"},
+    {"name": "高木層架", "x_cm": 30, "y_cm": 904, "rotated": true, "zone": "miffy"},
+
+    {"name": "高木層架", "x_cm": 200, "y_cm": 940, "rotated": false, "zone": "miffy", "notes": "底部沿牆 group 3"},
+    {"name": "高木層架", "x_cm": 304, "y_cm": 940, "rotated": false, "zone": "miffy"},
+    {"name": "高木層架", "x_cm": 408, "y_cm": 940, "rotated": false, "zone": "miffy"},
+    {"name": "高木層架", "x_cm": 512, "y_cm": 940, "rotated": false, "zone": "miffy"},
+
+    {"name": "大扭蛋", "x_cm": 300, "y_cm": 350, "rotated": false, "zone": "miffy", "notes": "上方中段動線中段"},
+
+    {"name": "拍貼機", "x_cm": 550, "y_cm": 620, "rotated": false, "zone": "miffy", "notes": "右上靠牆, 並排"},
+    {"name": "拍貼機", "x_cm": 550, "y_cm": 750, "rotated": false, "zone": "miffy", "notes": "右上靠牆, 並排"},
+    {"name": "鏡子", "x_cm": 550, "y_cm": 560, "rotated": true, "zone": "miffy", "notes": "拍貼機旁穿衣鏡"},
+
+    {"name": "結帳區", "x_cm": 350, "y_cm": 830, "rotated": false, "zone": "miffy", "notes": "中段結帳台"},
+
+    {"name": "易拉展", "x_cm": 200, "y_cm": 870, "rotated": false, "zone": "miffy", "notes": "下方品牌展示"},
+
+    {"name": "FRP角色", "x_cm": 500, "y_cm": 900, "rotated": false, "zone": "miffy", "notes": "右下角角色展示"},
+
+    {"name": "結帳蓋", "x_cm": 350, "y_cm": 800, "rotated": false, "zone": "miffy", "notes": "結帳區裝飾"},
+
+    {"name": "置物區", "x_cm": 600, "y_cm": 100, "rotated": false, "zone": "miffy", "notes": "右上方後勤空間"}
+  ]
+}

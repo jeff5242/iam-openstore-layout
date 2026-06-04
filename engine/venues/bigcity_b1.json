@@ -1,0 +1,66 @@
+{
+  "venue_id": "bigcity_b1",
+  "name": "新竹巨城B1",
+  "location": "新竹",
+  "dimensions": {
+    "width_cm": 780,
+    "depth_cm": 240,
+    "area_m2": 19,
+    "_note": "極狹長 比例3.25:1"
+  },
+  "entrances": [
+    {
+      "id": "main",
+      "wall": "south",
+      "offset_cm": 300,
+      "width_cm": 170,
+      "type": "main"
+    },
+    {
+      "id": "side",
+      "wall": "west",
+      "offset_cm": 100,
+      "width_cm": 100,
+      "type": "secondary"
+    }
+  ],
+  "walls": [
+    {
+      "wall": "north",
+      "type": "wall",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 780, "note": "全段：高木層架x4+鏡子+高木層架x4"}
+      ],
+      "neighbor": "wall"
+    },
+    {
+      "wall": "south",
+      "type": "mall_aisle",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 300, "note": "入口左側"},
+        {"start_cm": 470, "end_cm": 780, "note": "入口右側：結帳櫃台+花車型巨城櫃檯"}
+      ],
+      "neighbor": "mall_walkway"
+    },
+    {
+      "wall": "west",
+      "type": "mall_aisle",
+      "usable_segments": [],
+      "neighbor": "mall_walkway",
+      "blocked_by": ["side entrance"]
+    },
+    {
+      "wall": "east",
+      "type": "wall",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 240, "note": "花車型巨城櫃檯旁"}
+      ],
+      "neighbor": "wall"
+    }
+  ],
+  "obstacles": [],
+  "ip_zones": [
+    {"ip": "miffy", "area_ratio": 1.0, "position_hint": "full"}
+  ],
+  "notes": "極小極狹長 19m2 / 5.5坪。780x240cm。北牆整排高木層架x8+鏡子。中央流水台x2。南牆入口+結帳。inline 直通動線。"
+}

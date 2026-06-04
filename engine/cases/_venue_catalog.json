@@ -1,0 +1,210 @@
+{
+  "catalog_version": "1.0",
+  "generated_from": "快閃店/ directory floor plan analysis",
+  "last_updated": "2026-05-22",
+
+  "venues": [
+    {
+      "venue_id": "nanxi",
+      "venue_name": "新光三越南西店",
+      "case_ids": ["202501_nanxi_miffy_moomin", "202604_nanxi_3brand"],
+      "date_ranges": ["2025-01 ~ 2025-03", "2026-04 ~ 2026-06"],
+      "area_ping": 82,
+      "area_m2": 271,
+      "shape": "rectangular",
+      "opening": "double_side",
+      "width_cm": 2100,
+      "depth_cm": 1400,
+      "has_pillars": false,
+      "brands_hosted": ["miffy", "moomin", "brunch_brother"],
+      "modes_used": ["pop_up", "long_term"],
+      "key_features": ["雙入口(米飛+姆明)", "82坪大空間", "多次使用場地", "3品牌展經驗"],
+      "aisle_width_cm": 130,
+      "size_category": "large"
+    },
+    {
+      "venue_id": "lalaport_nangang",
+      "venue_name": "MITSUI SHOPPING PARK LALAPORT 南港",
+      "case_ids": ["202503_lalaport_nangang"],
+      "date_ranges": ["2025-03 ~ 2025-04"],
+      "area_ping": 40.2,
+      "area_m2": 133,
+      "shape": "L_shape",
+      "opening": "single_side",
+      "width_cm": 9000,
+      "depth_cm": 9000,
+      "ceiling_cm": 350,
+      "has_pillars": true,
+      "pillar_notes": "店頭柱 RC W=150mm, 高低差 FL+445/+470",
+      "brands_hosted": ["miffy"],
+      "modes_used": ["pop_up"],
+      "key_features": ["L型空間", "高低差25cm", "百貨mall內", "天花350cm"],
+      "aisle_width_cm": 140,
+      "size_category": "medium"
+    },
+    {
+      "venue_id": "hanshin",
+      "venue_name": "高雄漢神巨蛋 八樓活動會館",
+      "case_ids": ["202503_hanshin_iam"],
+      "date_ranges": ["2025-03-12 ~ 2025-04-10"],
+      "area_ping": 25,
+      "area_m2": 83,
+      "shape": "rectangular",
+      "opening": "single_side",
+      "width_cm": 900,
+      "depth_cm": 408,
+      "has_pillars": true,
+      "pillar_notes": "包柱 L240xW208xH240cm",
+      "brands_hosted": ["miffy", "moomin", "sanrio", "disney"],
+      "modes_used": ["pop_up"],
+      "key_features": ["百貨八樓活動會館", "有包柱需繞柱設計", "4品牌混合", "與其他品牌共用樓層"],
+      "aisle_width_cm": 130,
+      "size_category": "small"
+    },
+    {
+      "venue_id": "songyan_art_space",
+      "venue_name": "松山文創園區 藝異空間",
+      "case_ids": ["202506_songyan_moomin80"],
+      "date_ranges": ["2025-06 ~ 2025-08"],
+      "area_ping": null,
+      "area_m2": null,
+      "shape": "square",
+      "opening": "single_side",
+      "width_cm": 830,
+      "depth_cm": 700,
+      "has_pillars": false,
+      "brands_hosted": ["moomin"],
+      "modes_used": ["pop_up"],
+      "key_features": ["方形場地", "場地提供懸吊+軌道燈100盞", "5迴路110V限制", "門框H2100mm"],
+      "aisle_width_cm": 150,
+      "size_category": "small"
+    },
+    {
+      "venue_id": "bigcity",
+      "venue_name": "新竹巨城",
+      "case_ids": ["202507_bigcity_composite"],
+      "date_ranges": ["2025-07 ~ 2025-08"],
+      "area_ping": 20,
+      "area_m2": 66,
+      "shape": "irregular",
+      "opening": "multi_side",
+      "width_cm": 1072,
+      "depth_cm": 1048,
+      "has_pillars": true,
+      "pillar_notes": "四角結構柱, 灑水頭x2(下方45cm淨空)",
+      "brands_hosted": ["miffy", "moomin"],
+      "modes_used": ["pop_up"],
+      "key_features": ["菱形/鑽石型不規則場地", "內部圓形結構(r=993/841)", "唯一circular佈局", "捲門15cm淨空規範"],
+      "aisle_width_cm": 150,
+      "size_category": "small"
+    },
+    {
+      "venue_id": "dream_mall",
+      "venue_name": "高雄夢時代 8F",
+      "case_ids": ["202508_dream_mall_miffy70_moomin80"],
+      "date_ranges": ["2025-08 ~ 2025-10"],
+      "area_ping": 98.1,
+      "area_m2": 324.4,
+      "shape": "rectangular",
+      "opening": "double_side",
+      "width_cm": 2000,
+      "depth_cm": 1718,
+      "has_pillars": false,
+      "pillar_notes": "122cm隔板單元搭建隔間牆",
+      "brands_hosted": ["miffy", "moomin"],
+      "modes_used": ["long_term"],
+      "key_features": ["98坪超大空間", "雙入口225cm", "122cm隔板單元搭建", "主走道308cm", "黑色格柵天花+軌道燈"],
+      "aisle_width_cm": 130,
+      "size_category": "xl"
+    },
+    {
+      "venue_id": "bigcity_b1",
+      "venue_name": "新竹巨城 B1",
+      "case_ids": ["202509_bigcity_b1_miffy70"],
+      "date_ranges": ["2025-09 ~ 2025-10"],
+      "area_ping": 5.5,
+      "area_m2": 18.7,
+      "shape": "rectangular",
+      "opening": "double_side",
+      "width_cm": 780,
+      "depth_cm": 240,
+      "has_pillars": false,
+      "brands_hosted": ["miffy"],
+      "modes_used": ["pop_up"],
+      "key_features": ["極小型百貨B1櫃位", "無大型道具空間", "純商品陳列", "花車型場地提供櫃檯"],
+      "aisle_width_cm": 140,
+      "size_category": "micro"
+    },
+    {
+      "venue_id": "pier2_p3",
+      "venue_name": "高雄駁二大勇區 P3 倉庫",
+      "case_ids": ["202512_pier2_p3"],
+      "date_ranges": ["2025-12-29 ~ 2026-03-10"],
+      "area_ping": 35,
+      "area_m2": 116,
+      "shape": "rectangular",
+      "opening": "single_side",
+      "width_cm": 4990,
+      "depth_cm": 2325,
+      "has_pillars": false,
+      "brands_hosted": ["miffy", "moomin", "brunch_brother"],
+      "modes_used": ["long_term"],
+      "key_features": ["大型倉庫空間", "3品牌分區", "含輕食區(帳篷+餐車)", "71天展期"],
+      "aisle_width_cm": 140,
+      "size_category": "medium"
+    }
+  ],
+
+  "size_categories": {
+    "micro": {"range_ping": "< 10", "example": "巨城B1 (5.5坪)", "props_strategy": "僅高木層架+流水台+結帳，無大型道具"},
+    "small": {"range_ping": "10-25", "example": "漢神巨蛋 (25坪) / 松菸藝異 / 新竹巨城 (20坪)", "props_strategy": "1-2台拍貼機+1台大扭蛋+木層架+網格台"},
+    "medium": {"range_ping": "25-50", "example": "南港LaLaport (40坪) / 駁二P3 (35坪)", "props_strategy": "FRP+拍貼機+大扭蛋+壁櫃+多種貨架"},
+    "large": {"range_ping": "50-100", "example": "南西店 (82坪)", "props_strategy": "完整雙品牌分區+多打卡點+雙結帳+大型FRP群"},
+    "xl": {"range_ping": "> 100", "example": "夢時代 (98坪/324m²)", "props_strategy": "隔板搭建牆面+多zone+主走道加寬308cm+充氣地標"}
+  },
+
+  "shape_categories": {
+    "rectangular": {"venues": ["nanxi", "hanshin", "dream_mall", "bigcity_b1", "pier2_p3"], "layout_modes": ["serpentine", "loop"], "notes": "最常見，支援多種佈局模式"},
+    "L_shape": {"venues": ["lalaport_nangang"], "layout_modes": ["serpentine"], "notes": "轉角放焦點道具避免死角"},
+    "square": {"venues": ["songyan_art_space"], "layout_modes": ["loop"], "notes": "適合單品牌回型動線"},
+    "irregular": {"venues": ["bigcity"], "layout_modes": ["circular"], "notes": "菱形/鑽石型需圓弧動線"}
+  },
+
+  "cross_venue_patterns": {
+    "拍貼機靠牆_最深處": {
+      "consistency": "14/14 venues (100%)",
+      "rule": "拍貼機一律靠牆放置，通常在場地最深處引導客人穿越商品區"
+    },
+    "大扭蛋_動線中段": {
+      "consistency": "12/14 venues (86%)",
+      "rule": "大扭蛋機放在動線中段觸發衝動消費，每3個IP約配1台"
+    },
+    "FRP_入口附近": {
+      "consistency": "13/14 venues (93%)",
+      "rule": "大型FRP/充氣物放入口或視覺焦點處，從外部即可辨識吸引入場"
+    },
+    "高木層架_沿牆": {
+      "consistency": "14/14 venues (100%)",
+      "rule": "高木層架(H180cm)沿牆緊密排列，形成商品走廊"
+    },
+    "結帳_品牌交界": {
+      "consistency": "8/14 venues (57%)",
+      "rule": "多品牌展時結帳區設在zone交界處，共用收銀人力"
+    },
+    "儲藏室_靠牆角落": {
+      "consistency": "14/14 venues (100%)",
+      "rule": "儲藏室~1.4m深沿牆預留，不佔銷售面積但方便補貨"
+    },
+    "走道寬度": {
+      "min_cm": 110,
+      "max_cm": 170,
+      "typical_cm": "130-150",
+      "legal_min_cm": 120,
+      "rule": "主走道130-150cm，局部可窄至110cm(micro)或寬至308cm(xl)"
+    },
+    "品牌不混放": {
+      "consistency": "14/14 venues (100%)",
+      "rule": "每架每台只放單一品牌商品，不混合避免特賣會觀感"
+    }
+  }
+}

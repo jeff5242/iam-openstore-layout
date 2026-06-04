@@ -1,0 +1,76 @@
+{
+  "case_id": "202512_taichung_zhonggang",
+  "event_name": "IAM 我適文創 台中新光三越中港店",
+  "venue_name": "台中新光三越中港店",
+  "date_range": "2025-12 ~ 2026-02",
+  "mode": "pop_up",
+  "design_days": null,
+  "exhibition_days": null,
+
+  "space": {
+    "area_ping": 20,
+    "area_m2": 66,
+    "shape": "rectangular",
+    "opening": "single_side",
+    "opening_notes": "left side, 中港隔板分隔",
+    "width_cm": 680,
+    "depth_cm": 1070,
+    "depth_notes": "from 11050mm markers",
+    "has_pillars": true,
+    "pillar_notes": "多個方形柱子在場地外圍，中港隔板做空間分隔"
+  },
+
+  "brands": ["miffy"],
+  "brand_ratios": [1.0],
+
+  "props_used": [
+    {"name": "大扭蛋", "qty": 1, "category": "gacha", "position": "上方中段", "notes": "動線中段"},
+    {"name": "高木層架", "qty": 11, "category": "sales_shelf", "position": "沿牆", "notes": "x5(右上)+x2(左下)+x4(底部) = 11架"},
+    {"name": "拍貼機", "qty": 2, "category": "experience", "position": "右上靠牆", "notes": "兩台並排靠牆"},
+    {"name": "鏡子", "qty": 1, "category": "utility", "position": "拍貼機旁", "notes": "穿衣鏡"},
+    {"name": "新網格層板", "qty": 2, "category": "sales_shelf", "position": "中央", "notes": "商品陳列"},
+    {"name": "矮木層架", "qty": 4, "category": "sales_shelf", "position": "中央偏下", "notes": "150cm高"},
+    {"name": "流水台", "qty": 4, "category": "sales_shelf", "position": "中央+下方", "notes": "多台散佈"},
+    {"name": "結帳區", "qty": 1, "category": "checkout", "position": "中段", "notes": "結帳台"},
+    {"name": "易拉展", "qty": 1, "category": "display", "position": "下方", "notes": "品牌展示"},
+    {"name": "置物區", "qty": 1, "category": "utility", "position": "右上方", "notes": "後勤空間"},
+    {"name": "中港隔板", "qty": 2, "category": "utility", "position": "左側+上方", "notes": "空間分隔用隔板"},
+    {"name": "FRP角色", "qty": 1, "category": "landmark", "position": "右下角", "notes": "角色展示"},
+    {"name": "結帳蓋", "qty": 1, "category": "display", "position": "下方", "notes": "結帳區裝飾"}
+  ],
+
+  "layout": {
+    "mode_used": "serpentine",
+    "aisle_width_cm": 150,
+    "aisle_width_range": "130-200",
+    "checkout_position": "center",
+    "experience_position": "far_right",
+    "experience_notes": "拍貼機右上靠牆",
+    "gacha_position": "midway",
+    "shelf_layout": "along_wall_and_center",
+    "flow_direction": "left_entrance(中港隔板) -> 流水台 -> 矮木層架 -> 大扭蛋 -> 高木層架(右) -> 拍貼機(右上) -> 底部高木層架 -> exit",
+    "special_notes": "台中新光三越中港店，粉紅色區域為營業範圍，中港隔板做空間分隔。整層有STOCK/VIP ROOM等後場設施。11050mm標記為百貨層高。"
+  },
+
+  "results": {
+    "total_revenue": null,
+    "revenue_per_ping": null,
+    "daily_foot_traffic": null,
+    "event_days": null,
+    "rating": null
+  },
+
+  "lessons_learned": [
+    "台中中港用中港隔板做空間分隔，不需搭建完整結構",
+    "拍貼機x2在右上角靠牆並排，符合靠牆原則",
+    "高木層架x11沿三面牆排列(5+2+4)，形成U型商品走廊",
+    "流水台x4散佈中央區域，坪效高",
+    "走道較寬(150cm+)，因百貨空間寬裕",
+    "場地有多柱子但在粉紅區域外，不影響內部佈局",
+    "STOCK區在左側外圍，可做後勤儲藏"
+  ],
+
+  "photos": {
+    "floor_plan": "快閃店/202512-台中新光三越中港-iam.pdf"
+  }
+}

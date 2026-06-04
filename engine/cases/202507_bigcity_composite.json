@@ -1,0 +1,89 @@
+{
+  "case_id": "202507_bigcity_composite",
+  "event_name": "我適綜合 新竹巨城",
+  "venue_name": "新竹巨城",
+  "date_range": "2025-07 ~ 2025-08",
+  "mode": "pop_up",
+  "design_days": null,
+  "exhibition_days": null,
+
+  "space": {
+    "area_ping": 20,
+    "area_m2": 66,
+    "shape": "irregular",
+    "shape_notes": "diamond/rhombus 菱形場地，內部圓形結構(r=993 outer, r=841 inner), inner 200cm structure at center",
+    "opening": "multi_side",
+    "width_cm": 1072,
+    "depth_cm": 1048,
+    "ceiling_cm": null,
+    "has_pillars": true,
+    "pillar_notes": "四角有結構柱(grey squares)，灑水頭x2在上方"
+  },
+
+  "brands": ["miffy", "moomin"],
+  "brand_ratios": [0.50, 0.50],
+
+  "props_used": [
+    {"name": "拍貼機", "qty": 3, "category": "experience", "position": "左側/上方", "notes": "110v 400w 3.64A each"},
+    {"name": "大扭蛋", "qty": 2, "category": "gacha", "position": "底部左下", "notes": "110v 400w 3.64A + 大扭蛋機"},
+    {"name": "白鐵架", "qty": 3, "category": "sales_shelf", "position": "中央+右側", "notes": "L200xW130xH130cm"},
+    {"name": "高木層架", "qty": 2, "category": "sales_shelf", "position": "左下區", "notes": "L200xW208xH260cm"},
+    {"name": "易拉展", "qty": 2, "category": "display", "position": "右下+中段", "notes": "品牌拉展"},
+    {"name": "灑水頭", "qty": 2, "category": "utility", "position": "上方", "notes": "消防灑水頭，不可遮蔽，下方45cm淨空"},
+    {"name": "結帳區", "qty": 1, "category": "checkout", "position": "右側中段", "notes": "未標明尺寸"},
+    {"name": "置物區", "qty": 1, "category": "utility", "position": "右上方", "notes": "客人寄物+大濕巾"},
+    {"name": "燈具", "qty": 12, "category": "utility", "position": "天花板", "notes": "110v 15w 0.14A each"}
+  ],
+
+  "electrical": {
+    "circuits": null,
+    "voltage": "110V",
+    "total_wattage": 1380,
+    "total_ampere": 12.6,
+    "breakdown": [
+      {"item": "拍貼機", "voltage": "110V", "wattage": 400, "qty": 3, "total_w": 1200, "total_a": 10.92},
+      {"item": "燈具", "voltage": "110V", "wattage": 15, "qty": 12, "total_w": 180, "total_a": 1.68}
+    ]
+  },
+
+  "layout": {
+    "mode_used": "circular",
+    "aisle_width_cm": 150,
+    "checkout_position": "side",
+    "checkout_notes": "結帳在右側中段",
+    "experience_position": "far_end",
+    "experience_notes": "拍貼機x3在左側/上方靠牆",
+    "landmark_position": "center",
+    "landmark_notes": "圓形結構為場地中心焦點",
+    "gacha_position": "far_end",
+    "gacha_notes": "大扭蛋x2在底部左下最深處",
+    "shelf_layout": "along_wall",
+    "shelf_notes": "白鐵架x3在中央+右側，高木層架x2在左下區",
+    "flow_direction": "multiple entrances -> circular path around center structure -> 拍貼機(左) -> 大扭蛋(底) -> 白鐵架(右) -> exit"
+  },
+
+  "special_notes": "非常特殊的菱形/鑽石型場地，內部圓形結構(r=993/841)。規範：1.地板逃生指示燈處淨空 2.扶梯下方灑水頭下45公分淨空 3.捲門下方及兩側15cm淨空",
+
+  "results": {
+    "total_revenue": null,
+    "revenue_per_ping": null,
+    "daily_foot_traffic": null,
+    "event_days": null,
+    "rating": null
+  },
+
+  "lessons_learned": [
+    "新竹巨城為菱形/鑽石型不規則場地(1072x1048cm)，內部有圓形結構",
+    "圓形動線設計(circular)是唯一適合此形狀的佈局模式",
+    "拍貼機x3台為所有案例中最多，利用三面牆面靠牆放置",
+    "灑水頭x2在上方，下方45cm需淨空",
+    "場地入口多面開放，需注意捲門下方及兩側15cm淨空規範",
+    "大扭蛋放底部(最深處)，搭配大型FRP引導動線",
+    "四角結構柱限制了直線走道配置，適合圓弧動線"
+  ],
+
+  "photos": {
+    "floor_plan": "快閃店/202507-新竹巨城-我適綜合/巨城平配圖.jpg",
+    "venue_dimensions": "快閃店/202507-新竹巨城-我適綜合/櫃位尺寸.jpg"
+  }
+}

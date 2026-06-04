@@ -1,0 +1,89 @@
+{
+  "case_id": "202503_lalaport_nangang",
+  "event_name": "Miffy 南港 LaLaport 快閃店",
+  "venue_name": "MITSUI SHOPPING PARK LALAPORT 南港 #22400",
+  "date_range": "2025-03 ~ 2025-04",
+  "mode": "pop_up",
+  "design_days": null,
+  "exhibition_days": null,
+
+  "space": {
+    "area_ping": 40.2,
+    "area_m2": 133,
+    "shape": "L_shape",
+    "opening": "single_side",
+    "width_cm": 9000,
+    "depth_cm": 9000,
+    "ceiling_cm": 350,
+    "has_pillars": true,
+    "pillar_notes": "店頭柱位於空間中段偏右，RC柱 W=150mm；空間有高低差 BOD FL+445cm 與 FL+470cm"
+  },
+
+  "brands": ["miffy"],
+  "brand_ratios": [1.0],
+
+  "props_used": [
+    {"name": "FRP", "qty": 1, "category": "landmark", "position": "入口左側深處", "notes": "大型角色 FRP，搭配獎品櫥窗展示"},
+    {"name": "壁櫃 H:240", "qty": 4, "category": "sales_shelf", "position": "沿牆排列", "notes": "CX-K2701 900x380x2400mm 及 1000x360x2400mm 兩種尺寸"},
+    {"name": "流水台 H:140", "qty": 1, "category": "sales_shelf", "position": "中央偏上", "notes": "L240xW120xH140cm"},
+    {"name": "櫃檯 H:100", "qty": 1, "category": "checkout", "position": "左側中段", "notes": "收銀台"},
+    {"name": "圓型展台", "qty": 1, "category": "sales_shelf", "position": "中央", "notes": "Φ=120xH140cm"},
+    {"name": "專區展台", "qty": 1, "category": "sales_shelf", "position": "右側中段", "notes": "L200xW60xH90cm"},
+    {"name": "木層架-高", "qty": 6, "category": "sales_shelf", "position": "底部沿牆排列", "notes": "@L90xW30xH180cm"},
+    {"name": "木層架-矮", "qty": 4, "category": "sales_shelf", "position": "中島/沿牆", "notes": "L120xW35xH140cm"},
+    {"name": "小扭蛋機", "qty": 3, "category": "gacha", "position": "底部角落", "notes": "@L40xW30xH150cm"},
+    {"name": "dp點", "qty": 1, "category": "display", "position": "底部中段", "notes": "展示焦點"},
+    {"name": "拍貼機", "qty": 1, "category": "experience", "position": "右下角最深處", "notes": "L186xW122xH200cm, 110V/400W"},
+    {"name": "儲藏室", "qty": 1, "category": "utility", "position": "底部左角", "notes": "後勤空間"},
+    {"name": "矽酸鈣板隔間", "qty": 1, "category": "utility", "position": "左側牆面", "notes": "H:300cm D:12cm 隔間結構"},
+    {"name": "中島展架", "qty": 1, "category": "sales_shelf", "position": "左下區域", "notes": "多層展示架"},
+    {"name": "旋轉小物架", "qty": 2, "category": "sales_shelf", "position": "走道旁", "notes": "@L30xW30xH90cm"},
+    {"name": "層板", "qty": 1, "category": "sales_shelf", "position": "牆面", "notes": "L120xW30xD3cm 壁掛層板"},
+    {"name": "獎品櫥窗", "qty": 1, "category": "display", "position": "FRP 旁", "notes": "展示扭蛋獎品"},
+    {"name": "電箱", "qty": 1, "category": "utility", "position": "底部", "notes": "配電箱"}
+  ],
+
+  "layout": {
+    "mode_used": "serpentine",
+    "aisle_width_cm": 140,
+    "checkout_position": "center_rear",
+    "checkout_notes": "櫃檯位於左側中段偏後，避免入口堵塞",
+    "experience_position": "far_end",
+    "experience_notes": "拍貼機放在右下角最深處，引導客人走完整個動線",
+    "landmark_position": "near_entrance",
+    "landmark_notes": "FRP 位於入口左側深處，從外面可看見吸引入場",
+    "gacha_position": "far_end",
+    "gacha_notes": "小扭蛋放底部角落，接近拍貼機形成體驗區群",
+    "shelf_layout": "along_wall_and_center",
+    "shelf_notes": "壁櫃沿牆、木層架底部排列、流水台和圓型展台在中央",
+    "wall_treatment": "矽酸鈣板 H:300cm D:12cm 隔間，輕鋼架+貼矽酸鈣板下端高度 FFL+3000mm",
+    "flow_direction": "top_entrance -> FRP(left) -> 壁櫃走道 -> 中央展台 -> 底部木層架 -> 拍貼機(far_end)",
+    "special_notes": "L型空間有高低差（FL+445 vs FL+470），需注意無障礙動線"
+  },
+
+  "results": {
+    "total_revenue": null,
+    "revenue_per_ping": null,
+    "daily_foot_traffic": null,
+    "event_days": null,
+    "rating": null
+  },
+
+  "lessons_learned": [
+    "L型空間要善用轉角處放置焦點道具（FRP/獎品櫥窗），避免死角",
+    "百貨 mall 內空間天花 350cm，壁櫃 240cm 不會頂到天花，視覺比例佳",
+    "百貨空間有高低差(25cm)，需注意動線規劃和無障礙需求",
+    "走道寬度在 120-150cm 之間變化，最窄處 120cm 在壁櫃之間",
+    "拍貼機放最深處成功引流穿過貨架區（與 template 教訓一致）",
+    "店頭柱會影響動線，需繞柱設計，可利用柱體做展示面",
+    "百貨鐵捲門入口 100x230cm，開幕日需注意排隊動線不堵塞 mall 通道",
+    "儲藏室設在最底部角落，不佔用銷售面積但方便補貨",
+    "圓型展台放中央是好選擇，360度可接觸，坪效高"
+  ],
+
+  "photos": {
+    "floor_plan": "快閃店/202503 南港LaLaport /平配/粗略平配圖.jpg",
+    "floor_plan_pdf_flat": "快閃店/202503 南港LaLaport /平配/南港平配圖（平面）.pdf",
+    "floor_plan_pdf_ceiling": "快閃店/202503 南港LaLaport /平配/南港平配圖（天花）.pdf"
+  }
+}

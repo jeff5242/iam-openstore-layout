@@ -1,0 +1,58 @@
+{
+  "_description": "南港LaLaport Miffy快閃店 精準佈局座標",
+  "_case_id": "202503_lalaport_nangang",
+  "_venue": "L型空間 約1500cm x 900cm(外圍邊界), 133m2/40.2坪, 上方單入口, serpentine動線",
+  "_note": "原始JSON中9000x9000為誤標, 實際面積133m2/40.2坪, 此佈局以L型實際可用空間為準",
+  "_zones": {
+    "miffy": {"x": 0, "y": 0, "w": 1500, "h": 900, "color": "pink"}
+  },
+
+  "placed_props": [
+    {"name": "FRP", "x_cm": 200, "y_cm": 200, "rotated": false, "zone": "miffy", "notes": "入口左側深處大型FRP"},
+    {"name": "獎品櫥窗", "x_cm": 350, "y_cm": 200, "rotated": false, "zone": "miffy", "notes": "FRP旁展示扭蛋獎品"},
+
+    {"name": "壁櫃 H:240", "x_cm": 30, "y_cm": 100, "rotated": true, "zone": "miffy", "notes": "左牆壁櫃1 900x380x2400mm"},
+    {"name": "壁櫃 H:240", "x_cm": 30, "y_cm": 340, "rotated": true, "zone": "miffy", "notes": "左牆壁櫃2"},
+    {"name": "壁櫃 H:240", "x_cm": 1370, "y_cm": 100, "rotated": true, "zone": "miffy", "notes": "右牆壁櫃3 1000x360x2400mm"},
+    {"name": "壁櫃 H:240", "x_cm": 1370, "y_cm": 340, "rotated": true, "zone": "miffy", "notes": "右牆壁櫃4"},
+
+    {"name": "流水台 H:140", "x_cm": 600, "y_cm": 250, "rotated": false, "zone": "miffy", "notes": "中央偏上 L240xW120xH140"},
+
+    {"name": "圓型展台", "x_cm": 750, "y_cm": 450, "rotated": false, "zone": "miffy", "notes": "中央 Phi120xH140"},
+
+    {"name": "專區展台", "x_cm": 1050, "y_cm": 400, "rotated": false, "zone": "miffy", "notes": "右側中段 L200xW60xH90"},
+
+    {"name": "木層架-高", "x_cm": 200, "y_cm": 770, "rotated": false, "zone": "miffy", "notes": "底部沿牆 架1"},
+    {"name": "木層架-高", "x_cm": 300, "y_cm": 770, "rotated": false, "zone": "miffy", "notes": "底部沿牆 架2"},
+    {"name": "木層架-高", "x_cm": 400, "y_cm": 770, "rotated": false, "zone": "miffy", "notes": "底部沿牆 架3"},
+    {"name": "木層架-高", "x_cm": 600, "y_cm": 770, "rotated": false, "zone": "miffy", "notes": "底部沿牆 架4"},
+    {"name": "木層架-高", "x_cm": 700, "y_cm": 770, "rotated": false, "zone": "miffy", "notes": "底部沿牆 架5"},
+    {"name": "木層架-高", "x_cm": 800, "y_cm": 770, "rotated": false, "zone": "miffy", "notes": "底部沿牆 架6"},
+
+    {"name": "木層架-矮", "x_cm": 400, "y_cm": 450, "rotated": false, "zone": "miffy", "notes": "中島 矮架1"},
+    {"name": "木層架-矮", "x_cm": 530, "y_cm": 450, "rotated": false, "zone": "miffy", "notes": "中島 矮架2"},
+    {"name": "木層架-矮", "x_cm": 900, "y_cm": 600, "rotated": false, "zone": "miffy", "notes": "右側 矮架3"},
+    {"name": "木層架-矮", "x_cm": 1030, "y_cm": 600, "rotated": false, "zone": "miffy", "notes": "右側 矮架4"},
+
+    {"name": "中島展架", "x_cm": 300, "y_cm": 600, "rotated": false, "zone": "miffy", "notes": "左下區域多層展示架"},
+
+    {"name": "櫃檯 H:100", "x_cm": 400, "y_cm": 550, "rotated": false, "zone": "miffy", "notes": "左側中段收銀台"},
+
+    {"name": "小扭蛋機", "x_cm": 1000, "y_cm": 770, "rotated": false, "zone": "miffy", "notes": "底部角落扭蛋1"},
+    {"name": "小扭蛋機", "x_cm": 1055, "y_cm": 770, "rotated": false, "zone": "miffy", "notes": "底部角落扭蛋2"},
+    {"name": "小扭蛋機", "x_cm": 1110, "y_cm": 770, "rotated": false, "zone": "miffy", "notes": "底部角落扭蛋3"},
+
+    {"name": "拍貼機", "x_cm": 1250, "y_cm": 750, "rotated": false, "zone": "miffy", "notes": "右下角最深處靠牆"},
+
+    {"name": "dp點", "x_cm": 900, "y_cm": 770, "rotated": false, "zone": "miffy", "notes": "底部中段展示焦點"},
+
+    {"name": "旋轉小物架", "x_cm": 550, "y_cm": 350, "rotated": false, "zone": "miffy", "notes": "走道旁小物架1"},
+    {"name": "旋轉小物架", "x_cm": 900, "y_cm": 350, "rotated": false, "zone": "miffy", "notes": "走道旁小物架2"},
+
+    {"name": "層板", "x_cm": 1370, "y_cm": 550, "rotated": true, "zone": "miffy", "notes": "右牆壁掛層板 L120xW30"},
+
+    {"name": "儲藏室", "x_cm": 30, "y_cm": 750, "rotated": false, "zone": "miffy", "notes": "底部左角後勤空間"},
+    {"name": "矽酸鈣板隔間", "x_cm": 30, "y_cm": 500, "rotated": true, "zone": "miffy", "notes": "左側牆面隔間 H300"},
+    {"name": "電箱", "x_cm": 100, "y_cm": 800, "rotated": false, "zone": "miffy", "notes": "底部配電箱"}
+  ]
+}

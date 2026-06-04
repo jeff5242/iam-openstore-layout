@@ -1,0 +1,102 @@
+{
+  "_description": "新光三越南西店 Miffy × Moomin × Brunch Brother 3品牌 精準佈局座標",
+  "_case_id": "202604_nanxi_3brand",
+  "_venue": "1800cm x 1500cm, 底部3個主視覺入口(H235cm) + 左側入口, serpentine動線",
+  "_zones": {
+    "miffy": {"x": 0, "y": 0, "w": 630, "h": 1500, "color": "pink"},
+    "moomin": {"x": 630, "y": 0, "w": 630, "h": 1500, "color": "yellow"},
+    "brunch_brother": {"x": 1260, "y": 0, "w": 540, "h": 1500, "color": "blue"}
+  },
+
+  "placed_props": [
+    {"name": "主視覺", "x_cm": 150, "y_cm": 1400, "rotated": false, "zone": "miffy", "notes": "H235cm x 250cm miffy入口"},
+    {"name": "主視覺", "x_cm": 800, "y_cm": 1400, "rotated": false, "zone": "moomin", "notes": "H235cm x 250cm moomin入口"},
+    {"name": "主視覺", "x_cm": 1400, "y_cm": 1400, "rotated": false, "zone": "brunch_brother", "notes": "H235cm x 250cm BB入口"},
+
+    {"name": "miffy夜燈", "x_cm": 150, "y_cm": 1200, "rotated": false, "zone": "miffy", "notes": "miffy zone左下, LED燈殼字"},
+    {"name": "打卡區(miffy)", "x_cm": 100, "y_cm": 1100, "rotated": false, "zone": "miffy", "notes": "打卡牆+草莓+水果裝飾"},
+
+    {"name": "LED燈殼字", "x_cm": 300, "y_cm": 50, "rotated": false, "zone": "miffy", "notes": "miffy品牌字燈"},
+    {"name": "LED燈殼字", "x_cm": 900, "y_cm": 50, "rotated": false, "zone": "moomin", "notes": "moomin品牌字燈"},
+    {"name": "LED燈殼字", "x_cm": 1450, "y_cm": 50, "rotated": false, "zone": "brunch_brother", "notes": "BB品牌字燈"},
+
+    {"name": "吐司氣球", "x_cm": 1400, "y_cm": 1200, "rotated": false, "zone": "brunch_brother", "notes": "充氣氣球400cm高, BB zone右下入口地標"},
+    {"name": "角色方塊", "x_cm": 1500, "y_cm": 1250, "rotated": false, "zone": "brunch_brother", "notes": "300cm BB角色展示"},
+    {"name": "吐司鏡", "x_cm": 1670, "y_cm": 800, "rotated": true, "zone": "brunch_brother", "notes": "BB主題穿衣鏡, 右側靠牆"},
+
+    {"name": "高木層架(沿牆)", "x_cm": 30, "y_cm": 200, "rotated": true, "zone": "miffy", "notes": "miffy左側沿牆 1400cm"},
+    {"name": "高木層架(沿牆)", "x_cm": 30, "y_cm": 404, "rotated": true, "zone": "miffy"},
+    {"name": "高木層架(沿牆)", "x_cm": 30, "y_cm": 608, "rotated": true, "zone": "miffy"},
+    {"name": "高木層架(沿牆)", "x_cm": 30, "y_cm": 812, "rotated": true, "zone": "miffy"},
+    {"name": "高木層架(沿牆)", "x_cm": 30, "y_cm": 1016, "rotated": true, "zone": "miffy"},
+
+    {"name": "流水台", "x_cm": 250, "y_cm": 400, "rotated": false, "zone": "miffy"},
+    {"name": "流水台", "x_cm": 400, "y_cm": 400, "rotated": false, "zone": "miffy"},
+    {"name": "流水台", "x_cm": 250, "y_cm": 600, "rotated": false, "zone": "miffy"},
+    {"name": "流水台", "x_cm": 400, "y_cm": 600, "rotated": false, "zone": "miffy"},
+    {"name": "流水台", "x_cm": 250, "y_cm": 800, "rotated": false, "zone": "miffy"},
+    {"name": "流水台", "x_cm": 400, "y_cm": 800, "rotated": false, "zone": "miffy"},
+
+    {"name": "網格層板台", "x_cm": 750, "y_cm": 500, "rotated": false, "zone": "moomin"},
+    {"name": "網格層板台", "x_cm": 950, "y_cm": 500, "rotated": false, "zone": "moomin"},
+    {"name": "網格層板台", "x_cm": 850, "y_cm": 750, "rotated": false, "zone": "moomin"},
+
+    {"name": "高木層架", "x_cm": 700, "y_cm": 1000, "rotated": false, "zone": "moomin", "notes": "中央偏下結帳走道引導"},
+    {"name": "高木層架", "x_cm": 804, "y_cm": 1000, "rotated": false, "zone": "moomin"},
+    {"name": "高木層架", "x_cm": 908, "y_cm": 1000, "rotated": false, "zone": "moomin"},
+    {"name": "高木層架", "x_cm": 1012, "y_cm": 1000, "rotated": false, "zone": "moomin"},
+
+    {"name": "結帳區", "x_cm": 800, "y_cm": 1100, "rotated": false, "zone": "moomin", "notes": "3zone交界中央結帳櫃"},
+
+    {"name": "木層架矮", "x_cm": 1300, "y_cm": 400, "rotated": false, "zone": "brunch_brother"},
+    {"name": "木層架矮", "x_cm": 1404, "y_cm": 400, "rotated": false, "zone": "brunch_brother"},
+    {"name": "木層架矮", "x_cm": 1508, "y_cm": 400, "rotated": false, "zone": "brunch_brother"},
+    {"name": "木層架矮", "x_cm": 1300, "y_cm": 600, "rotated": false, "zone": "brunch_brother"},
+    {"name": "木層架矮", "x_cm": 1404, "y_cm": 600, "rotated": false, "zone": "brunch_brother"},
+    {"name": "木層架矮", "x_cm": 1508, "y_cm": 600, "rotated": false, "zone": "brunch_brother"},
+
+    {"name": "白鐵架", "x_cm": 1350, "y_cm": 800, "rotated": false, "zone": "brunch_brother"},
+    {"name": "白鐵架", "x_cm": 1500, "y_cm": 800, "rotated": false, "zone": "brunch_brother"},
+
+    {"name": "200cm櫃檯(BB)", "x_cm": 1400, "y_cm": 1000, "rotated": false, "zone": "brunch_brother", "notes": "BB zone 200cm收銀台"},
+
+    {"name": "大扭蛋(MF)", "x_cm": 300, "y_cm": 200, "rotated": false, "zone": "miffy", "notes": "左上"},
+    {"name": "大扭蛋(AE)", "x_cm": 850, "y_cm": 1250, "rotated": false, "zone": "moomin", "notes": "中下"},
+    {"name": "大扭蛋(BB)", "x_cm": 1450, "y_cm": 200, "rotated": false, "zone": "brunch_brother", "notes": "右上"},
+
+    {"name": "小扭蛋", "x_cm": 500, "y_cm": 300, "rotated": false, "zone": "miffy"},
+
+    {"name": "拍貼機", "x_cm": 500, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上方靠牆"},
+    {"name": "拍貼機", "x_cm": 700, "y_cm": 30, "rotated": false, "zone": "moomin", "notes": "上方靠牆"},
+    {"name": "拍貼機", "x_cm": 1670, "y_cm": 400, "rotated": false, "zone": "brunch_brother", "notes": "右側靠牆"},
+    {"name": "拍貼機", "x_cm": 1670, "y_cm": 600, "rotated": false, "zone": "brunch_brother", "notes": "右側靠牆"},
+
+    {"name": "俯拍機", "x_cm": 1670, "y_cm": 700, "rotated": false, "zone": "brunch_brother", "notes": "右側靠牆"},
+
+    {"name": "diy手機殼機", "x_cm": 1350, "y_cm": 150, "rotated": false, "zone": "brunch_brother", "notes": "BB zone右上 diy中島"},
+    {"name": "diy手機殼機", "x_cm": 1500, "y_cm": 150, "rotated": false, "zone": "brunch_brother"},
+
+    {"name": "ikea桌+椅", "x_cm": 1300, "y_cm": 100, "rotated": false, "zone": "brunch_brother", "notes": "diy操作區 塑膠椅x8"},
+    {"name": "ikea桌+椅", "x_cm": 1300, "y_cm": 200, "rotated": false, "zone": "brunch_brother"},
+    {"name": "ikea桌+椅", "x_cm": 1400, "y_cm": 100, "rotated": false, "zone": "brunch_brother"},
+    {"name": "ikea桌+椅", "x_cm": 1400, "y_cm": 200, "rotated": false, "zone": "brunch_brother"},
+    {"name": "ikea桌+椅", "x_cm": 1500, "y_cm": 100, "rotated": false, "zone": "brunch_brother"},
+    {"name": "ikea桌+椅", "x_cm": 1500, "y_cm": 200, "rotated": false, "zone": "brunch_brother"},
+    {"name": "ikea桌+椅", "x_cm": 1600, "y_cm": 100, "rotated": false, "zone": "brunch_brother"},
+    {"name": "ikea桌+椅", "x_cm": 1600, "y_cm": 200, "rotated": false, "zone": "brunch_brother"},
+
+    {"name": "無框蓋", "x_cm": 400, "y_cm": 50, "rotated": false, "zone": "miffy", "notes": "miffy zone上方展示"},
+
+    {"name": "麵包包", "x_cm": 1350, "y_cm": 700, "rotated": false, "zone": "brunch_brother"},
+    {"name": "麵包包", "x_cm": 1500, "y_cm": 700, "rotated": false, "zone": "brunch_brother"},
+
+    {"name": "一天一吐司", "x_cm": 1670, "y_cm": 900, "rotated": false, "zone": "brunch_brother", "notes": "BB主題右側展示"},
+
+    {"name": "置物區", "x_cm": 100, "y_cm": 1350, "rotated": false, "zone": "miffy", "notes": "miffy zone下方客人寄物"},
+    {"name": "置物區", "x_cm": 700, "y_cm": 900, "rotated": false, "zone": "moomin", "notes": "中央後勤"},
+
+    {"name": "電器室旁儲物", "x_cm": 50, "y_cm": 1400, "rotated": false, "zone": "miffy", "notes": "左下角電器室旁"},
+
+    {"name": "夾燈", "x_cm": 0, "y_cm": 0, "rotated": false, "zone": "miffy", "notes": "全場天花板84盞, 110v 70w 0.1A"}
+  ]
+}

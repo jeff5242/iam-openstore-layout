@@ -1,0 +1,83 @@
+{
+  "venue_id": "dream_mall",
+  "name": "夢時代",
+  "location": "高雄夢時代",
+  "date": "2025-08",
+  "dimensions": {
+    "width_cm": 2000,
+    "depth_cm": 1622,
+    "height_cm": null,
+    "area_m2": 324.4,
+    "area_ping": 98.1
+  },
+  "entrances": [
+    {
+      "id": "miffy_entrance",
+      "wall": "west",
+      "offset_cm": 300,
+      "width_cm": 225,
+      "type": "themed",
+      "label": "米飛入口"
+    },
+    {
+      "id": "moomin_entrance",
+      "wall": "west",
+      "offset_cm": 1200,
+      "width_cm": 225,
+      "type": "themed",
+      "label": "嚕嚕米入口"
+    }
+  ],
+  "obstacles": [
+    {"type": "low_ceiling", "note": "上方結構限高約160cm", "wall": "north", "depth_cm": 160}
+  ],
+  "electrical": {
+    "voltage": null,
+    "circuits": null,
+    "outlets": []
+  },
+  "ip_zones": [
+    {
+      "ip": "miffy",
+      "color": "#FFFDE0",
+      "area_ratio": 0.55,
+      "position_hint": "left_and_upper"
+    },
+    {
+      "ip": "moomin",
+      "color": "#FFD1DC",
+      "area_ratio": 0.45,
+      "position_hint": "right_and_lower"
+    }
+  ],
+  "reference_layout": {
+    "props_observed": [
+      {"name": "3M充氣miffy", "zone": "miffy", "position": "near_entrance", "note": "靠入口吸引人流"},
+      {"name": "大扭蛋", "zone": "miffy", "position": "midway", "count": 2},
+      {"name": "易拉展", "zone": "shared", "position": "midway", "count": 2},
+      {"name": "LED燈殼字", "zone": "miffy", "position": "center_back"},
+      {"name": "高木層架x6", "zone": "miffy", "position": "along_wall_left"},
+      {"name": "高木層架x8", "zone": "shared", "position": "along_wall_south", "span_cm": 930},
+      {"name": "新-網格層板", "zone": "shared", "position": "along_wall", "count": 3},
+      {"name": "白鐵架", "zone": "shared", "position": "center"},
+      {"name": "結帳區", "zone": "shared", "position": "center"},
+      {"name": "拍貼機", "zone": "moomin", "position": "far_end", "count": 2},
+      {"name": "舊-小扭蛋x5", "zone": "moomin", "position": "far_corner"},
+      {"name": "投影區", "zone": "shared", "position": "right_back"},
+      {"name": "繪畫區", "zone": "shared", "position": "right_back"},
+      {"name": "FRP大型公仔", "zone": "moomin", "position": "near_entrance", "count": 2},
+      {"name": "主視覺", "zone": "miffy", "position": "along_wall_left", "count": 2},
+      {"name": "滾水台", "zone": "shared", "position": "mid_left"},
+      {"name": "IKEA 80cm圓桌", "zone": "shared", "position": "center_right"},
+      {"name": "鏡子", "zone": "moomin", "position": "near_photobooth"},
+      {"name": "常溫玻璃櫃", "zone": "moomin", "position": "right_mid"}
+    ]
+  },
+  "wall_segments_cm": {
+    "north": [122, 450, 400, 500, 350, 300],
+    "south": [122, 600, 200, 930, 200],
+    "east": [160, 550, 412],
+    "west": [122, 250, 225, 160, 225, 180, 122]
+  },
+  "notes": "中型百貨空間。雙IP雙入口分流。拍貼機置於場地末端延長停留。底部930cm長排高木層架。"
+}

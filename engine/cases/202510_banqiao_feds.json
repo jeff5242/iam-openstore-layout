@@ -1,0 +1,75 @@
+{
+  "case_id": "202510_banqiao_feds",
+  "event_name": "我適綜合 板橋大遠百B1",
+  "venue_name": "板橋大遠百 B1",
+  "date_range": "2025-10 ~ 2025-11",
+  "mode": "pop_up",
+  "design_days": null,
+  "exhibition_days": null,
+
+  "space": {
+    "area_ping": 25,
+    "area_m2": 83,
+    "shape": "L_shape",
+    "shape_notes": "主區800x1100 + 下方440x440",
+    "opening": "single_side",
+    "opening_notes": "左下角斜向入口",
+    "width_cm": 800,
+    "depth_cm": 1560,
+    "has_pillars": true,
+    "pillar_notes": "多個黑色柱子分佈, 安全門在左上角"
+  },
+
+  "brands": ["miffy", "moomin"],
+  "brand_ratios": [0.50, 0.50],
+
+  "props_used": [
+    {"name": "拍貼機", "qty": 1, "category": "experience", "position": "右上角", "notes": "L186xW122xH200cm 靠牆"},
+    {"name": "大扭蛋", "qty": 1, "category": "gacha", "position": "左上區", "notes": "400cm寬+置物區"},
+    {"name": "新小扭蛋", "qty": 1, "category": "gacha", "position": "中段", "notes": "L119xW52xH180cm"},
+    {"name": "結帳櫃檯", "qty": 1, "category": "checkout", "position": "上方中段", "notes": "100cm寬"},
+    {"name": "網格層板台", "qty": 2, "category": "sales_shelf", "position": "中央", "notes": "L250xW65xH130cm"},
+    {"name": "白鐵架", "qty": 1, "category": "sales_shelf", "position": "左中段", "notes": "L320xW80xH130cm"},
+    {"name": "矮木層架", "qty": 8, "category": "sales_shelf", "position": "底部", "notes": "H150cm"},
+    {"name": "易拉展", "qty": 3, "category": "display", "position": "左上+中段", "notes": "品牌拉展"},
+    {"name": "鏡子", "qty": 1, "category": "utility", "position": "上方", "notes": "穿衣鏡 L40xW30xH150cm"},
+    {"name": "200cm ikea木桌", "qty": 1, "category": "utility", "position": "中段", "notes": "操作台"},
+    {"name": "泡沫dp點+姆明dp點+米飛dp點", "qty": 3, "category": "display", "position": "各處", "notes": "品牌展示"},
+    {"name": "拓情背板", "qty": 1, "category": "display", "position": "底部", "notes": "L180xW50xH128.5cm"},
+    {"name": "壁櫃", "qty": 2, "category": "sales_shelf", "position": "上方", "notes": "H240(綠色區)+H200(粉色區)"}
+  ],
+
+  "layout": {
+    "mode_used": "serpentine",
+    "aisle_width_cm": 120,
+    "aisle_width_range": "100-150",
+    "checkout_position": "upper_center",
+    "experience_position": "far_end",
+    "experience_notes": "拍貼右上",
+    "gacha_position": "upper_left",
+    "shelf_layout": "along_wall_and_center",
+    "flow_direction": "bottom_left_entrance -> 矮木層架(底部) -> 拓情背板+米飛dp -> 白鐵架 -> 網格台 -> 結帳 -> 大扭蛋(左上) -> 拍貼機(右上) -> exit",
+    "special_notes": "板橋大遠百B1為L型場地，主區800x1100cm+下方突出440x440cm。有安全門和多柱。H240牆面(綠色)用於壁櫃區。"
+  },
+
+  "results": {
+    "total_revenue": null,
+    "revenue_per_ping": null,
+    "daily_foot_traffic": null,
+    "event_days": null,
+    "rating": null
+  },
+
+  "lessons_learned": [
+    "板橋大遠百B1為L型場地，下方突出區域(440x440)適合放dp點+背板",
+    "拍貼機放右上角最深處(186cm)靠牆，穿越所有商品區",
+    "大扭蛋+置物區放左上方(400cm寬)，充分利用角落",
+    "多柱子限制走道配置，最窄處100cm(低於120cm法規建議)",
+    "壁櫃H240(綠)和H200(粉)兩種高度混用，營造層次感",
+    "新小扭蛋(119x52x180)放中段比傳統小扭蛋更省空間"
+  ],
+
+  "photos": {
+    "floor_plan": "快閃店/202510板橋大遠百-我適綜合.pdf"
+  }
+}

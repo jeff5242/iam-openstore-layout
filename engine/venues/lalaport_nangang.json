@@ -1,0 +1,64 @@
+{
+  "venue_id": "lalaport_nangang",
+  "name": "南港LaLaport",
+  "location": "台北南港",
+  "dimensions": {
+    "width_cm": 1500,
+    "depth_cm": 900,
+    "area_m2": 133,
+    "_note": "133.05m2 / 40.26坪, L型空間估算為矩形可用區"
+  },
+  "entrances": [
+    {
+      "id": "main",
+      "wall": "north",
+      "offset_cm": 400,
+      "width_cm": 100,
+      "type": "main",
+      "label": "百貨鐵捲門 100x230cm"
+    }
+  ],
+  "walls": [
+    {
+      "wall": "north",
+      "type": "mall_aisle",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 400, "note": "入口左側"},
+        {"start_cm": 500, "end_cm": 1500, "note": "入口右側 流水台H140+壁櫃"}
+      ],
+      "neighbor": "mall_walkway"
+    },
+    {
+      "wall": "south",
+      "type": "wall",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 1500, "note": "底部：儲藏室+小扭蛋+拍貼機+dp點"}
+      ],
+      "neighbor": "wall"
+    },
+    {
+      "wall": "west",
+      "type": "wall",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 900, "note": "左側：壁櫃H240 x4+矽酸鈣板H300+中島"}
+      ],
+      "neighbor": "wall"
+    },
+    {
+      "wall": "east",
+      "type": "wall",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 500, "note": "右側上段：壁櫃H240 x2+流水台H140"},
+        {"start_cm": 500, "end_cm": 900, "note": "右側下段：壁櫃H240+專區展台"}
+      ],
+      "neighbor": "wall"
+    }
+  ],
+  "obstacles": [
+    {"type": "column", "x_cm": 1050, "y_cm": 350, "width_cm": 50, "depth_cm": 50, "note": "店頭柱 RC柱"}
+  ],
+  "ip_zones": [
+    {"ip": "miffy", "area_ratio": 1.0, "position_hint": "full"}
+  ],
+  "notes": "MITSUI SHOPPING PARK LALAPORT南港。百貨鐵捲門入口100x230cm。壁櫃H240為主力陳列。店頭柱需繞柱設計。儲藏室在底部角落。"
+}

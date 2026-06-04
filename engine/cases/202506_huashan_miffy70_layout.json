@@ -1,0 +1,64 @@
+{
+  "_description": "華山1914文創園區 Miffy 70週年 精準佈局座標",
+  "_case_id": "202506_huashan_miffy70",
+  "_venue": "1567cm x 740cm, 底部單入口(主視覺+拱門700cm), serpentine動線",
+  "_zones": {
+    "miffy": {"x": 0, "y": 0, "w": 1567, "h": 740, "color": "pink"}
+  },
+
+  "placed_props": [
+    {"name": "主視覺+拱門", "x_cm": 434, "y_cm": 680, "rotated": false, "zone": "miffy", "notes": "底部入口 230+240+230=700cm寬"},
+
+    {"name": "高木層架", "x_cm": 200, "y_cm": 610, "rotated": false, "zone": "miffy", "notes": "底部沿牆group1 架1"},
+    {"name": "高木層架", "x_cm": 300, "y_cm": 610, "rotated": false, "zone": "miffy", "notes": "底部沿牆group1 架2"},
+    {"name": "高木層架", "x_cm": 400, "y_cm": 610, "rotated": false, "zone": "miffy", "notes": "底部沿牆group1 架3"},
+    {"name": "高木層架", "x_cm": 500, "y_cm": 610, "rotated": false, "zone": "miffy", "notes": "底部沿牆group1 架4"},
+    {"name": "高木層架", "x_cm": 600, "y_cm": 610, "rotated": false, "zone": "miffy", "notes": "底部沿牆group1 架5"},
+    {"name": "高木層架", "x_cm": 700, "y_cm": 610, "rotated": false, "zone": "miffy", "notes": "底部沿牆group1 架6"},
+
+    {"name": "高木層架", "x_cm": 830, "y_cm": 610, "rotated": false, "zone": "miffy", "notes": "底部沿牆group2 架1"},
+    {"name": "高木層架", "x_cm": 930, "y_cm": 610, "rotated": false, "zone": "miffy", "notes": "底部沿牆group2 架2"},
+    {"name": "高木層架", "x_cm": 1030, "y_cm": 610, "rotated": false, "zone": "miffy", "notes": "底部沿牆group2 架3"},
+    {"name": "高木層架", "x_cm": 1130, "y_cm": 610, "rotated": false, "zone": "miffy", "notes": "底部沿牆group2 架4"},
+
+    {"name": "高木層架", "x_cm": 30, "y_cm": 200, "rotated": true, "zone": "miffy", "notes": "左牆group3 架1"},
+    {"name": "高木層架", "x_cm": 30, "y_cm": 304, "rotated": true, "zone": "miffy", "notes": "左牆group3 架2"},
+    {"name": "高木層架", "x_cm": 30, "y_cm": 408, "rotated": true, "zone": "miffy", "notes": "左牆group3 架3"},
+    {"name": "高木層架", "x_cm": 30, "y_cm": 512, "rotated": true, "zone": "miffy", "notes": "左牆group3 架4"},
+
+    {"name": "高木層架", "x_cm": 1437, "y_cm": 200, "rotated": true, "zone": "miffy", "notes": "右牆group4 架1"},
+    {"name": "高木層架", "x_cm": 1437, "y_cm": 304, "rotated": true, "zone": "miffy", "notes": "右牆group4 架2"},
+    {"name": "高木層架", "x_cm": 1437, "y_cm": 408, "rotated": true, "zone": "miffy", "notes": "右牆group4 架3"},
+
+    {"name": "流水台", "x_cm": 500, "y_cm": 350, "rotated": false, "zone": "miffy", "notes": "中央流水台1 L200xW100xH130"},
+    {"name": "流水台", "x_cm": 800, "y_cm": 350, "rotated": false, "zone": "miffy", "notes": "中央流水台2"},
+
+    {"name": "新網格台", "x_cm": 1100, "y_cm": 350, "rotated": false, "zone": "miffy", "notes": "中央偏右商品台 L250xW65xH130"},
+
+    {"name": "3M充氣miffy", "x_cm": 700, "y_cm": 100, "rotated": false, "zone": "miffy", "notes": "中上方大型充氣 L164xW146x300cm"},
+
+    {"name": "大扭蛋(房子造型)", "x_cm": 200, "y_cm": 80, "rotated": false, "zone": "miffy", "notes": "左上區房子造型 400cm高"},
+    {"name": "大扭蛋", "x_cm": 400, "y_cm": 80, "rotated": false, "zone": "miffy", "notes": "上方左一般款"},
+
+    {"name": "拍貼機", "x_cm": 1437, "y_cm": 100, "rotated": true, "zone": "miffy", "notes": "右側靠牆 台1"},
+    {"name": "拍貼機", "x_cm": 1437, "y_cm": 540, "rotated": true, "zone": "miffy", "notes": "右側靠牆 台2"},
+
+    {"name": "70週年專區", "x_cm": 1100, "y_cm": 50, "rotated": false, "zone": "miffy", "notes": "右上角70週年特別展示 450cm寬"},
+
+    {"name": "淘淘缸", "x_cm": 200, "y_cm": 400, "rotated": false, "zone": "miffy", "notes": "左側撈撈體驗1"},
+    {"name": "淘淘缸", "x_cm": 200, "y_cm": 550, "rotated": false, "zone": "miffy", "notes": "左側撈撈體驗2"},
+
+    {"name": "大格衣miffy", "x_cm": 100, "y_cm": 600, "rotated": false, "zone": "miffy", "notes": "左下角FRP L100xW100x200cm"},
+
+    {"name": "結帳櫃檯", "x_cm": 350, "y_cm": 250, "rotated": false, "zone": "miffy", "notes": "左中段結帳 150cm寬"},
+
+    {"name": "充氣氣球", "x_cm": 1300, "y_cm": 100, "rotated": false, "zone": "miffy", "notes": "上方右側充氣氣球"},
+
+    {"name": "miffy版畫展示", "x_cm": 1200, "y_cm": 200, "rotated": false, "zone": "miffy", "notes": "右上展示區"},
+    {"name": "鏡子", "x_cm": 1350, "y_cm": 200, "rotated": false, "zone": "miffy", "notes": "右上穿衣鏡"},
+
+    {"name": "配電盤+保全系統", "x_cm": 30, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "左上角場地設備"},
+    {"name": "冰櫃", "x_cm": 900, "y_cm": 100, "rotated": false, "zone": "miffy", "notes": "上方中段冰櫃"},
+    {"name": "燈具", "x_cm": 0, "y_cm": 0, "rotated": false, "zone": "miffy", "notes": "天花板30盞均布(不佔地面)"}
+  ]
+}

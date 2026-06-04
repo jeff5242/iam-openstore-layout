@@ -1,0 +1,50 @@
+{
+  "_description": "板橋大遠百B1 我適綜合 精準佈局座標",
+  "_case_id": "202510_banqiao_feds",
+  "_venue": "L型 主區800x1100 + 下方突出440x440, 左下角斜向入口, serpentine動線",
+  "_zones": {
+    "miffy": {"x": 0, "y": 0, "w": 800, "h": 780, "color": "pink"},
+    "moomin": {"x": 0, "y": 780, "w": 800, "h": 780, "color": "blue"}
+  },
+
+  "placed_props": [
+    {"name": "矮木層架", "x_cm": 30, "y_cm": 1400, "rotated": false, "zone": "moomin", "notes": "底部突出區group 架1"},
+    {"name": "矮木層架", "x_cm": 124, "y_cm": 1400, "rotated": false, "zone": "moomin", "notes": "底部突出區group 架2"},
+    {"name": "矮木層架", "x_cm": 218, "y_cm": 1400, "rotated": false, "zone": "moomin", "notes": "底部突出區group 架3"},
+    {"name": "矮木層架", "x_cm": 312, "y_cm": 1400, "rotated": false, "zone": "moomin", "notes": "底部突出區group 架4"},
+    {"name": "矮木層架", "x_cm": 30, "y_cm": 1250, "rotated": false, "zone": "moomin", "notes": "底部上排group 架5"},
+    {"name": "矮木層架", "x_cm": 124, "y_cm": 1250, "rotated": false, "zone": "moomin", "notes": "底部上排group 架6"},
+    {"name": "矮木層架", "x_cm": 218, "y_cm": 1250, "rotated": false, "zone": "moomin", "notes": "底部上排group 架7"},
+    {"name": "矮木層架", "x_cm": 312, "y_cm": 1250, "rotated": false, "zone": "moomin", "notes": "底部上排group 架8"},
+
+    {"name": "拓情背板", "x_cm": 200, "y_cm": 1500, "rotated": false, "zone": "moomin", "notes": "底部突出區 L180xW50xH128.5"},
+
+    {"name": "泡沫dp點+姆明dp點+米飛dp點", "x_cm": 400, "y_cm": 1400, "rotated": false, "zone": "moomin", "notes": "底部突出區dp點1"},
+    {"name": "泡沫dp點+姆明dp點+米飛dp點", "x_cm": 400, "y_cm": 1200, "rotated": false, "zone": "moomin", "notes": "中段dp點2"},
+    {"name": "泡沫dp點+姆明dp點+米飛dp點", "x_cm": 600, "y_cm": 800, "rotated": false, "zone": "moomin", "notes": "miffy dp點3"},
+
+    {"name": "白鐵架", "x_cm": 30, "y_cm": 900, "rotated": false, "zone": "moomin", "notes": "左中段白鐵架 L320xW80xH130"},
+
+    {"name": "網格層板台", "x_cm": 300, "y_cm": 700, "rotated": false, "zone": "miffy", "notes": "中央網格台1 L250xW65xH130"},
+    {"name": "網格層板台", "x_cm": 300, "y_cm": 900, "rotated": false, "zone": "moomin", "notes": "中央網格台2"},
+
+    {"name": "壁櫃", "x_cm": 670, "y_cm": 100, "rotated": true, "zone": "miffy", "notes": "上方右壁櫃 H240(綠色區)"},
+    {"name": "壁櫃", "x_cm": 670, "y_cm": 350, "rotated": true, "zone": "miffy", "notes": "上方右壁櫃 H200(粉色區)"},
+
+    {"name": "結帳櫃檯", "x_cm": 400, "y_cm": 400, "rotated": false, "zone": "miffy", "notes": "上方中段結帳 100cm寬"},
+
+    {"name": "大扭蛋", "x_cm": 30, "y_cm": 200, "rotated": false, "zone": "miffy", "notes": "左上區大扭蛋+置物區 400cm寬"},
+
+    {"name": "新小扭蛋", "x_cm": 300, "y_cm": 550, "rotated": false, "zone": "miffy", "notes": "中段新小扭蛋 L119xW52xH180"},
+
+    {"name": "拍貼機", "x_cm": 650, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "右上角靠牆 186cm"},
+
+    {"name": "鏡子", "x_cm": 600, "y_cm": 200, "rotated": false, "zone": "miffy", "notes": "上方穿衣鏡 L40xW30xH150"},
+
+    {"name": "200cm ikea木桌", "x_cm": 400, "y_cm": 600, "rotated": false, "zone": "miffy", "notes": "中段操作台"},
+
+    {"name": "易拉展", "x_cm": 100, "y_cm": 100, "rotated": false, "zone": "miffy", "notes": "左上品牌拉展1"},
+    {"name": "易拉展", "x_cm": 500, "y_cm": 550, "rotated": false, "zone": "miffy", "notes": "中段品牌拉展2"},
+    {"name": "易拉展", "x_cm": 100, "y_cm": 600, "rotated": false, "zone": "miffy", "notes": "左側品牌拉展3"}
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "case_id": "202506_huashan_miffy70",
+  "event_name": "Miffy 70週年 華山1914文創園區",
+  "venue_name": "華山1914文創園區",
+  "date_range": "2025-06 ~ 2025-08",
+  "mode": "pop_up",
+  "design_days": null,
+  "exhibition_days": null,
+
+  "space": {
+    "area_ping": 34,
+    "area_m2": 112,
+    "shape": "rectangular",
+    "opening": "single_side",
+    "opening_notes": "bottom entrance via 主視覺+拱門",
+    "width_cm": 1567,
+    "width_notes": "390+395+391+391",
+    "depth_cm": 740,
+    "has_pillars": false,
+    "pillar_notes": ""
+  },
+
+  "brands": ["miffy"],
+  "brand_ratios": [1.0],
+
+  "props_used": [
+    {"name": "3M充氣miffy", "qty": 1, "category": "landmark", "position": "中上方", "notes": "L164xW146x300cm 大型充氣"},
+    {"name": "充氣氣球", "qty": 1, "category": "landmark", "position": "上方右側", "notes": "110v 275w 2.5A"},
+    {"name": "大扭蛋(房子造型)", "qty": 1, "category": "gacha", "position": "左上區", "notes": "L80xW69x83cm基座, 400cm高, 房子造型特殊"},
+    {"name": "大扭蛋", "qty": 1, "category": "gacha", "position": "上方左", "notes": "110v 400w 3.64A 一般款"},
+    {"name": "拍貼機", "qty": 2, "category": "experience", "position": "右側靠牆", "notes": "110v 400w 3.64A each, 一上一下"},
+    {"name": "高木層架", "qty": 17, "category": "sales_shelf", "position": "底部沿牆", "notes": "x6+x4+x4+x3 = 17架, @L90xW30xH180cm, 368cm底部牆面"},
+    {"name": "流水台", "qty": 2, "category": "sales_shelf", "position": "中央", "notes": "L200xW100xH130cm"},
+    {"name": "新網格台", "qty": 1, "category": "sales_shelf", "position": "中央偏右", "notes": "L250xW65xH130cm"},
+    {"name": "結帳櫃檯", "qty": 1, "category": "checkout", "position": "左中段", "notes": "結帳排隊動線設計 150cm寬"},
+    {"name": "70週年專區", "qty": 1, "category": "display", "position": "右上角", "notes": "miffy 70週年特別展示, 450cm"},
+    {"name": "淘淘缸", "qty": 2, "category": "experience", "position": "左側", "notes": "撈撈體驗"},
+    {"name": "大格衣miffy", "qty": 1, "category": "landmark", "position": "左下角", "notes": "L100xW100x200cm FRP"},
+    {"name": "主視覺+拱門", "qty": 1, "category": "display", "position": "底部入口", "notes": "230+240+230cm = 700cm 入口寬"},
+    {"name": "配電盤+保全系統", "qty": 1, "category": "utility", "position": "左上角", "notes": "場地設備"},
+    {"name": "燈具", "qty": 30, "category": "utility", "position": "天花板", "notes": "110v 15w 0.14A each"},
+    {"name": "冰櫃", "qty": 1, "category": "utility", "position": "上方中段", "notes": "110v 145w 1.8A"},
+    {"name": "miffy版畫展示", "qty": 1, "category": "display", "position": "右上", "notes": "展示區"},
+    {"name": "鏡子", "qty": 1, "category": "utility", "position": "右上", "notes": "穿衣鏡"}
+  ],
+
+  "layout": {
+    "mode_used": "serpentine",
+    "aisle_width_cm": 130,
+    "aisle_width_range": "125-150",
+    "checkout_position": "center_left",
+    "checkout_notes": "結帳排隊動線 272cm寬通道",
+    "experience_position": "far_right",
+    "gacha_position": "near_entrance",
+    "gacha_notes": "左上",
+    "shelf_layout": "along_wall_and_center",
+    "flow_direction": "bottom_entrance(主視覺+拱門) -> 高木層架走廊 -> miffy版畫(右) -> 大格衣miffy(左下) -> 流水台+新網格台 -> 3M充氣(中) -> 大扭蛋房子(左上) -> 拍貼機(右) -> 70週年專區 -> exit",
+    "special_notes": "華山場地1567x740cm，入口有排隊動線設計（結帳和拍照分流）。大扭蛋房子造型是特殊定製款。580cm深度走道區。"
+  },
+
+  "results": {
+    "total_revenue": null,
+    "revenue_per_ping": null,
+    "daily_foot_traffic": null,
+    "event_days": null,
+    "rating": null
+  },
+
+  "lessons_learned": [
+    "華山場地1567x740cm適合單品牌miffy 70週年主題展",
+    "大扭蛋房子造型是特殊款，視覺效果好但佔地更大(400cm高)",
+    "3M充氣miffy(164x146x300cm)放中上方作視覺焦點",
+    "高木層架x17沿底牆排列(6+4+4+3)，形成入口後商品走廊",
+    "排隊動線設計：結帳排隊(272cm寬通道)和拍照排隊分開",
+    "入口拱門230+240+230=700cm，幾乎等於場地全寬",
+    "拍貼機x2在右側靠牆上下排列(h240)，符合靠牆原則",
+    "70週年專區放右上角深處(450cm寬)，引流至深處"
+  ],
+
+  "photos": {
+    "floor_plan": "快閃店/202506-華山文創園區 miffy 70週年.jpg"
+  }
+}

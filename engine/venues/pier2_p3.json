@@ -1,0 +1,54 @@
+{
+  "venue_id": "pier2_p3",
+  "name": "駁二藝術特區 P3 倉庫",
+  "location": "高雄駁二",
+  "date": "2025-12",
+  "dimensions": {
+    "width_cm": 4990,
+    "depth_cm": 2325,
+    "height_cm": null,
+    "area_m2": 1150
+  },
+  "entrances": [
+    {
+      "id": "main",
+      "wall": "south",
+      "offset_cm": 0,
+      "width_cm": 490,
+      "type": "main"
+    }
+  ],
+  "obstacles": [],
+  "electrical": {
+    "voltage": null,
+    "circuits": null,
+    "outlets": []
+  },
+  "ip_zones": [
+    {
+      "ip": "moomin",
+      "color": "#FFD1DC",
+      "area_ratio": 0.40,
+      "position_hint": "left"
+    },
+    {
+      "ip": "miffy",
+      "color": "#FFFDE0",
+      "area_ratio": 0.35,
+      "position_hint": "center"
+    },
+    {
+      "ip": "brunch_brother",
+      "color": "#E0F0FF",
+      "area_ratio": 0.25,
+      "position_hint": "right"
+    }
+  ],
+  "wall_segments_cm": {
+    "north": [580, 240, 460, 450, 150, 500, 420],
+    "south": [490, 630, 60, 500, 190, 120, 610, 410],
+    "east": [420],
+    "west": [970, 455]
+  },
+  "notes": "大型倉庫空間，無內柱，環形動線。大圖輸出規格 W440×H340cm / W420×H340cm。"
+}

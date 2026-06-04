@@ -1,0 +1,92 @@
+{
+  "venue_id": "nanxi_shinkong_2brand",
+  "name": "新光三越南西店（2品牌）",
+  "location": "台北南西",
+  "dimensions": {
+    "width_cm": 2100,
+    "depth_cm": 1400,
+    "height_cm": 235,
+    "area_m2": 294,
+    "_note": "從 202501 南西MM平配圖提取"
+  },
+  "entrances": [
+    {
+      "id": "miffy_entrance",
+      "wall": "south",
+      "offset_cm": 34,
+      "width_cm": 210,
+      "type": "themed",
+      "label": "米飛入口"
+    },
+    {
+      "id": "moomin_entrance",
+      "wall": "south",
+      "offset_cm": 1500,
+      "width_cm": 300,
+      "type": "themed",
+      "label": "姆明入口"
+    },
+    {
+      "id": "checkout_exit",
+      "wall": "south",
+      "offset_cm": 538,
+      "width_cm": 210,
+      "type": "exit",
+      "label": "結帳出口"
+    }
+  ],
+  "walls": [
+    {
+      "wall": "north",
+      "type": "wall",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 400, "note": "miffy A-4/A-5 大扭蛋+週年專區"},
+        {"start_cm": 400, "end_cm": 700, "note": "拍貼機區"},
+        {"start_cm": 700, "end_cm": 1650, "note": "moomin B-2 水上小屋+FRP區"},
+        {"start_cm": 1650, "end_cm": 2100, "note": "moomin B-2 右段"}
+      ],
+      "neighbor": "wall"
+    },
+    {
+      "wall": "south",
+      "type": "mall_aisle",
+      "usable_segments": [
+        {"start_cm": 244, "end_cm": 538, "note": "米飛入口-結帳出口間"},
+        {"start_cm": 748, "end_cm": 1500, "note": "結帳出口-姆明入口間"},
+        {"start_cm": 1800, "end_cm": 2100, "note": "姆明入口右側"}
+      ],
+      "neighbor": "mall_walkway",
+      "blocked_by": ["米飛入口 210cm", "結帳出口 210cm", "姆明入口 300cm"]
+    },
+    {
+      "wall": "west",
+      "type": "wall",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 426, "note": "A-3 miffy打卡區 上段"},
+        {"start_cm": 480, "end_cm": 1050, "note": "A-3 miffy賣場+巨城白鐵"},
+        {"start_cm": 1050, "end_cm": 1400, "note": "A-2 下段"}
+      ],
+      "neighbor": "wall"
+    },
+    {
+      "wall": "east",
+      "type": "wall",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 700, "note": "moomin B-1 大絨毛區+打卡區"},
+        {"start_cm": 700, "end_cm": 1400, "note": "A-1/A-2 燈殼字+主視覺"}
+      ],
+      "neighbor": "wall"
+    }
+  ],
+  "obstacles": [
+    {"type": "column", "x_cm": 0, "y_cm": 0, "width_cm": 54, "depth_cm": 54, "note": "左上角柱"},
+    {"type": "column", "x_cm": 0, "y_cm": 1346, "width_cm": 34, "depth_cm": 54, "note": "左下角柱"},
+    {"type": "column", "x_cm": 2046, "y_cm": 0, "width_cm": 54, "depth_cm": 54, "note": "右上角柱"},
+    {"type": "column", "x_cm": 2046, "y_cm": 1346, "width_cm": 54, "depth_cm": 54, "note": "右下角柱"}
+  ],
+  "ip_zones": [
+    {"ip": "miffy", "color": "#FFD1DC", "area_ratio": 0.50, "position_hint": "left"},
+    {"ip": "moomin", "color": "#FFFDE0", "area_ratio": 0.50, "position_hint": "right"}
+  ],
+  "notes": "百貨櫃位 294m2。南牆3個開口（米飛入口+結帳出口+姆明入口）。右側有大絨毛FRP區（B-1 打卡區）。左側有miffy打卡區+週年專區。"
+}

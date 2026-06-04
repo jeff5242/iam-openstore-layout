@@ -1,0 +1,118 @@
+{
+  "case_id": "202512_pier2_p3",
+  "event_name": "Miffy × Moomin × Brunch Brother 新春快閃",
+  "venue_name": "高雄駁二大勇區 P3 倉庫",
+  "date_range": "2025-12-29 ~ 2026-03-10",
+  "mode": "long_term",
+  "design_days": null,
+  "exhibition_days": 71,
+
+  "space": {
+    "area_ping": 35,
+    "area_m2": 116,
+    "shape": "rectangular",
+    "opening": "single_side",
+    "width_cm": 4990,
+    "depth_cm": 2325,
+    "ceiling_cm": null,
+    "has_pillars": false,
+    "pillar_notes": "無內柱，大型倉庫空間"
+  },
+
+  "brands": ["miffy", "moomin", "brunch_brother"],
+  "brand_ratios": [0.40, 0.35, 0.25],
+  "brand_zones": {
+    "miffy": "left (pink zone, ~40%)",
+    "moomin": "center (yellow zone, ~35%)",
+    "brunch_brother": "right (green zone, ~25%)"
+  },
+
+  "props_used": [
+    {"name": "miffy夜燈", "qty": 1, "category": "landmark", "position": "miffy zone 深處角落", "notes": "100x100x200cm, GOBO投影燈打牆面光影"},
+    {"name": "miffy拍照框", "qty": 1, "category": "photo_spot", "position": "miffy zone 入口附近", "notes": "橘色大型相框，新春主題"},
+    {"name": "Moomin FRP 角色群", "qty": 15, "category": "landmark", "position": "分散於 moomin zone", "notes": "姆明房子/姆明與可兒/史力奇/小美/溜溜們划船/姆明爸爸媽媽/美寶/莫蘭等"},
+    {"name": "BB吐司氣球", "qty": 1, "category": "landmark", "position": "BB zone 入口", "notes": "375x200x400cm, 大型充氣"},
+    {"name": "大扭蛋機", "qty": 5, "category": "gacha", "position": "動線中段", "notes": "200x200x240cm, 110V/400W"},
+    {"name": "新大扭蛋機", "qty": 3, "category": "gacha", "position": "動線中段", "notes": "100x80x205cm, 110V/400W, 後面要留空間補蛋"},
+    {"name": "小扭蛋機", "qty": 9, "category": "gacha", "position": "各 zone 分散", "notes": "40x30x130cm, 上下為一台"},
+    {"name": "新小扭蛋機", "qty": 3, "category": "gacha", "position": "各 zone 分散", "notes": "119x52x180cm, 110V/13W"},
+    {"name": "纖殼拍貼機", "qty": 4, "category": "experience", "position": "各 zone 深處", "notes": "140x120x220cm, 110V/400W"},
+    {"name": "木作拍貼機", "qty": 5, "category": "experience", "position": "各 zone 深處", "notes": "182x122x200cm, 110V/400W"},
+    {"name": "diy手機殼機", "qty": 2, "category": "experience", "position": "BB zone", "notes": "125x83x170cm, 需 110V/300W"},
+    {"name": "廣告機", "qty": 3, "category": "display", "position": "入口及各 zone", "notes": "69x55x169cm, 110V/200W"},
+    {"name": "兌幣機", "qty": 2, "category": "utility", "position": "靠近扭蛋機區", "notes": "40x45x150cm"},
+    {"name": "150cm櫃檯(ibm桌)", "qty": 6, "category": "checkout", "position": "zone 交界處/中後段", "notes": "150x40x100cm, 最常用櫃檯"},
+    {"name": "200cm櫃檯", "qty": 2, "category": "checkout", "position": "主收銀區", "notes": "200x60x100cm, 要設計圖板包邊"},
+    {"name": "120cm櫃檯", "qty": 1, "category": "checkout", "position": "輔助收銀", "notes": "120x60x100cm"},
+    {"name": "白鐵架", "qty": 16, "category": "sales_shelf", "position": "沿牆排列", "notes": "200x80x130cm, 中間可延長"},
+    {"name": "網格層板台", "qty": 10, "category": "sales_shelf", "position": "沿牆/中島", "notes": "250x65x130cm"},
+    {"name": "木層架-高", "qty": 25, "category": "sales_shelf", "position": "沿牆排列", "notes": "89x30x180cm, 支架接起來寬86cm"},
+    {"name": "木層架-矮", "qty": 30, "category": "sales_shelf", "position": "沿牆/中島", "notes": "89x30x150cm"},
+    {"name": "八格櫃", "qty": 9, "category": "sales_shelf", "position": "櫃檯背後", "notes": "147x40x80cm, 通常放在櫃檯背後洞洞板前"},
+    {"name": "流水台", "qty": 15, "category": "sales_shelf", "position": "各 zone 中央", "notes": "200x100x120cm, 底座共用25台"},
+    {"name": "華山新中島(2連)", "qty": 1, "category": "sales_shelf", "position": "中央展示", "notes": "320x80x130cm"},
+    {"name": "華山新中島(1連)", "qty": 1, "category": "sales_shelf", "position": "中央展示", "notes": "160x80x130cm"},
+    {"name": "壁櫃", "qty": 6, "category": "sales_shelf", "position": "沿牆", "notes": "3米20櫃/2.4米10櫃/2米3櫃"},
+    {"name": "穿衣鏡", "qty": 9, "category": "utility", "position": "分散", "notes": "40x30x150cm, 開店均要配置"},
+    {"name": "木頭圍欄", "qty": 4, "category": "display", "position": "FRP 周圍", "notes": "130x80x10cm, 圍住大型 FRP"},
+    {"name": "木作角色立牌", "qty": 15, "category": "display", "position": "沿牆/走道", "notes": "各式 moomin 角色木作"},
+    {"name": "大樹木作", "qty": 6, "category": "display", "position": "moomin zone", "notes": "188x30x250cm"},
+    {"name": "moomin燈殼字", "qty": 2, "category": "display", "position": "moomin zone 入口/牆面", "notes": "110V/100W"},
+    {"name": "miffy燈殼字", "qty": 1, "category": "display", "position": "miffy zone 牆面", "notes": "200x10x60cm, 110V/100W"},
+    {"name": "GOBO投影燈", "qty": 4, "category": "display", "position": "miffy夜燈周圍/牆面", "notes": "35W+55W"},
+    {"name": "投影機+互動投影", "qty": 1, "category": "experience", "position": "miffy互動區", "notes": "100吋布幕+掃描器"},
+    {"name": "洞洞板", "qty": 20, "category": "utility", "position": "牆面結構", "notes": "寬120x高240cm"},
+    {"name": "帳篷", "qty": 4, "category": "utility", "position": "輕食區", "notes": "120-150x60x200cm"},
+    {"name": "餐車", "qty": 1, "category": "utility", "position": "輕食區", "notes": "180x70x210cm, moomin主題"},
+    {"name": "小米攝影機", "qty": 10, "category": "utility", "position": "各角落", "notes": "監控"},
+    {"name": "SOPLINE發票機", "qty": 2, "category": "utility", "position": "收銀台", "notes": "POS"}
+  ],
+
+  "layout": {
+    "mode_used": "loop",
+    "aisle_width_cm": 140,
+    "checkout_position": "boundary",
+    "checkout_notes": "收銀台設在品牌 zone 交界處，共用概念。3品牌各有至少1個收銀點",
+    "experience_position": "far_end",
+    "experience_notes": "拍貼機放各zone深處，延長客人停留時間並引導穿越貨架區",
+    "landmark_position": "near_entrance",
+    "landmark_notes": "各品牌大型FRP/充氣放在各zone入口或視覺焦點處",
+    "gacha_position": "midway",
+    "gacha_notes": "扭蛋機在動線中段觸發衝動消費，大扭蛋後面要留補蛋空間",
+    "shelf_layout": "along_wall",
+    "shelf_notes": "木層架/白鐵架沿牆緊密排列，流水台/中島在中央區域",
+    "wall_treatment": "洞洞板+壁櫃覆蓋牆面，上方掛大圖輸出 W440xH340cm / W420xH340cm",
+    "flow_direction": "south_entrance -> miffy(left) -> moomin(center) -> BB(right) -> exit",
+    "food_area": "moomin zone 後方，帳篷+餐車+冰箱"
+  },
+
+  "results": {
+    "total_revenue": null,
+    "revenue_per_ping": null,
+    "daily_foot_traffic": null,
+    "event_days": 71,
+    "rating": null
+  },
+
+  "lessons_learned": [
+    "大型倉庫(35坪+)適合3品牌分區，各品牌有獨立入口意象（牆面大圖+拱門）",
+    "Moomin zone 用藍紫色拱門搭配角色木作/FRP 營造沉浸感效果好",
+    "Miffy 夜燈 + GOBO投影在角落創造打卡暗房效果，需要獨立隔間空間",
+    "大扭蛋機(200x200cm)佔地大，5台排列需要至少10米牆面",
+    "150cm ibm桌櫃檯最常用，每開一店至少配1個",
+    "八格櫃放在櫃檯背後+洞洞板前面是標準組合",
+    "流水台底座共用25個，開展前要先確認底座數量和輸出包裝",
+    "穿衣鏡每店至少1面，放在商品區讓客人試穿配件",
+    "BB吐司氣球(375x200x400cm)體積極大，需預留充氣/收納空間",
+    "版權方嫌棄太老舊的FRP(大紅/大橘/旗袍/花衣miffy)不可用，需提前確認",
+    "新大扭蛋機後面要留空間補蛋，前面開門取鈔，側邊留3cm空隙開門",
+    "Moomin zone 外牆大圖有效吸引外部人流（駁二走道的路人）"
+  ],
+
+  "photos": {
+    "floor_plan": "快閃店/202512駁二 MM+MF+BB/平配/駁二P3倉庫 平配圖.jpg",
+    "floor_plan_ai": "快閃店/202512駁二 MM+MF+BB/平配/駁二P3倉庫 平配圖.ai",
+    "venue_photos_miffy": "快閃店/202512駁二 MM+MF+BB/展場照片/miffy/",
+    "venue_photos_moomin": "快閃店/202512駁二 MM+MF+BB/展場照片/moomin/"
+  }
+}

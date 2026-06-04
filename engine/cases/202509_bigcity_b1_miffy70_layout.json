@@ -1,0 +1,32 @@
+{
+  "_description": "新竹巨城B1 Miffy 70週年 精準佈局座標",
+  "_case_id": "202509_bigcity_b1_miffy70",
+  "_venue": "780cm x 240cm, 雙側入口(左+下), inline動線, 極小型5.5坪",
+  "_zones": {
+    "miffy": {"x": 0, "y": 0, "w": 780, "h": 240, "color": "pink"}
+  },
+
+  "placed_props": [
+    {"name": "高木層架", "x_cm": 30, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上方沿牆背靠背A排 架1"},
+    {"name": "高木層架", "x_cm": 124, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上方沿牆背靠背A排 架2"},
+    {"name": "高木層架", "x_cm": 218, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上方沿牆背靠背A排 架3"},
+    {"name": "高木層架", "x_cm": 312, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上方沿牆背靠背A排 架4"},
+
+    {"name": "高木層架", "x_cm": 30, "y_cm": 90, "rotated": false, "zone": "miffy", "notes": "背靠背B排 架5"},
+    {"name": "高木層架", "x_cm": 124, "y_cm": 90, "rotated": false, "zone": "miffy", "notes": "背靠背B排 架6"},
+    {"name": "高木層架", "x_cm": 218, "y_cm": 90, "rotated": false, "zone": "miffy", "notes": "背靠背B排 架7"},
+    {"name": "高木層架", "x_cm": 312, "y_cm": 90, "rotated": false, "zone": "miffy", "notes": "背靠背B排 架8"},
+
+    {"name": "鏡子", "x_cm": 200, "y_cm": 60, "rotated": false, "zone": "miffy", "notes": "上方中央高木層架之間穿衣鏡"},
+
+    {"name": "小扭蛋機", "x_cm": 440, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上方扭蛋1"},
+    {"name": "小扭蛋機", "x_cm": 495, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上方扭蛋2"},
+    {"name": "小扭蛋機", "x_cm": 550, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "上方扭蛋3"},
+
+    {"name": "流水台", "x_cm": 450, "y_cm": 130, "rotated": false, "zone": "miffy", "notes": "下方流水台1 L200xW100xH130"},
+    {"name": "流水台", "x_cm": 450, "y_cm": 190, "rotated": false, "zone": "miffy", "notes": "下方流水台2"},
+
+    {"name": "結帳櫃台", "x_cm": 650, "y_cm": 140, "rotated": false, "zone": "miffy", "notes": "右下結帳 L150xW40xH98.5"},
+    {"name": "花車型巨城櫃檯", "x_cm": 700, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "右下角場地花車型櫃位"}
+  ]
+}

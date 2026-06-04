@@ -1,0 +1,95 @@
+{
+  "venue_id": "songshan_art_space",
+  "name": "松山文創園區 藝異空間",
+  "location": "台北松山",
+  "date": "2025-06",
+  "dimensions": {
+    "width_cm": 830,
+    "depth_cm": 700,
+    "height_cm": 424,
+    "area_m2": 58,
+    "_note": "實際展場紅線範圍（非建築柱距 1315x1212）"
+  },
+  "entrances": [
+    {
+      "id": "main",
+      "wall": "west",
+      "offset_cm": 220,
+      "width_cm": 170,
+      "type": "main",
+      "label": "主視覺-洋門"
+    }
+  ],
+  "exits": [
+    {
+      "id": "south_door",
+      "wall": "south",
+      "offset_cm": 300,
+      "width_cm": 100,
+      "note": "不開放，門H:2100mm"
+    }
+  ],
+  "walls": [
+    {
+      "wall": "north",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 345, "note": "溜溜休憩區+松菸櫃"},
+        {"start_cm": 400, "end_cm": 490, "note": "洞洞板×2"},
+        {"start_cm": 490, "end_cm": 830, "note": "松菸櫃+高木層架×4"}
+      ]
+    },
+    {
+      "wall": "south",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 300, "note": "松菸櫃整排"},
+        {"start_cm": 400, "end_cm": 830, "note": "松菸櫃續排"}
+      ],
+      "blocked_by": ["south_door"]
+    },
+    {
+      "wall": "west",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 220, "note": "溜溜休憩區上方"},
+        {"start_cm": 390, "end_cm": 700, "note": "FRP拍照區+鏡面牆"}
+      ],
+      "blocked_by": ["main entrance 170cm"]
+    },
+    {
+      "wall": "east",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 700, "note": "高木層架×3+小扭蛋+操作台+拍貼機，全段可用"}
+      ]
+    }
+  ],
+  "obstacles": [
+    {"type": "column", "x_cm": 0, "y_cm": 0, "width_cm": 63, "depth_cm": 80, "note": "左上角柱"},
+    {"type": "column", "x_cm": 0, "y_cm": 580, "width_cm": 54, "depth_cm": 60, "note": "左下角柱"},
+    {"type": "column", "x_cm": 300, "y_cm": 0, "width_cm": 80, "depth_cm": 80, "note": "上方第2柱"},
+    {"type": "column", "x_cm": 766, "y_cm": 0, "width_cm": 65, "depth_cm": 65, "note": "右上角柱"}
+  ],
+  "electrical": {
+    "voltage": 110,
+    "circuits": 5,
+    "outlets": [
+      {"id": 9, "x_cm": 0, "y_cm": 50},
+      {"id": 13, "x_cm": 200, "y_cm": 0},
+      {"id": 3, "x_cm": 700, "y_cm": 0},
+      {"id": 10, "x_cm": 830, "y_cm": 50},
+      {"id": 14, "x_cm": 830, "y_cm": 400}
+    ]
+  },
+  "ip_zones": [
+    {
+      "ip": "moomin",
+      "color": "#FFD1DC",
+      "area_ratio": 1.0,
+      "position_hint": "full"
+    }
+  ],
+  "ceiling": {
+    "fixture_height_mm": 3387,
+    "has_projector": true,
+    "ac_units": 4
+  },
+  "notes": "小型空間 58m²。入口左側(西牆 170cm)。底部整排松菸櫃×8。右牆高木層架垂直排列。中央有吊旗和網格層板台。"
+}

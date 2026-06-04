@@ -1,0 +1,31 @@
+{
+  "_description": "高雄左營新光三越2館彩虹市集 IAM我適文創 精準佈局座標",
+  "_case_id": "202510_kaohsiung_shinkong2",
+  "_venue": "560cm x 350cm, 多面開放(兩側手扶梯), inline動線, 極小型6坪",
+  "_zones": {
+    "moomin": {"x": 0, "y": 0, "w": 280, "h": 350, "color": "red"},
+    "miffy": {"x": 280, "y": 0, "w": 280, "h": 350, "color": "pink"}
+  },
+
+  "placed_props": [
+    {"name": "大扭蛋", "x_cm": 30, "y_cm": 100, "rotated": false, "zone": "moomin", "notes": "左下區大扭蛋 L130xW200xH240"},
+
+    {"name": "150cm櫃檯", "x_cm": 30, "y_cm": 30, "rotated": false, "zone": "moomin", "notes": "左上收銀台1 MOOMIN標示"},
+    {"name": "150cm櫃檯", "x_cm": 185, "y_cm": 30, "rotated": false, "zone": "moomin", "notes": "左上收銀台2"},
+
+    {"name": "MOOMIN展架", "x_cm": 200, "y_cm": 130, "rotated": false, "zone": "moomin", "notes": "中上MOOMIN展架 120cm寬"},
+
+    {"name": "MIFFY展架", "x_cm": 350, "y_cm": 130, "rotated": false, "zone": "miffy", "notes": "中右MIFFY展架 95cm寬"},
+
+    {"name": "流水台", "x_cm": 380, "y_cm": 250, "rotated": false, "zone": "miffy", "notes": "右下MIFFY商品 200x60cm"},
+
+    {"name": "大橘衣miffy", "x_cm": 400, "y_cm": 150, "rotated": false, "zone": "miffy", "notes": "右中miffy商品展示"},
+
+    {"name": "木層板", "x_cm": 100, "y_cm": 310, "rotated": false, "zone": "moomin", "notes": "底部展示板1 150x40cm"},
+    {"name": "木層板", "x_cm": 260, "y_cm": 310, "rotated": false, "zone": "moomin", "notes": "底部展示板2"},
+    {"name": "木層板", "x_cm": 420, "y_cm": 310, "rotated": false, "zone": "miffy", "notes": "底部展示板3"},
+
+    {"name": "木作拍貼機", "x_cm": 500, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "右上方外側拍貼 186cm(主區外)"},
+    {"name": "新小扭蛋", "x_cm": 500, "y_cm": 220, "rotated": false, "zone": "miffy", "notes": "右上方外側扭蛋 119cm(拍貼機旁)"}
+  ]
+}

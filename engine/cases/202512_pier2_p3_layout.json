@@ -1,0 +1,149 @@
+{
+  "_description": "駁二P3倉庫 精準佈局座標（從原始平配圖提取）",
+  "_case_id": "202512_pier2_p3",
+  "_venue": "4990cm x 2325cm, 入口南側490cm",
+  "_zones": {
+    "miffy": {"x": 0, "y": 0, "w": 2000, "h": 2325, "color": "pink"},
+    "moomin": {"x": 2000, "y": 0, "w": 1750, "h": 2325, "color": "yellow"},
+    "brunch_brother": {"x": 3750, "y": 0, "w": 1240, "h": 2325, "color": "green"}
+  },
+
+  "placed_props": [
+    {"name": "木層架-高", "x_cm": 100, "y_cm": 30, "rotated": false, "zone": "miffy"},
+    {"name": "木層架-高", "x_cm": 204, "y_cm": 30, "rotated": false, "zone": "miffy"},
+    {"name": "木層架-高", "x_cm": 308, "y_cm": 30, "rotated": false, "zone": "miffy"},
+    {"name": "木層架-高", "x_cm": 412, "y_cm": 30, "rotated": false, "zone": "miffy"},
+    {"name": "木層架-高", "x_cm": 516, "y_cm": 30, "rotated": false, "zone": "miffy"},
+    {"name": "木層架-高", "x_cm": 620, "y_cm": 30, "rotated": false, "zone": "miffy"},
+    {"name": "木層架-高", "x_cm": 724, "y_cm": 30, "rotated": false, "zone": "miffy"},
+    {"name": "木層架-高", "x_cm": 828, "y_cm": 30, "rotated": false, "zone": "miffy"},
+
+    {"name": "壁櫃 H200", "x_cm": 30, "y_cm": 100, "rotated": true, "zone": "miffy"},
+    {"name": "壁櫃 H200", "x_cm": 30, "y_cm": 320, "rotated": true, "zone": "miffy"},
+    {"name": "壁櫃 H200", "x_cm": 30, "y_cm": 540, "rotated": true, "zone": "miffy"},
+    {"name": "壁櫃 H200", "x_cm": 30, "y_cm": 760, "rotated": true, "zone": "miffy"},
+
+    {"name": "流水台", "x_cm": 400, "y_cm": 500, "rotated": false, "zone": "miffy"},
+    {"name": "流水台", "x_cm": 700, "y_cm": 500, "rotated": false, "zone": "miffy"},
+    {"name": "流水台", "x_cm": 400, "y_cm": 800, "rotated": false, "zone": "miffy"},
+    {"name": "流水台", "x_cm": 700, "y_cm": 800, "rotated": false, "zone": "miffy"},
+    {"name": "網格層板台", "x_cm": 1050, "y_cm": 500, "rotated": false, "zone": "miffy"},
+    {"name": "網格層板台", "x_cm": 1050, "y_cm": 800, "rotated": false, "zone": "miffy"},
+
+    {"name": "木層架-矮", "x_cm": 1870, "y_cm": 100, "rotated": true, "zone": "miffy"},
+    {"name": "木層架-矮", "x_cm": 1870, "y_cm": 204, "rotated": true, "zone": "miffy"},
+    {"name": "木層架-矮", "x_cm": 1870, "y_cm": 308, "rotated": true, "zone": "miffy"},
+    {"name": "木層架-矮", "x_cm": 1870, "y_cm": 412, "rotated": true, "zone": "miffy"},
+
+    {"name": "鐵殼拍貼機", "x_cm": 200, "y_cm": 200, "rotated": false, "zone": "miffy"},
+    {"name": "miffy夜燈", "x_cm": 1400, "y_cm": 150, "rotated": false, "zone": "miffy"},
+    {"name": "GOBO投影燈", "x_cm": 1350, "y_cm": 100, "rotated": false, "zone": "miffy"},
+    {"name": "投影機+互動投影", "x_cm": 1500, "y_cm": 200, "rotated": false, "zone": "miffy"},
+
+    {"name": "大扭蛋機", "x_cm": 300, "y_cm": 1800, "rotated": false, "zone": "miffy"},
+    {"name": "大扭蛋機", "x_cm": 600, "y_cm": 1800, "rotated": false, "zone": "miffy"},
+    {"name": "小扭蛋機", "x_cm": 900, "y_cm": 1950, "rotated": false, "zone": "miffy"},
+    {"name": "小扭蛋機", "x_cm": 955, "y_cm": 1950, "rotated": false, "zone": "miffy"},
+    {"name": "小扭蛋機", "x_cm": 1010, "y_cm": 1950, "rotated": false, "zone": "miffy"},
+    {"name": "兌幣機", "x_cm": 1080, "y_cm": 1950, "rotated": false, "zone": "miffy"},
+    {"name": "miffy拍照框", "x_cm": 1300, "y_cm": 1900, "rotated": false, "zone": "miffy"},
+
+    {"name": "木層架-高", "x_cm": 100, "y_cm": 2195, "rotated": false, "zone": "miffy"},
+    {"name": "木層架-高", "x_cm": 204, "y_cm": 2195, "rotated": false, "zone": "miffy"},
+    {"name": "木層架-高", "x_cm": 308, "y_cm": 2195, "rotated": false, "zone": "miffy"},
+    {"name": "木層架-高", "x_cm": 412, "y_cm": 2195, "rotated": false, "zone": "miffy"},
+    {"name": "木層架-高", "x_cm": 516, "y_cm": 2195, "rotated": false, "zone": "miffy"},
+
+    {"name": "150cm櫃檯", "x_cm": 1600, "y_cm": 1200, "rotated": false, "zone": "miffy"},
+    {"name": "摺疊桌 120cm", "x_cm": 1600, "y_cm": 1310, "rotated": true, "zone": "miffy"},
+    {"name": "八格櫃", "x_cm": 1580, "y_cm": 1100, "rotated": false, "zone": "miffy"},
+    {"name": "穿衣鏡", "x_cm": 1800, "y_cm": 600, "rotated": false, "zone": "miffy"},
+
+    {"name": "木層架-高", "x_cm": 2100, "y_cm": 30, "rotated": false, "zone": "moomin"},
+    {"name": "木層架-高", "x_cm": 2204, "y_cm": 30, "rotated": false, "zone": "moomin"},
+    {"name": "木層架-高", "x_cm": 2308, "y_cm": 30, "rotated": false, "zone": "moomin"},
+    {"name": "木層架-高", "x_cm": 2412, "y_cm": 30, "rotated": false, "zone": "moomin"},
+    {"name": "木層架-高", "x_cm": 2516, "y_cm": 30, "rotated": false, "zone": "moomin"},
+    {"name": "木層架-高", "x_cm": 2620, "y_cm": 30, "rotated": false, "zone": "moomin"},
+
+    {"name": "姆明房子", "x_cm": 2500, "y_cm": 600, "rotated": false, "zone": "moomin"},
+    {"name": "姆明與可兒", "x_cm": 2850, "y_cm": 500, "rotated": false, "zone": "moomin"},
+    {"name": "史力奇", "x_cm": 2350, "y_cm": 800, "rotated": false, "zone": "moomin"},
+    {"name": "小美", "x_cm": 2700, "y_cm": 850, "rotated": false, "zone": "moomin"},
+    {"name": "嚕嚕米爸爸站姿", "x_cm": 3000, "y_cm": 700, "rotated": false, "zone": "moomin"},
+    {"name": "姆明媽媽", "x_cm": 3150, "y_cm": 750, "rotated": false, "zone": "moomin"},
+    {"name": "溜溜們划船(5隻)", "x_cm": 2600, "y_cm": 1100, "rotated": false, "zone": "moomin"},
+    {"name": "木頭圍欄", "x_cm": 2450, "y_cm": 550, "rotated": false, "zone": "moomin"},
+    {"name": "木頭圍欄", "x_cm": 2450, "y_cm": 1050, "rotated": false, "zone": "moomin"},
+    {"name": "大樹木作", "x_cm": 2200, "y_cm": 400, "rotated": false, "zone": "moomin"},
+    {"name": "大樹木作", "x_cm": 2900, "y_cm": 400, "rotated": false, "zone": "moomin"},
+    {"name": "大樹木作", "x_cm": 3300, "y_cm": 600, "rotated": false, "zone": "moomin"},
+
+    {"name": "流水台", "x_cm": 2200, "y_cm": 1300, "rotated": false, "zone": "moomin"},
+    {"name": "流水台", "x_cm": 2500, "y_cm": 1300, "rotated": false, "zone": "moomin"},
+    {"name": "流水台", "x_cm": 2800, "y_cm": 1300, "rotated": false, "zone": "moomin"},
+    {"name": "流水台", "x_cm": 3100, "y_cm": 1300, "rotated": false, "zone": "moomin"},
+    {"name": "網格層板台", "x_cm": 2300, "y_cm": 1600, "rotated": false, "zone": "moomin"},
+    {"name": "網格層板台", "x_cm": 2700, "y_cm": 1600, "rotated": false, "zone": "moomin"},
+    {"name": "白鐵架", "x_cm": 3100, "y_cm": 1600, "rotated": false, "zone": "moomin"},
+
+    {"name": "鐵殼拍貼機", "x_cm": 2200, "y_cm": 200, "rotated": false, "zone": "moomin"},
+    {"name": "木作拍貼機", "x_cm": 3400, "y_cm": 200, "rotated": false, "zone": "moomin"},
+
+    {"name": "大扭蛋機", "x_cm": 2400, "y_cm": 1900, "rotated": false, "zone": "moomin"},
+    {"name": "小扭蛋機", "x_cm": 2700, "y_cm": 2000, "rotated": false, "zone": "moomin"},
+    {"name": "小扭蛋機", "x_cm": 2755, "y_cm": 2000, "rotated": false, "zone": "moomin"},
+    {"name": "小扭蛋機", "x_cm": 2810, "y_cm": 2000, "rotated": false, "zone": "moomin"},
+
+    {"name": "150cm櫃檯", "x_cm": 3400, "y_cm": 1200, "rotated": false, "zone": "moomin"},
+    {"name": "摺疊桌 180cm", "x_cm": 3400, "y_cm": 1310, "rotated": true, "zone": "moomin"},
+    {"name": "八格櫃", "x_cm": 3380, "y_cm": 1100, "rotated": false, "zone": "moomin"},
+    {"name": "穿衣鏡", "x_cm": 3550, "y_cm": 800, "rotated": false, "zone": "moomin"},
+
+    {"name": "木層架-高", "x_cm": 2100, "y_cm": 2195, "rotated": false, "zone": "moomin"},
+    {"name": "木層架-高", "x_cm": 2204, "y_cm": 2195, "rotated": false, "zone": "moomin"},
+    {"name": "木層架-高", "x_cm": 2308, "y_cm": 2195, "rotated": false, "zone": "moomin"},
+    {"name": "木層架-高", "x_cm": 2412, "y_cm": 2195, "rotated": false, "zone": "moomin"},
+    {"name": "木層架-高", "x_cm": 2516, "y_cm": 2195, "rotated": false, "zone": "moomin"},
+    {"name": "木層架-高", "x_cm": 2620, "y_cm": 2195, "rotated": false, "zone": "moomin"},
+
+    {"name": "帳篷", "x_cm": 3300, "y_cm": 300, "rotated": false, "zone": "moomin"},
+    {"name": "餐車", "x_cm": 3500, "y_cm": 300, "rotated": false, "zone": "moomin"},
+
+    {"name": "BB吐司氣球", "x_cm": 4200, "y_cm": 1800, "rotated": false, "zone": "brunch_brother"},
+
+    {"name": "木層架-矮", "x_cm": 3850, "y_cm": 30, "rotated": false, "zone": "brunch_brother"},
+    {"name": "木層架-矮", "x_cm": 3954, "y_cm": 30, "rotated": false, "zone": "brunch_brother"},
+    {"name": "木層架-矮", "x_cm": 4058, "y_cm": 30, "rotated": false, "zone": "brunch_brother"},
+    {"name": "木層架-矮", "x_cm": 4162, "y_cm": 30, "rotated": false, "zone": "brunch_brother"},
+
+    {"name": "壁櫃 H200", "x_cm": 4850, "y_cm": 100, "rotated": true, "zone": "brunch_brother"},
+    {"name": "壁櫃 H200", "x_cm": 4850, "y_cm": 320, "rotated": true, "zone": "brunch_brother"},
+
+    {"name": "流水台", "x_cm": 4000, "y_cm": 600, "rotated": false, "zone": "brunch_brother"},
+    {"name": "流水台", "x_cm": 4300, "y_cm": 600, "rotated": false, "zone": "brunch_brother"},
+    {"name": "流水台", "x_cm": 4000, "y_cm": 900, "rotated": false, "zone": "brunch_brother"},
+    {"name": "流水台", "x_cm": 4300, "y_cm": 900, "rotated": false, "zone": "brunch_brother"},
+    {"name": "網格層板台", "x_cm": 4600, "y_cm": 700, "rotated": false, "zone": "brunch_brother"},
+    {"name": "白鐵架", "x_cm": 4100, "y_cm": 1200, "rotated": false, "zone": "brunch_brother"},
+    {"name": "白鐵架", "x_cm": 4400, "y_cm": 1200, "rotated": false, "zone": "brunch_brother"},
+
+    {"name": "鐵殼拍貼機", "x_cm": 4700, "y_cm": 200, "rotated": false, "zone": "brunch_brother"},
+    {"name": "DIY手機殼機", "x_cm": 4500, "y_cm": 350, "rotated": false, "zone": "brunch_brother"},
+    {"name": "DIY手機殼機", "x_cm": 4650, "y_cm": 350, "rotated": false, "zone": "brunch_brother"},
+
+    {"name": "大扭蛋機", "x_cm": 4300, "y_cm": 1800, "rotated": false, "zone": "brunch_brother"},
+    {"name": "小扭蛋機", "x_cm": 4600, "y_cm": 2000, "rotated": false, "zone": "brunch_brother"},
+    {"name": "小扭蛋機", "x_cm": 4655, "y_cm": 2000, "rotated": false, "zone": "brunch_brother"},
+    {"name": "小扭蛋機", "x_cm": 4710, "y_cm": 2000, "rotated": false, "zone": "brunch_brother"},
+
+    {"name": "150cm櫃檯", "x_cm": 4600, "y_cm": 1400, "rotated": false, "zone": "brunch_brother"},
+    {"name": "八格櫃", "x_cm": 4580, "y_cm": 1300, "rotated": false, "zone": "brunch_brother"},
+    {"name": "穿衣鏡", "x_cm": 4800, "y_cm": 1000, "rotated": false, "zone": "brunch_brother"},
+
+    {"name": "木層架-矮", "x_cm": 3850, "y_cm": 2195, "rotated": false, "zone": "brunch_brother"},
+    {"name": "木層架-矮", "x_cm": 3954, "y_cm": 2195, "rotated": false, "zone": "brunch_brother"},
+    {"name": "木層架-矮", "x_cm": 4058, "y_cm": 2195, "rotated": false, "zone": "brunch_brother"},
+    {"name": "木層架-矮", "x_cm": 4162, "y_cm": 2195, "rotated": false, "zone": "brunch_brother"}
+  ]
+}

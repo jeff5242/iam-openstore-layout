@@ -1,0 +1,58 @@
+{
+  "_description": "新光三越南西店 Miffy x Moomin 精準佈局座標",
+  "_case_id": "202501_nanxi_miffy_moomin",
+  "_venue": "2100cm x 1400cm, 雙側入口(左下miffy/右下moomin), serpentine動線",
+  "_zones": {
+    "miffy": {"x": 0, "y": 0, "w": 1155, "h": 1400, "color": "pink"},
+    "moomin": {"x": 1155, "y": 0, "w": 945, "h": 1400, "color": "blue"}
+  },
+
+  "placed_props": [
+    {"name": "主視覺(miffy)", "x_cm": 100, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "250cm入口主視覺牆"},
+    {"name": "主視覺(moomin)", "x_cm": 1650, "y_cm": 30, "rotated": false, "zone": "moomin", "notes": "300cm入口主視覺牆"},
+
+    {"name": "3M充氣miffy", "x_cm": 100, "y_cm": 200, "rotated": false, "zone": "miffy", "notes": "左上角入口視覺焦點"},
+
+    {"name": "打卡區(miffy)", "x_cm": 200, "y_cm": 300, "rotated": false, "zone": "miffy", "notes": "A-2左下打卡框426cm高"},
+    {"name": "打卡區(moomin)", "x_cm": 1700, "y_cm": 300, "rotated": false, "zone": "moomin", "notes": "B-1右下抱樹姆明+燈殼字"},
+
+    {"name": "巨城白鐵", "x_cm": 300, "y_cm": 500, "rotated": false, "zone": "miffy", "notes": "A-3左側白鐵展架1"},
+    {"name": "巨城白鐵", "x_cm": 300, "y_cm": 700, "rotated": false, "zone": "miffy", "notes": "A-3左側白鐵展架2"},
+
+    {"name": "大扭蛋", "x_cm": 350, "y_cm": 900, "rotated": false, "zone": "miffy", "notes": "A-3左側大扭蛋"},
+    {"name": "大扭蛋", "x_cm": 200, "y_cm": 1200, "rotated": false, "zone": "miffy", "notes": "A-1底部大扭蛋"},
+
+    {"name": "草地米飛", "x_cm": 500, "y_cm": 300, "rotated": false, "zone": "miffy", "notes": "A-4上方草地場景"},
+    {"name": "週年專區", "x_cm": 400, "y_cm": 200, "rotated": false, "zone": "miffy", "notes": "A-5左上週年展示區L300xW120xH200"},
+
+    {"name": "新網格台", "x_cm": 500, "y_cm": 550, "rotated": false, "zone": "miffy", "notes": "miffy zone商品陳列1"},
+    {"name": "新網格台", "x_cm": 500, "y_cm": 800, "rotated": false, "zone": "miffy", "notes": "miffy zone商品陳列2"},
+    {"name": "新網格台", "x_cm": 800, "y_cm": 550, "rotated": false, "zone": "miffy", "notes": "miffy zone商品陳列3"},
+    {"name": "新網格台", "x_cm": 800, "y_cm": 800, "rotated": false, "zone": "miffy", "notes": "miffy zone商品陳列4"},
+
+    {"name": "拍貼機", "x_cm": 1000, "y_cm": 30, "rotated": false, "zone": "miffy", "notes": "A-7上方中段靠牆 台1"},
+    {"name": "拍貼機", "x_cm": 1000, "y_cm": 230, "rotated": false, "zone": "miffy", "notes": "A-7上方中段靠牆 台2"},
+
+    {"name": "結帳櫃檯(miffy)", "x_cm": 950, "y_cm": 1050, "rotated": false, "zone": "miffy", "notes": "C-2結帳區 130cm兩站"},
+
+    {"name": "電視牆", "x_cm": 200, "y_cm": 1350, "rotated": false, "zone": "miffy", "notes": "A-1底部數位看板"},
+
+    {"name": "新網格台", "x_cm": 1300, "y_cm": 550, "rotated": false, "zone": "moomin", "notes": "moomin zone商品陳列1"},
+    {"name": "新網格台", "x_cm": 1300, "y_cm": 800, "rotated": false, "zone": "moomin", "notes": "moomin zone商品陳列2"},
+    {"name": "新網格台", "x_cm": 1600, "y_cm": 700, "rotated": false, "zone": "moomin", "notes": "moomin zone商品陳列3"},
+
+    {"name": "FRP moomin角色群", "x_cm": 1400, "y_cm": 200, "rotated": false, "zone": "moomin", "notes": "B-3右上區姆明角色群(8隻)"},
+
+    {"name": "水上小屋", "x_cm": 1600, "y_cm": 400, "rotated": false, "zone": "moomin", "notes": "B-2上方moomin場景"},
+    {"name": "藍旗媽媽", "x_cm": 1800, "y_cm": 400, "rotated": false, "zone": "moomin", "notes": "B-2上方右角色FRP"},
+
+    {"name": "大絨毛區", "x_cm": 1900, "y_cm": 600, "rotated": false, "zone": "moomin", "notes": "B-3右側大絨毛展示"},
+
+    {"name": "結帳櫃檯(moomin)", "x_cm": 1250, "y_cm": 1050, "rotated": false, "zone": "moomin", "notes": "C-1結帳區 1站"},
+
+    {"name": "ikea桌", "x_cm": 1400, "y_cm": 900, "rotated": false, "zone": "moomin", "notes": "B-5中段操作桌1"},
+    {"name": "ikea桌", "x_cm": 1600, "y_cm": 900, "rotated": false, "zone": "moomin", "notes": "B-5中段操作桌2"},
+
+    {"name": "溜溜", "x_cm": 1800, "y_cm": 1200, "rotated": false, "zone": "moomin", "notes": "B-1右下溜溜互動區"}
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "case_id": "202503_hanshin_iam",
+  "event_name": "IAM 我適文創 高雄漢神巨蛋",
+  "venue_name": "高雄漢神巨蛋 八樓活動會館",
+  "date_range": "2025-03-12 ~ 2025-04-10",
+  "mode": "pop_up",
+  "design_days": null,
+  "exhibition_days": 30,
+
+  "space": {
+    "area_ping": 25,
+    "area_m2": 83,
+    "shape": "rectangular",
+    "opening": "single_side",
+    "width_cm": 900,
+    "depth_cm": 408,
+    "ceiling_cm": null,
+    "has_pillars": true,
+    "pillar_notes": "包柱 L240xW208xH240cm 在左中段"
+  },
+
+  "brands": ["miffy", "moomin", "sanrio", "disney"],
+  "brand_ratios": [0.30, 0.30, 0.20, 0.20],
+  "brand_zones": {
+    "miffy": "top-right (米飛毛絨/居家/配件/餐廚/文具/玩具/3C)",
+    "moomin": "center-left (姆明文具/玩具/3C/包袋/居家/配件/餐廚)",
+    "sanrio_disney": "top-left (三麗鷗/迪士尼/汪汪隊/寶可夢)",
+    "snoopy": "left (新史努比合)"
+  },
+
+  "props_used": [
+    {"name": "花衣米飛FRP", "qty": 1, "category": "landmark", "position": "右側深處", "notes": "L60xW40xH160cm 花衣造型"},
+    {"name": "抱樹姆明", "qty": 1, "category": "landmark", "position": "左下角", "notes": "L110xW110xH170cm"},
+    {"name": "木椿小美", "qty": 1, "category": "landmark", "position": "底部中段", "notes": "L42xW42xH110cm"},
+    {"name": "姆明燈殼字", "qty": 1, "category": "display", "position": "底部左", "notes": "L200xW20cm"},
+    {"name": "拍貼機", "qty": 2, "category": "experience", "position": "左側靠牆", "notes": "L186xW122xH200cm 兩台上下排列 靠牆240cm間距"},
+    {"name": "大扭蛋", "qty": 1, "category": "gacha", "position": "右下角", "notes": "L400xW200xH240cm"},
+    {"name": "新網格台", "qty": 7, "category": "sales_shelf", "position": "各區分散", "notes": "L250xW65xH130cm"},
+    {"name": "矮木層架", "qty": 12, "category": "sales_shelf", "position": "上方+中段", "notes": "@L90xW30xH150cm (x6+x6兩組)"},
+    {"name": "60cm木箱", "qty": 1, "category": "sales_shelf", "position": "左上角", "notes": "小型展示箱"},
+    {"name": "洞洞板", "qty": 2, "category": "utility", "position": "包柱旁", "notes": "掛式商品展示"},
+    {"name": "ikea木桌", "qty": 1, "category": "utility", "position": "底部", "notes": "L200xW60xH90cm"},
+    {"name": "ikea白桌", "qty": 2, "category": "utility", "position": "中段", "notes": "L120xW60xH90cm x2"},
+    {"name": "結帳櫃檯", "qty": 1, "category": "checkout", "position": "右側中段", "notes": "L130xW40xH98.5cm 結帳櫃檯 + 洞洞板*1"},
+    {"name": "易拉展", "qty": 3, "category": "display", "position": "右側+底部", "notes": "L60xW40xH160cm 品牌拉展"},
+    {"name": "鏡子", "qty": 1, "category": "utility", "position": "右上方", "notes": "穿衣鏡"}
+  ],
+
+  "layout": {
+    "mode_used": "serpentine",
+    "aisle_width_cm": 130,
+    "aisle_width_range": "115-150cm",
+    "checkout_position": "center_right",
+    "checkout_notes": "結帳在右側中段",
+    "experience_position": "far_left",
+    "experience_notes": "拍貼機x2在左側靠牆上下排列，間距240cm",
+    "landmark_position": "scattered",
+    "landmark_notes": "FRP分散各處(花衣米飛右側/抱樹姆明左下/木椿小美底部)",
+    "gacha_position": "far_end",
+    "gacha_notes": "大扭蛋1台在右下角",
+    "shelf_layout": "along_wall_and_center",
+    "shelf_notes": "矮木層架(H150)x12為主力，適合百貨櫃位高度，新網格台x7分散",
+    "flow_direction": "right_entrance(200cm) -> 右側FRP+大扭蛋 -> 中央網格台 -> 左側拍貼機 -> 上方矮木層架 -> exit"
+  },
+
+  "special_notes": "漢神八樓活動會館，2025-3/12至4/10檔期，與「童玩小皮球」共用樓層",
+
+  "results": {
+    "total_revenue": null,
+    "revenue_per_ping": null,
+    "daily_foot_traffic": null,
+    "event_days": 30,
+    "rating": null
+  },
+
+  "lessons_learned": [
+    "漢神場地有包柱(240x208x240cm)，需繞柱規劃動線，可利用柱體做洞洞板展示面",
+    "4品牌(miffy/moomin/三麗鷗/迪士尼)混合陳列，IP分類圖明確標示每架商品歸屬",
+    "拍貼機x2在左側靠牆上下排列，間距240cm，符合靠牆原則",
+    "大扭蛋1台在右下角，與FRP形成體驗動線終點",
+    "矮木層架(H150)x12為主力，適合百貨櫃位高度",
+    "走道寬度115-150cm變化，最窄處在包柱旁115cm",
+    "場地與童玩小皮球共用八樓，各品牌區域需明確分界"
+  ],
+
+  "photos": {
+    "floor_plan": "快閃店/202503-高雄漢神巨蛋-iam/02-平配圖/漢神平配圖.jpg",
+    "floor_plan_classified": "快閃店/202503-高雄漢神巨蛋-iam/02-平配圖/漢神IP分類圖.jpg",
+    "venue_location": "快閃店/202503-高雄漢神巨蛋-iam/02-平配圖/高雄漢神活動位置圖.jpg"
+  }
+}

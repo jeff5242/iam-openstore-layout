@@ -1,0 +1,77 @@
+{
+  "venue_id": "bigcity_hsinchu",
+  "name": "新竹巨城",
+  "location": "新竹",
+  "dimensions": {
+    "width_cm": 1072,
+    "depth_cm": 1048,
+    "area_m2": 112,
+    "_note": "近正方形 比例1.02:1"
+  },
+  "entrances": [
+    {
+      "id": "main",
+      "wall": "south",
+      "offset_cm": 400,
+      "width_cm": 200,
+      "type": "main"
+    },
+    {
+      "id": "side",
+      "wall": "west",
+      "offset_cm": 700,
+      "width_cm": 120,
+      "type": "secondary",
+      "label": "走到底壽司郎"
+    }
+  ],
+  "walls": [
+    {
+      "wall": "north",
+      "type": "mall_aisle",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 500, "note": "灑水頭區+拍貼機x3"},
+        {"start_cm": 500, "end_cm": 1072, "note": "置物區+大濕巾+拍貼機"}
+      ],
+      "neighbor": "mall_walkway",
+      "note": "上樓方向"
+    },
+    {
+      "wall": "south",
+      "type": "mall_aisle",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 400, "note": "入口左側 大扭蛋+易拉展"},
+        {"start_cm": 600, "end_cm": 1072, "note": "入口右側"}
+      ],
+      "neighbor": "mall_walkway",
+      "note": "乾杯方向"
+    },
+    {
+      "wall": "west",
+      "type": "adjacent",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 700, "note": "品茶多方向 白鐵架+拍貼機"},
+        {"start_cm": 820, "end_cm": 1048, "note": "入口下方"}
+      ],
+      "neighbor": "adjacent_store",
+      "note": "品茶多/手扶梯/停車場"
+    },
+    {
+      "wall": "east",
+      "type": "adjacent",
+      "usable_segments": [
+        {"start_cm": 0, "end_cm": 1048, "note": "金色三麥/新馬辣方向 全段"}
+      ],
+      "neighbor": "adjacent_store"
+    }
+  ],
+  "obstacles": [
+    {"type": "sprinkler", "x_cm": 300, "y_cm": 100, "note": "灑水頭"},
+    {"type": "sprinkler", "x_cm": 300, "y_cm": 200, "note": "灑水頭"}
+  ],
+  "ip_zones": [
+    {"ip": "miffy", "area_ratio": 0.50, "position_hint": "left"},
+    {"ip": "moomin", "area_ratio": 0.50, "position_hint": "right"}
+  ],
+  "notes": "正方形百貨櫃位 112m2。菱形動線（對角線箭頭標示）。四面都鄰百貨走道或鄰櫃。拍貼機x3靠北牆+西牆。大扭蛋x2在南側入口旁。"
+}

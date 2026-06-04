@@ -1,0 +1,70 @@
+{
+  "case_id": "202509_bigcity_b1_miffy70",
+  "event_name": "Miffy 70週年 新竹巨城B1",
+  "venue_name": "新竹巨城 B1",
+  "date_range": "2025-09 ~ 2025-10",
+  "mode": "pop_up",
+  "design_days": null,
+  "exhibition_days": null,
+
+  "space": {
+    "area_ping": 5.5,
+    "area_m2": 18.7,
+    "shape": "rectangular",
+    "shape_notes": "narrow rectangular",
+    "opening": "double_side",
+    "opening_notes": "left arrow entrance + bottom arrow entrance",
+    "width_cm": 780,
+    "depth_cm": 240,
+    "ceiling_cm": null,
+    "has_pillars": false,
+    "pillar_notes": ""
+  },
+
+  "brands": ["miffy"],
+  "brand_ratios": [1.0],
+
+  "props_used": [
+    {"name": "高木層架", "qty": 8, "category": "sales_shelf", "position": "上方沿牆(4+4)", "notes": "@L90xW30xH180cm 背靠背兩排各4架"},
+    {"name": "流水台", "qty": 2, "category": "sales_shelf", "position": "下方", "notes": "L200xW100xH130cm"},
+    {"name": "結帳櫃台", "qty": 1, "category": "checkout", "position": "右下", "notes": "L150xW40xH98.5cm"},
+    {"name": "花車型巨城櫃檯", "qty": 1, "category": "checkout", "position": "右下角", "notes": "場地提供花車型櫃位"},
+    {"name": "鏡子", "qty": 1, "category": "utility", "position": "上方中央", "notes": "穿衣鏡在高木層架之間"},
+    {"name": "小扭蛋機", "qty": 3, "category": "gacha", "position": "上方", "notes": "@L40xW30xH150cm"}
+  ],
+
+  "layout": {
+    "mode_used": "inline",
+    "aisle_width_cm": 140,
+    "aisle_width_range": "110-170cm",
+    "checkout_position": "right_end",
+    "checkout_notes": "結帳放右端，不堵塞走道",
+    "shelf_layout": "along_wall",
+    "shelf_notes": "高木層架x8沿牆背靠背排列為主力，流水台x2在下方",
+    "flow_direction": "left_entrance -> 高木層架走道(110cm) -> 流水台(170cm) -> 結帳 -> bottom_exit"
+  },
+
+  "special_notes": "極小型(5.5坪)百貨B1櫃位，無FRP/拍貼機/大扭蛋等大型道具，純商品陳列+結帳",
+
+  "results": {
+    "total_revenue": null,
+    "revenue_per_ping": null,
+    "daily_foot_traffic": null,
+    "event_days": null,
+    "rating": null
+  },
+
+  "lessons_learned": [
+    "5.5坪極小空間(780x240cm)只能做最基本商品陳列",
+    "高木層架x8沿牆是主力(背靠背兩排各4架)，配合流水台x2",
+    "走道寬度變化大：窄處110cm(層架間)寬處170cm(流水台旁)",
+    "花車型巨城櫃檯為場地提供設備，可節省道具運輸",
+    "此坪數不需FRP/拍貼機/大扭蛋等大型道具，專注商品展示",
+    "雙向出入口(左+下)提升微型櫃位的動線流暢度",
+    "結帳放右端，不堵塞走道"
+  ],
+
+  "photos": {
+    "floor_plan": "快閃店/202509巨城-miffy 70週年/02-平配圖/平配圖.jpg"
+  }
+}
